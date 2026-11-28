@@ -1,0 +1,422 @@
+[
+  {
+    "id": "04cb9eed-6a68-4dc6-9742-1a5c2b5363ba",
+    "title": "gary23w/f-ck_data_brokers",
+    "source_url": "https://github.com/gary23w/f-ck_data_brokers",
+    "source": "unknown",
+    "collected_at": "2026-11-28T16:37:05.368949+00:00",
+    "analyzed_at": "2026-11-28T16:37:05.368949+00:00",
+    "summary": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1166,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "2f68a64e-e816-4853-94fa-0e44e849c564",
+    "title": "Red2076-arch/waifu2x-image-upscaler-windows",
+    "source_url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+    "source": "unknown",
+    "collected_at": "2026-11-28T16:37:06.557555+00:00",
+    "analyzed_at": "2026-11-28T16:37:06.557555+00:00",
+    "summary": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1117,
+      "score": null,
+      "author": null,
+      "language": "C++"
+    }
+  },
+  {
+    "id": "a17a3d06-3c4b-4378-9902-eebd8ca55d80",
+    "title": "Moh4696/inkworks-skill",
+    "source_url": "https://github.com/Moh4696/inkworks-skill",
+    "source": "unknown",
+    "collected_at": "2026-11-28T16:37:07.751335+00:00",
+    "analyzed_at": "2026-11-28T16:37:07.751335+00:00",
+    "summary": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 560,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "f6e2d0ff-8398-4b3e-b8c4-f8a2d8b581cc",
+    "title": "HSgod/ps5-fpsunlocker-gta6",
+    "source_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+    "source": "unknown",
+    "collected_at": "2026-11-28T16:37:08.953545+00:00",
+    "analyzed_at": "2026-11-28T16:37:08.953545+00:00",
+    "summary": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5 [.elf]",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 516,
+      "score": null,
+      "author": null,
+      "language": "C"
+    }
+  },
+  {
+    "id": "a0a191ad-1f9f-4310-bd5d-426db6eeb41d",
+    "title": "eelbaz/Recursive-Self-Improving-Loopers",
+    "source_url": "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
+    "source": "unknown",
+    "collected_at": "2026-11-28T16:37:10.144860+00:00",
+    "analyzed_at": "2026-11-28T16:37:10.144860+00:00",
+    "summary": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 513,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "8b4a529c-f080-46ed-8c45-de80903ca0cc",
+    "title": "Ask HN: How can humans prove to AI that we are conscious?",
+    "source_url": "https://news.ycombinator.com/item?id=50679123",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:11.342388+00:00",
+    "analyzed_at": "2026-11-28T16:37:11.342388+00:00",
+    "summary": "Comments URL: https://news.ycombinator.com/item?id=50679123\nPoints: 2\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "andai",
+      "language": null
+    }
+  },
+  {
+    "id": "affe7948-06ee-4e9a-91bb-5c8364f67d10",
+    "title": "If AI takes every job who will buy things?",
+    "source_url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:12.537908+00:00",
+    "analyzed_at": "2026-11-28T16:37:12.537908+00:00",
+    "summary": "Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things\nComments URL: https://news.ycombinator.com/item?id=50679023\nPoints: 13\n# Comments: 9",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "coryalthoff",
+      "language": null
+    }
+  },
+  {
+    "id": "b80036e0-6608-4fde-9a4d-6fef73c3e978",
+    "title": "Started writing book on how ai changes development.formals, docs, tests",
+    "source_url": "https://github.com/posix4e/growing-verified-systems",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:13.731617+00:00",
+    "analyzed_at": "2026-11-28T16:37:13.731617+00:00",
+    "summary": "Article URL: https://github.com/posix4e/growing-verified-systems\nComments URL: https://news.ycombinator.com/item?id=50678829\nPoints: 4\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "alexnewman",
+      "language": null
+    }
+  },
+  {
+    "id": "7e6f4c2c-9b72-4a19-9901-00a7453e5d44",
+    "title": "AI Code Review and the Age of Autonomy with James Governor",
+    "source_url": "https://vpetersson.com/podcast/s03e07/",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:14.927248+00:00",
+    "analyzed_at": "2026-11-28T16:37:14.927248+00:00",
+    "summary": "Article URL: https://vpetersson.com/podcast/s03e07/\nComments URL: https://news.ycombinator.com/item?id=50678713\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mooreds",
+      "language": null
+    }
+  },
+  {
+    "id": "1a0143f5-342b-4eb1-85e9-efb9d106fc92",
+    "title": "I Build Engines Before I Build AI Agents",
+    "source_url": "https://www.reddit.com/r/claude/comments/1y7o2n8/why_i_build_engines_before_i_build_ai_agents/",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:16.122270+00:00",
+    "analyzed_at": "2026-11-28T16:37:16.122270+00:00",
+    "summary": "Article URL: https://www.reddit.com/r/claude/comments/1y7o2n8/why_i_build_engines_before_i_build_ai_agents/\nComments URL: https://news.ycombinator.com/item?id=50678408\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "kileo",
+      "language": null
+    }
+  },
+  {
+    "id": "aaf632b0-112c-46b7-baf1-c1554fb75e8d",
+    "title": "NYAG James Announces Creation of AI Enforecment Unit",
+    "source_url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:17.322431+00:00",
+    "analyzed_at": "2026-11-28T16:37:17.322431+00:00",
+    "summary": "Article URL: https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and\nComments URL: https://news.ycombinator.com/item?id=50678392\nPoints: 1\n# ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "PLenz",
+      "language": null
+    }
+  },
+  {
+    "id": "ba74363a-f51f-40c2-a4f9-2308c575f31d",
+    "title": "LA schools block Google's AI features, consider dropping tech giant's products",
+    "source_url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:18.524865+00:00",
+    "analyzed_at": "2026-11-28T16:37:18.524865+00:00",
+    "summary": "Article URL: https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1\nComments URL: https://news.ycombinator.com/item?id=50678311\nPoints: ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Teever",
+      "language": null
+    }
+  },
+  {
+    "id": "faf70bba-66cf-43c6-b8d3-53865c2350b9",
+    "title": "Ask HN: Who is still worried about copyright issues with AI generated code?",
+    "source_url": "https://news.ycombinator.com/item?id=50678283",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:19.722811+00:00",
+    "analyzed_at": "2026-11-28T16:37:19.722811+00:00",
+    "summary": "At Thanksgiving, the topic of AI-generated code briefly came up. I was surprised to hear about corporate resistance to generated code being a significant legal risk. I almost heard someone say stochas",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sonjaqql",
+      "language": null
+    }
+  },
+  {
+    "id": "63ff2039-cf05-4aa8-9e48-2b891e514d8b",
+    "title": "Show HN: Free check of whether AI assistants recommend your brand",
+    "source_url": "https://geo.modelfold.ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:20.920488+00:00",
+    "analyzed_at": "2026-11-28T16:37:20.920488+00:00",
+    "summary": "Article URL: https://geo.modelfold.ai/\nComments URL: https://news.ycombinator.com/item?id=50678281\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "modelfold",
+      "language": null
+    }
+  },
+  {
+    "id": "3068be46-f587-49b2-9b9b-3ffa5e8c57f0",
+    "title": "Russian Orthodox Church Patriarch Kirill Calls on Christians to Tame AI",
+    "source_url": "https://www.washingtonpost.com/world/2026/11/27/russian-orthodox-church-patriarch-kirill-calls-christians-tame-ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:22.117535+00:00",
+    "analyzed_at": "2026-11-28T16:37:22.117535+00:00",
+    "summary": "Article URL: https://www.washingtonpost.com/world/2026/11/27/russian-orthodox-church-patriarch-kirill-calls-christians-tame-ai/\nComments URL: https://news.ycombinator.com/item?id=50678277\nPoints: 1\n# ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nephihaha",
+      "language": null
+    }
+  },
+  {
+    "id": "0caf29e7-7473-44db-8858-04fc06727050",
+    "title": "AI Isn't That Dangerous",
+    "source_url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:23.321237+00:00",
+    "analyzed_at": "2026-11-28T16:37:23.321237+00:00",
+    "summary": "Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous\nComments URL: https://news.ycombinator.com/item?id=50678186\nPoints: 47\n# Comments: 54",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "pretext",
+      "language": null
+    }
+  },
+  {
+    "id": "4435781d-a7c1-4214-9669-9f640ac2edfe",
+    "title": "GitHub – SeanFDZ/Agentbridge: Let AI Agents Control Classic Mac OS",
+    "source_url": "https://github.com/SeanFDZ/agentbridge",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:24.503836+00:00",
+    "analyzed_at": "2026-11-28T16:37:24.503836+00:00",
+    "summary": "Article URL: https://github.com/SeanFDZ/agentbridge\nComments URL: https://news.ycombinator.com/item?id=50678148\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "reaperducer",
+      "language": null
+    }
+  },
+  {
+    "id": "2874cc45-4eeb-4314-acb3-e0faf1984d1d",
+    "title": "Show HN: Sync MacroFactor CSV to Obsidian for a Local Food Base Usable with AI",
+    "source_url": "https://github.com/switchupcb/food",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:25.695710+00:00",
+    "analyzed_at": "2026-11-28T16:37:25.695710+00:00",
+    "summary": "I synchronized my MacroFactor CSV exports into a local-first, spreadsheet-free nutrition and food-asset database inside Obsidian (works on Desktop/iOS/Android and uses zero external APIs).The open-sou",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "switchupcb",
+      "language": null
+    }
+  },
+  {
+    "id": "816dbe3a-7be2-4b7c-9c73-9953d9f392b1",
+    "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+    "source_url": "https://koppar.ai/blog/lte-modem-bring-up/",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:26.886068+00:00",
+    "analyzed_at": "2026-11-28T16:37:26.886068+00:00",
+    "summary": "Article URL: https://koppar.ai/blog/lte-modem-bring-up/\nComments URL: https://news.ycombinator.com/item?id=50677822\nPoints: 42\n# Comments: 25",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "abijahkaj",
+      "language": null
+    }
+  },
+  {
+    "id": "37ec9996-66c8-4ace-950b-915a99fd1415",
+    "title": "Cyberattacks involving AI agents: First confirmed cases in Switzerland",
+    "source_url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+    "source": "hacker_news",
+    "collected_at": "2026-11-28T16:37:28.081307+00:00",
+    "analyzed_at": "2026-11-28T16:37:28.081307+00:00",
+    "summary": "Article URL: https://www.bacs.admin.ch/en/26-ki-agenten-1-en\nComments URL: https://news.ycombinator.com/item?id=50677779\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "torutofu",
+      "language": null
+    }
+  }
+]
