@@ -1,0 +1,422 @@
+[
+  {
+    "id": "9b84d49b-bf1a-4676-bbdf-4d2feb8b3702",
+    "title": "sol1560/Captae",
+    "source_url": "https://github.com/sol1560/Captae",
+    "source": "unknown",
+    "collected_at": "2026-11-29T16:43:06.683648+00:00",
+    "analyzed_at": "2026-11-29T16:43:06.683648+00:00",
+    "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1099,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "49b7b04d-c232-4c60-b83d-e7a97c659950",
+    "title": "clipy-recorder/clipy",
+    "source_url": "https://github.com/clipy-recorder/clipy",
+    "source": "unknown",
+    "collected_at": "2026-11-29T16:43:07.935709+00:00",
+    "analyzed_at": "2026-11-29T16:43:07.935709+00:00",
+    "summary": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 899,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "375e4399-485a-4e67-982b-02af96a433eb",
+    "title": "erkamyaman/rea-games",
+    "source_url": "https://github.com/erkamyaman/rea-games",
+    "source": "unknown",
+    "collected_at": "2026-11-29T16:43:09.169101+00:00",
+    "analyzed_at": "2026-11-29T16:43:09.169101+00:00",
+    "summary": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 518,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "53f8b598-51a4-4802-b129-5be208794290",
+    "title": "agentnativeinc/v2",
+    "source_url": "https://github.com/agentnativeinc/v2",
+    "source": "unknown",
+    "collected_at": "2026-11-29T16:43:10.422513+00:00",
+    "analyzed_at": "2026-11-29T16:43:10.422513+00:00",
+    "summary": "Version control for video projects made with coding agents",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 446,
+      "score": null,
+      "author": null,
+      "language": "Go"
+    }
+  },
+  {
+    "id": "0305e4a0-b682-418f-97cc-63865b17d185",
+    "title": "EL4CTEO/shrink-anything",
+    "source_url": "https://github.com/EL4CTEO/shrink-anything",
+    "source": "unknown",
+    "collected_at": "2026-11-29T16:43:11.678261+00:00",
+    "analyzed_at": "2026-11-29T16:43:11.678261+00:00",
+    "summary": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 437,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "4b4b7eee-3bbe-4237-8945-7c01f7468ace",
+    "title": "Fanch-hui/agy-lab",
+    "source_url": "https://github.com/Fanch-hui/agy-lab",
+    "source": "unknown",
+    "collected_at": "2026-11-29T16:43:12.919087+00:00",
+    "analyzed_at": "2026-11-29T16:43:12.919087+00:00",
+    "summary": "Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-a",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 433,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "b0153548-9216-46d1-9b22-c56452072c6d",
+    "title": "kido-sh/kido",
+    "source_url": "https://github.com/kido-sh/kido",
+    "source": "unknown",
+    "collected_at": "2026-11-29T16:43:14.157632+00:00",
+    "analyzed_at": "2026-11-29T16:43:14.157632+00:00",
+    "summary": "Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 409,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "ab4ea2b4-4bc3-4969-bd89-362b8d6c914e",
+    "title": "vuyp/gta6-pc-race",
+    "source_url": "https://github.com/vuyp/gta6-pc-race",
+    "source": "unknown",
+    "collected_at": "2026-11-29T16:43:15.397416+00:00",
+    "analyzed_at": "2026-11-29T16:43:15.397416+00:00",
+    "summary": "Automatically maintained tracking site for PC ports of the GTA VI Xbox Build. This repository is managed autonomously by Claude Fable 5.2.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 394,
+      "score": null,
+      "author": null,
+      "language": "HTML"
+    }
+  },
+  {
+    "id": "741ceaa8-7da3-4f99-b7c8-f869df698a3c",
+    "title": "Agentic AI Native OS Veda Comes with Full Agentic Mode",
+    "source_url": "https://github.com/vahmoh/Veda/commit/8a9e46a6a7743a11752c0270f3af1a05fa513417",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:16.656111+00:00",
+    "analyzed_at": "2026-11-29T16:43:16.656111+00:00",
+    "summary": "Article URL: https://github.com/vahmoh/Veda/commit/8a9e46a6a7743a11752c0270f3af1a05fa513417\nComments URL: https://news.ycombinator.com/item?id=50689417\nPoints: 2\n# Comments: 2",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "vedaos2",
+      "language": null
+    }
+  },
+  {
+    "id": "4778248c-6147-4bd5-814f-4c855348a435",
+    "title": "How to use AI to write papers without hallucinated references",
+    "source_url": "https://veruscite.com/blog/ai-papers-without-hallucinations",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:17.915020+00:00",
+    "analyzed_at": "2026-11-29T16:43:17.915020+00:00",
+    "summary": "Article URL: https://veruscite.com/blog/ai-papers-without-hallucinations\nComments URL: https://news.ycombinator.com/item?id=50689387\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "apwheele",
+      "language": null
+    }
+  },
+  {
+    "id": "f1e41ec1-05f9-4056-964c-2ae27a2f3e55",
+    "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+    "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:19.172897+00:00",
+    "analyzed_at": "2026-11-29T16:43:19.172897+00:00",
+    "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\nComments URL: https://news.ycombinator.com/item?id=50689270\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "lumpa",
+      "language": null
+    }
+  },
+  {
+    "id": "9e4f94ad-38d1-4427-a030-650a047128c3",
+    "title": "Can outsourcing companies survive AI?",
+    "source_url": "https://www.tob.ba/",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:20.429480+00:00",
+    "analyzed_at": "2026-11-29T16:43:20.429480+00:00",
+    "summary": "Article URL: https://www.tob.ba/\nComments URL: https://news.ycombinator.com/item?id=50688997\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "vlado6",
+      "language": null
+    }
+  },
+  {
+    "id": "3cbb9b18-f536-422b-a718-28580c2ab9ce",
+    "title": "Tears and defiance: mathematicians grapple to find meaning after AI solutions",
+    "source_url": "https://news.ycombinator.com/item?id=50688921",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:21.668124+00:00",
+    "analyzed_at": "2026-11-29T16:43:21.668124+00:00",
+    "summary": "Comments URL: https://news.ycombinator.com/item?id=50688921\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "laurex",
+      "language": null
+    }
+  },
+  {
+    "id": "543db47b-0354-4fce-a557-1d853fd86d85",
+    "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+    "source_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:22.906285+00:00",
+    "analyzed_at": "2026-11-29T16:43:22.906285+00:00",
+    "summary": "Article URL: https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1\nComments URL: https://news.ycombinator.com/item?id=50688743\nPoints: 5\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "bazzmt",
+      "language": null
+    }
+  },
+  {
+    "id": "c5b07fe6-2434-49da-9d51-fb862e99fd58",
+    "title": "AI bots wreak havoc with UK restaurant bookings",
+    "source_url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:24.137737+00:00",
+    "analyzed_at": "2026-11-29T16:43:24.137737+00:00",
+    "summary": "Article URL: https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse\nComments URL: https://news.ycombinator.com/item?id=50688710\nPoints: 4\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "chrisjj",
+      "language": null
+    }
+  },
+  {
+    "id": "8222ecfb-519e-4f69-9b2b-38cb89d8562e",
+    "title": "Ask HN: Tips/suggestions to build a software/AI \"Personal Assistant\"?",
+    "source_url": "https://news.ycombinator.com/item?id=50688688",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:25.393167+00:00",
+    "analyzed_at": "2026-11-29T16:43:25.393167+00:00",
+    "summary": "Playing with AI for a while, it might be time for me to get on a serious project. One of my needs would be to have a personal assistant, so I think I will try to build one myself, using only AI.Any ti",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "simonebrunozzi",
+      "language": null
+    }
+  },
+  {
+    "id": "55688d58-a01d-4e4f-b82b-27ecea4bc244",
+    "title": "Mediocre AI or Sampling Error?",
+    "source_url": "https://age-of-product.com/mediocre-ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:26.648735+00:00",
+    "analyzed_at": "2026-11-29T16:43:26.648735+00:00",
+    "summary": "Article URL: https://age-of-product.com/mediocre-ai/\nComments URL: https://news.ycombinator.com/item?id=50688678\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "swolpers",
+      "language": null
+    }
+  },
+  {
+    "id": "ca7e2581-a3ef-48ca-805b-5b7ea7e41023",
+    "title": "Show HN: OpenTimeline – a shared timeline for people and AI agents",
+    "source_url": "https://github.com/mateonunez/opentimeline",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:27.905886+00:00",
+    "analyzed_at": "2026-11-29T16:43:27.905886+00:00",
+    "summary": "Article URL: https://github.com/mateonunez/opentimeline\nComments URL: https://news.ycombinator.com/item?id=50688654\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mateonunez",
+      "language": null
+    }
+  },
+  {
+    "id": "8a92dfc4-9281-447b-81d6-726f6fe3b1c8",
+    "title": "Snowflake agents bill three meters: tokens, AI Functions and warehouse SQL",
+    "source_url": "https://medium.com/@yanivleven/your-snowflake-agents-have-three-meters-running-a2296895618e",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:29.176952+00:00",
+    "analyzed_at": "2026-11-29T16:43:29.176952+00:00",
+    "summary": "Article URL: https://medium.com/@yanivleven/your-snowflake-agents-have-three-meters-running-a2296895618e\nComments URL: https://news.ycombinator.com/item?id=50688527\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "yanivleven",
+      "language": null
+    }
+  },
+  {
+    "id": "dc414528-e412-4f82-8ea2-4335d2196dbd",
+    "title": "How much should you let AI code for you in 2026?",
+    "source_url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+    "source": "hacker_news",
+    "collected_at": "2026-11-29T16:43:30.419942+00:00",
+    "analyzed_at": "2026-11-29T16:43:30.419942+00:00",
+    "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\nComments URL: https://news.ycombinator.com/item?id=50688388\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "dimonomid",
+      "language": null
+    }
+  }
+]

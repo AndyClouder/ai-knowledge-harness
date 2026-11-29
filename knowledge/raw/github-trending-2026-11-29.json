@@ -1,0 +1,141 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-11-29T16:42:33.137940+00:00",
+  "items": [
+    {
+      "name": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "stars": 1099,
+      "language": "Rust",
+      "topics": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust",
+        "tauri",
+        "video-downloader",
+        "yt-dlp"
+      ]
+    },
+    {
+      "name": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "summary": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "stars": 899,
+      "language": "Rust",
+      "topics": [
+        "agent-readable",
+        "ai-agents",
+        "arec",
+        "claude-code",
+        "codex",
+        "cursor",
+        "local-first",
+        "macos",
+        "privacy",
+        "rust",
+        "screen-recorder",
+        "screen-recording",
+        "tauri",
+        "transcription",
+        "typescript",
+        "windows"
+      ]
+    },
+    {
+      "name": "erkamyaman/rea-games",
+      "url": "https://github.com/erkamyaman/rea-games",
+      "summary": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+      "stars": 518,
+      "language": "JavaScript",
+      "topics": [
+        "2048",
+        "agent-skills",
+        "bevy",
+        "canvas",
+        "claude-code",
+        "clean-room",
+        "codex",
+        "deterministic",
+        "game",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "html5-game",
+        "javascript",
+        "rea",
+        "replay",
+        "reverse-engineering",
+        "rust",
+        "testing"
+      ]
+    },
+    {
+      "name": "agentnativeinc/v2",
+      "url": "https://github.com/agentnativeinc/v2",
+      "summary": "Version control for video projects made with coding agents",
+      "stars": 446,
+      "language": "Go",
+      "topics": []
+    },
+    {
+      "name": "EL4CTEO/shrink-anything",
+      "url": "https://github.com/EL4CTEO/shrink-anything",
+      "summary": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
+      "stars": 437,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "bundle-size",
+        "claude-code",
+        "cli",
+        "code-cleanup",
+        "dead-code",
+        "mcp",
+        "refactoring",
+        "rust",
+        "unused-dependencies"
+      ]
+    },
+    {
+      "name": "Fanch-hui/agy-lab",
+      "url": "https://github.com/Fanch-hui/agy-lab",
+      "summary": "Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-a",
+      "stars": 433,
+      "language": "JavaScript",
+      "topics": []
+    },
+    {
+      "name": "kido-sh/kido",
+      "url": "https://github.com/kido-sh/kido",
+      "summary": "Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux",
+      "stars": 409,
+      "language": "Rust",
+      "topics": [
+        "apple-silicon",
+        "arm64",
+        "containers",
+        "darwin",
+        "kvm",
+        "macos",
+        "microvm",
+        "oci",
+        "sandbox",
+        "virtualization",
+        "xnu"
+      ]
+    },
+    {
+      "name": "vuyp/gta6-pc-race",
+      "url": "https://github.com/vuyp/gta6-pc-race",
+      "summary": "Automatically maintained tracking site for PC ports of the GTA VI Xbox Build. This repository is managed autonomously by Claude Fable 5.2.",
+      "stars": 394,
+      "language": "HTML",
+      "topics": []
+    }
+  ]
+}
