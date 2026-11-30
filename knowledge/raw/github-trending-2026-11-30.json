@@ -1,0 +1,164 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-11-30T20:47:18.288625+00:00",
+  "items": [
+    {
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "summary": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 1008,
+      "language": "Go",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine",
+        "vulkan",
+        "wails",
+        "whpx",
+        "windows"
+      ]
+    },
+    {
+      "name": "gokayfem/glsl-studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "summary": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "stars": 918,
+      "language": "GLSL",
+      "topics": [
+        "computer-graphics",
+        "fragment-shader",
+        "glsl",
+        "procedural-generation",
+        "procedural-materials",
+        "raymarching",
+        "shaders",
+        "signed-distance-functions",
+        "volume-rendering",
+        "webgl2"
+      ]
+    },
+    {
+      "name": "chunkbuffer/gemma-3-local-ai-win64",
+      "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+      "summary": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
+      "stars": 626,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "desktop",
+        "download",
+        "free",
+        "gemma",
+        "gemma-3-local-ai",
+        "local",
+        "portable",
+        "pro",
+        "setup",
+        "studio",
+        "win64",
+        "windows",
+        "x64"
+      ]
+    },
+    {
+      "name": "tantivyassembly/american-truck-simulator-companion-x64",
+      "url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
+      "summary": "American Truck Simulator Companion, American Truck Simulator Companion Windows, American Truck Simulator Companion, American Truck Simulator",
+      "stars": 592,
+      "language": "Python",
+      "topics": [
+        "american",
+        "american-cheat",
+        "american-trainer",
+        "american-truck",
+        "american-truck-cheat",
+        "american-truck-mod-menu",
+        "american-truck-simulator",
+        "american-truck-simulator-cheat",
+        "american-truck-simulator-cheat-trai",
+        "american-truck-simulator-companion",
+        "american-truck-simulator-trainer",
+        "american-truck-trainer"
+      ]
+    },
+    {
+      "name": "peak21/openttd-transport-tycoon-simulation",
+      "url": "https://github.com/peak21/openttd-transport-tycoon-simulation",
+      "summary": "Free open-source transport tycoon and business simulation game for Windows with trains, road vehicles, ships and aircraft.",
+      "stars": 583,
+      "language": "C++",
+      "topics": [
+        "city-building",
+        "game",
+        "gaming",
+        "isometric",
+        "management",
+        "multiplayer",
+        "open-source",
+        "openttd",
+        "sandbox",
+        "simulation",
+        "strategy",
+        "strategy-game",
+        "transport",
+        "tycoon",
+        "windows"
+      ]
+    },
+    {
+      "name": "Soren6346/gta4-complete-edition-fixes",
+      "url": "https://github.com/Soren6346/gta4-complete-edition-fixes",
+      "summary": "Free GTA 4 PC fixes and enhancements for Grand Theft Auto IV and Episodes from Liberty City on Windows.",
+      "stars": 576,
+      "language": "Assembly",
+      "topics": [
+        "asi",
+        "bug-fixes",
+        "eflc",
+        "episodesfromlibertycity",
+        "game-enhancement",
+        "game-mods",
+        "gaming",
+        "grandtheftauto",
+        "grandtheftautoiv",
+        "graphics",
+        "gta4",
+        "gtaiv",
+        "modding",
+        "open-source",
+        "pc-gaming",
+        "performance",
+        "windows"
+      ]
+    },
+    {
+      "name": "willow58-lab/path-of-exile-price-checker",
+      "url": "https://github.com/willow58-lab/path-of-exile-price-checker",
+      "summary": "Free open-source Path of Exile trade tool for instant item price checking, market values and in-game overlays on Windows.",
+      "stars": 570,
+      "language": "TypeScript",
+      "topics": [
+        "automation",
+        "desktop",
+        "electron",
+        "game-tools",
+        "gaming",
+        "javascript",
+        "market-data",
+        "no-ai",
+        "open-source",
+        "overlay",
+        "pathofexile",
+        "price-checker",
+        "productivity",
+        "typescript",
+        "vue",
+        "windows"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "e419998c-0172-4c5d-ba25-9038810c401e",
+    "title": "Nwflower/Reims-Go",
+    "source_url": "https://github.com/Nwflower/Reims-Go",
+    "source": "unknown",
+    "collected_at": "2026-11-30T20:47:28.486936+00:00",
+    "analyzed_at": "2026-11-30T20:47:28.486936+00:00",
+    "summary": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1008,
+      "score": null,
+      "author": null,
+      "language": "Go"
+    }
+  },
+  {
+    "id": "e33ba43f-827a-4bfc-b70c-d50dd2800472",
+    "title": "gokayfem/glsl-studies",
+    "source_url": "https://github.com/gokayfem/glsl-studies",
+    "source": "unknown",
+    "collected_at": "2026-11-30T20:47:29.692623+00:00",
+    "analyzed_at": "2026-11-30T20:47:29.692623+00:00",
+    "summary": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 918,
+      "score": null,
+      "author": null,
+      "language": "GLSL"
+    }
+  },
+  {
+    "id": "92142658-d914-4ee5-a4e4-798e2d41266a",
+    "title": "chunkbuffer/gemma-3-local-ai-win64",
+    "source_url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+    "source": "unknown",
+    "collected_at": "2026-11-30T20:47:30.898894+00:00",
+    "analyzed_at": "2026-11-30T20:47:30.898894+00:00",
+    "summary": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 626,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "509f08a3-49b5-44b0-8b17-6181b685e010",
+    "title": "tantivyassembly/american-truck-simulator-companion-x64",
+    "source_url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
+    "source": "unknown",
+    "collected_at": "2026-11-30T20:47:32.104324+00:00",
+    "analyzed_at": "2026-11-30T20:47:32.104324+00:00",
+    "summary": "American Truck Simulator Companion, American Truck Simulator Companion Windows, American Truck Simulator Companion, American Truck Simulator",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 592,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "6a2c8f0e-cbc2-475c-b09c-83e276ff6f82",
+    "title": "peak21/openttd-transport-tycoon-simulation",
+    "source_url": "https://github.com/peak21/openttd-transport-tycoon-simulation",
+    "source": "unknown",
+    "collected_at": "2026-11-30T20:47:33.318868+00:00",
+    "analyzed_at": "2026-11-30T20:47:33.318868+00:00",
+    "summary": "Free open-source transport tycoon and business simulation game for Windows with trains, road vehicles, ships and aircraft.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 583,
+      "score": null,
+      "author": null,
+      "language": "C++"
+    }
+  },
+  {
+    "id": "39153a83-b509-4a7f-aaf5-9021f97482ac",
+    "title": "Soren6346/gta4-complete-edition-fixes",
+    "source_url": "https://github.com/Soren6346/gta4-complete-edition-fixes",
+    "source": "unknown",
+    "collected_at": "2026-11-30T20:47:34.529499+00:00",
+    "analyzed_at": "2026-11-30T20:47:34.529499+00:00",
+    "summary": "Free GTA 4 PC fixes and enhancements for Grand Theft Auto IV and Episodes from Liberty City on Windows.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 576,
+      "score": null,
+      "author": null,
+      "language": "Assembly"
+    }
+  },
+  {
+    "id": "983038ee-6636-47c7-abe3-d1beb308368e",
+    "title": "willow58-lab/path-of-exile-price-checker",
+    "source_url": "https://github.com/willow58-lab/path-of-exile-price-checker",
+    "source": "unknown",
+    "collected_at": "2026-11-30T20:47:35.743856+00:00",
+    "analyzed_at": "2026-11-30T20:47:35.743856+00:00",
+    "summary": "Free open-source Path of Exile trade tool for instant item price checking, market values and in-game overlays on Windows.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 570,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  }
+]
