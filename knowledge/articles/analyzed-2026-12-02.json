@@ -1,0 +1,149 @@
+[
+  {
+    "id": "d24a7460-b212-4fa1-9f4d-57ae0a3568c6",
+    "title": "readmet3xt-lab/foxhound",
+    "source_url": "https://github.com/readmet3xt-lab/foxhound",
+    "source": "unknown",
+    "collected_at": "2026-12-02T05:22:16.374961+00:00",
+    "analyzed_at": "2026-12-02T05:22:16.374961+00:00",
+    "summary": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 2894,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "7a3dcf23-2f8c-4c7e-aefb-1d425f0c362f",
+    "title": "Wangdev0/ebti",
+    "source_url": "https://github.com/Wangdev0/ebti",
+    "source": "unknown",
+    "collected_at": "2026-12-02T05:22:17.600454+00:00",
+    "analyzed_at": "2026-12-02T05:22:17.600454+00:00",
+    "summary": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1160,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "2a8bff0c-ee33-43a8-a4d4-4a9ab2ab95b7",
+    "title": "Robbyant/lingbot-map-v2",
+    "source_url": "https://github.com/Robbyant/lingbot-map-v2",
+    "source": "unknown",
+    "collected_at": "2026-12-02T05:22:18.827934+00:00",
+    "analyzed_at": "2026-12-02T05:22:18.827934+00:00",
+    "summary": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 612,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "37663cd6-1d59-45de-b624-75af807e40d7",
+    "title": "sherwinvishesh/clara",
+    "source_url": "https://github.com/sherwinvishesh/clara",
+    "source": "unknown",
+    "collected_at": "2026-12-02T05:22:20.054823+00:00",
+    "analyzed_at": "2026-12-02T05:22:20.054823+00:00",
+    "summary": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 599,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "67d7f420-23ec-49f1-9314-852371d6ed51",
+    "title": "Root0ne/gguf-radar",
+    "source_url": "https://github.com/Root0ne/gguf-radar",
+    "source": "unknown",
+    "collected_at": "2026-12-02T05:22:21.282152+00:00",
+    "analyzed_at": "2026-12-02T05:22:21.282152+00:00",
+    "summary": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 597,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "824b8880-db37-4639-ad33-5208616ae848",
+    "title": "mocasus/unprompted",
+    "source_url": "https://github.com/mocasus/unprompted",
+    "source": "unknown",
+    "collected_at": "2026-12-02T05:22:22.507010+00:00",
+    "analyzed_at": "2026-12-02T05:22:22.507010+00:00",
+    "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 509,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "9679f755-0905-4ab8-bd2b-128331fd4327",
+    "title": "uplandmiller/claude-code-cli-studio-x64",
+    "source_url": "https://github.com/uplandmiller/claude-code-cli-studio-x64",
+    "source": "unknown",
+    "collected_at": "2026-12-02T05:22:23.735566+00:00",
+    "analyzed_at": "2026-12-02T05:22:23.735566+00:00",
+    "summary": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 507,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  }
+]

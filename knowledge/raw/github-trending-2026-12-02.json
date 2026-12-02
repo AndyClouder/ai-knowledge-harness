@@ -1,0 +1,135 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-02T05:22:12.992046+00:00",
+  "items": [
+    {
+      "name": "readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "summary": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. ",
+      "stars": 2894,
+      "language": "Rust",
+      "topics": []
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "summary": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "stars": 1160,
+      "language": "TypeScript",
+      "topics": [
+        "blockchain",
+        "cli",
+        "cryptocurrency",
+        "defi",
+        "ethereum",
+        "market-data",
+        "open-source",
+        "solana",
+        "trading",
+        "typescript"
+      ]
+    },
+    {
+      "name": "Robbyant/lingbot-map-v2",
+      "url": "https://github.com/Robbyant/lingbot-map-v2",
+      "summary": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+      "stars": 612,
+      "language": "Python",
+      "topics": [
+        "3d-vision",
+        "reconstruction",
+        "slam"
+      ]
+    },
+    {
+      "name": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "summary": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "stars": 599,
+      "language": "TypeScript",
+      "topics": [
+        "agile",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree",
+        "kanban",
+        "markdown",
+        "mcp",
+        "model-context-protocol",
+        "project-management",
+        "typescript"
+      ]
+    },
+    {
+      "name": "Root0ne/gguf-radar",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "summary": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "stars": 597,
+      "language": "Python",
+      "topics": [
+        "ai-security",
+        "gguf",
+        "llm-security",
+        "malware-analysis",
+        "safetensors",
+        "supply-chain-security",
+        "yara"
+      ]
+    },
+    {
+      "name": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "stars": 509,
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "cursor-rules",
+        "design-system",
+        "design-tokens",
+        "hermes-agent",
+        "mcp-server",
+        "openclaw",
+        "shadcn-ui",
+        "tailwindcss",
+        "ui-design",
+        "wcag",
+        "web-design"
+      ]
+    },
+    {
+      "name": "uplandmiller/claude-code-cli-studio-x64",
+      "url": "https://github.com/uplandmiller/claude-code-cli-studio-x64",
+      "summary": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli",
+      "stars": 507,
+      "language": "Python",
+      "topics": [
+        "claude",
+        "claude-code-cli-studio",
+        "cli",
+        "code",
+        "desktop",
+        "download",
+        "free",
+        "portable",
+        "pro",
+        "setup",
+        "studio",
+        "windows",
+        "x64"
+      ]
+    }
+  ]
+}
