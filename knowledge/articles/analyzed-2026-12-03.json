@@ -1,0 +1,422 @@
+[
+  {
+    "id": "a894fcae-f2df-4ceb-8d04-8a7d3ad14787",
+    "title": "wrong-nebula/forma",
+    "source_url": "https://github.com/wrong-nebula/forma",
+    "source": "unknown",
+    "collected_at": "2026-12-03T09:48:39.224000+00:00",
+    "analyzed_at": "2026-12-03T09:48:39.224000+00:00",
+    "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 2405,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "53b5fb22-e8ee-47c1-b85a-bc44aa867fed",
+    "title": "paipiange/uncensored-nsfw-ai-zh",
+    "source_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "source": "unknown",
+    "collected_at": "2026-12-03T09:48:40.411232+00:00",
+    "analyzed_at": "2026-12-03T09:48:40.411232+00:00",
+    "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1014,
+      "score": null,
+      "author": null,
+      "language": "HTML"
+    }
+  },
+  {
+    "id": "28a6398f-c892-4450-b8bb-8ce9e0534342",
+    "title": "finiteloop/truss",
+    "source_url": "https://github.com/finiteloop/truss",
+    "source": "unknown",
+    "collected_at": "2026-12-03T09:48:41.599122+00:00",
+    "analyzed_at": "2026-12-03T09:48:41.599122+00:00",
+    "summary": "Truss is a programming language designed for agent-written software",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 677,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "1d780f7d-91f4-4521-9d9c-377d4afdb992",
+    "title": "Futureppo/fuck_baidunetdisk",
+    "source_url": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "source": "unknown",
+    "collected_at": "2026-12-03T09:48:42.785837+00:00",
+    "analyzed_at": "2026-12-03T09:48:42.785837+00:00",
+    "summary": "去你妈的限速，百度网盘不限速下载！",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 622,
+      "score": null,
+      "author": null,
+      "language": "Go"
+    }
+  },
+  {
+    "id": "7fa009db-169d-437e-9e09-aa4df44000fc",
+    "title": "firecrawl/yoji",
+    "source_url": "https://github.com/firecrawl/yoji",
+    "source": "unknown",
+    "collected_at": "2026-12-03T09:48:43.984875+00:00",
+    "analyzed_at": "2026-12-03T09:48:43.984875+00:00",
+    "summary": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 508,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "8297311c-b4d1-479e-92fc-4176b496778b",
+    "title": "nullmoth/daisy",
+    "source_url": "https://github.com/nullmoth/daisy",
+    "source": "unknown",
+    "collected_at": "2026-12-03T09:48:45.198491+00:00",
+    "analyzed_at": "2026-12-03T09:48:45.198491+00:00",
+    "summary": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 495,
+      "score": null,
+      "author": null,
+      "language": "C"
+    }
+  },
+  {
+    "id": "51df0ca8-a23d-44be-9801-0f24a0d25504",
+    "title": "Lilpez/LPZ-Framegen",
+    "source_url": "https://github.com/Lilpez/LPZ-Framegen",
+    "source": "unknown",
+    "collected_at": "2026-12-03T09:48:46.392065+00:00",
+    "analyzed_at": "2026-12-03T09:48:46.392065+00:00",
+    "summary": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 481,
+      "score": null,
+      "author": null,
+      "language": "C"
+    }
+  },
+  {
+    "id": "b2a71034-aa8b-48f7-a23a-1a3420128ee4",
+    "title": "Booting an LLM Straight from UEFI",
+    "source_url": "https://twitter.com/superalesha/status/2128183560922444243",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:47.602619+00:00",
+    "analyzed_at": "2026-12-03T09:48:47.602619+00:00",
+    "summary": "Article URL: https://twitter.com/superalesha/status/2128183560922444243\nComments URL: https://news.ycombinator.com/item?id=50743189\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "asilis",
+      "language": null
+    }
+  },
+  {
+    "id": "5add2f57-2296-42a4-a2b2-c8490365c2f1",
+    "title": "RTK 1.3 – Rust CLI proxy that cuts LLM token usage",
+    "source_url": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:48.789911+00:00",
+    "analyzed_at": "2026-12-03T09:48:48.789911+00:00",
+    "summary": "Article URL: https://github.com/rtk-ai/rtk/releases/tag/v1.3.0\nComments URL: https://news.ycombinator.com/item?id=50742692\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "patrick_rtk",
+      "language": null
+    }
+  },
+  {
+    "id": "ac19c7c1-a10f-47db-b636-0cc6bcb8a5dd",
+    "title": "We ship terabyte LLM models 50x faster",
+    "source_url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:49.984553+00:00",
+    "analyzed_at": "2026-12-03T09:48:49.984553+00:00",
+    "summary": "Article URL: https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster\nComments URL: https://news.ycombinator.com/item?id=50740540\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Jasonsf737",
+      "language": null
+    }
+  },
+  {
+    "id": "9314d4c1-8064-402f-8815-6e0725a4d592",
+    "title": "Tor adopts Agent guidelines for LLM assisted contribution",
+    "source_url": "https://gitlab.torproject.org/tpo/core/tor/-/blob/main/doc/HACKING/AgentPlanningWorkflow.md",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:51.181119+00:00",
+    "analyzed_at": "2026-12-03T09:48:51.181119+00:00",
+    "summary": "Article URL: https://gitlab.torproject.org/tpo/core/tor/-/blob/main/doc/HACKING/AgentPlanningWorkflow.md\nComments URL: https://news.ycombinator.com/item?id=50735685\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "rustyhancock",
+      "language": null
+    }
+  },
+  {
+    "id": "92f767e5-eb16-4d0e-a9f2-a5cf3f1d80ed",
+    "title": "Plato's Key: One Rotation Lets One LLM Use Another's Memory",
+    "source_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:52.375539+00:00",
+    "analyzed_at": "2026-12-03T09:48:52.375539+00:00",
+    "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\nComments URL: https://news.ycombinator.com/item?id=50735139\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "cybermango",
+      "language": null
+    }
+  },
+  {
+    "id": "c219ac9d-50be-4851-bf72-4e47ee6cc975",
+    "title": "Tracing LLM lineage using their weights",
+    "source_url": "https://matthewritch.com/blog/2026/12/01/Spanner-LLM-Lineage/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:53.571175+00:00",
+    "analyzed_at": "2026-12-03T09:48:53.571175+00:00",
+    "summary": "Article URL: https://matthewritch.com/blog/2026/12/01/Spanner-LLM-Lineage/\nComments URL: https://news.ycombinator.com/item?id=50733999\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mdritch",
+      "language": null
+    }
+  },
+  {
+    "id": "83f21fd0-7728-4337-913c-2dcad83712ab",
+    "title": "I tried billing LLM inference by the GPU-hour; it ended up tracking per-token",
+    "source_url": "https://davidbarajas.com/writing/tokens-are-just-gpu-seconds-in-disguise/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:54.762614+00:00",
+    "analyzed_at": "2026-12-03T09:48:54.762614+00:00",
+    "summary": "Article URL: https://davidbarajas.com/writing/tokens-are-just-gpu-seconds-in-disguise/\nComments URL: https://news.ycombinator.com/item?id=50733887\nPoints: 3\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "dabbz",
+      "language": null
+    }
+  },
+  {
+    "id": "830084ba-5368-47c7-800c-36055a059afc",
+    "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+    "source_url": "https://getresident.app",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:55.952648+00:00",
+    "analyzed_at": "2026-12-03T09:48:55.952648+00:00",
+    "summary": "Hey HN!TL;DR: I built an app that puts a real harness around models that run with as little as 1GB of memory that can do real work (like using and loading 70+ tools from MCP servers like Linear and Gi",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "pamplemeese",
+      "language": null
+    }
+  },
+  {
+    "id": "c9ab075e-e330-4ff3-9b59-d6c5a80120be",
+    "title": "SubQSavant: 4M Context Window LLM",
+    "source_url": "https://subq.ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:57.142233+00:00",
+    "analyzed_at": "2026-12-03T09:48:57.142233+00:00",
+    "summary": "Article URL: https://subq.ai/\nComments URL: https://news.ycombinator.com/item?id=50731233\nPoints: 57\n# Comments: 15",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sunbum",
+      "language": null
+    }
+  },
+  {
+    "id": "a5842747-fc12-4c20-a3eb-0bc971a07c95",
+    "title": "Frontier LLM behavior changed in 2026",
+    "source_url": "https://vegardstikbakke.com/llm-evolution-2026/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:58.329310+00:00",
+    "analyzed_at": "2026-12-03T09:48:58.329310+00:00",
+    "summary": "Article URL: https://vegardstikbakke.com/llm-evolution-2026/\nComments URL: https://news.ycombinator.com/item?id=50729800\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "tosh",
+      "language": null
+    }
+  },
+  {
+    "id": "0edba774-9078-4032-84ad-8a06c4cf2ad4",
+    "title": "Show HN: LLM API prices, each with the quote, page and date it was read from",
+    "source_url": "https://aisignalhq.com/api-pricing/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:48:59.517069+00:00",
+    "analyzed_at": "2026-12-03T09:48:59.517069+00:00",
+    "summary": "Article URL: https://aisignalhq.com/api-pricing/\nComments URL: https://news.ycombinator.com/item?id=50728179\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "alvarolucero",
+      "language": null
+    }
+  },
+  {
+    "id": "6b226e2d-a8e0-44d5-9c21-de5e54259e7f",
+    "title": "Is Curriculum Learning in LLM pre-training still a thing? I ran some experiments",
+    "source_url": "https://miguelconner.substack.com/p/experiment-easy-to-hard-curriculum",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:49:00.709277+00:00",
+    "analyzed_at": "2026-12-03T09:49:00.709277+00:00",
+    "summary": "Article URL: https://miguelconner.substack.com/p/experiment-easy-to-hard-curriculum\nComments URL: https://news.ycombinator.com/item?id=50727860\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "dothereading",
+      "language": null
+    }
+  },
+  {
+    "id": "46162eb6-06f3-49c7-8238-93f0dccc8dd7",
+    "title": "An open-source scanner that finds wasted LLM tokens in your code",
+    "source_url": "https://github.com/florijan12/llm-cost-audit",
+    "source": "hacker_news",
+    "collected_at": "2026-12-03T09:49:01.900623+00:00",
+    "analyzed_at": "2026-12-03T09:49:01.900623+00:00",
+    "summary": "Article URL: https://github.com/florijan12/llm-cost-audit\nComments URL: https://news.ycombinator.com/item?id=50727063\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "florijan12",
+      "language": null
+    }
+  }
+]

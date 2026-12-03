@@ -1,0 +1,187 @@
+{
+  "source": "rss",
+  "skill": "rss",
+  "collected_at": "2026-12-03T09:48:38.302340+00:00",
+  "items": [
+    {
+      "name": "Booting an LLM Straight from UEFI",
+      "url": "https://twitter.com/superalesha/status/2128183560922444243",
+      "summary": "Article URL: https://twitter.com/superalesha/status/2128183560922444243\nComments URL: https://news.ycombinator.com/item?id=50743189\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "asilis",
+      "published": "Thu, 03 Dec 2026 09:39:59 +0000"
+    },
+    {
+      "name": "RTK 1.3 – Rust CLI proxy that cuts LLM token usage",
+      "url": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0",
+      "summary": "Article URL: https://github.com/rtk-ai/rtk/releases/tag/v1.3.0\nComments URL: https://news.ycombinator.com/item?id=50742692\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "patrick_rtk",
+      "published": "Thu, 03 Dec 2026 08:43:02 +0000"
+    },
+    {
+      "name": "We ship terabyte LLM models 50x faster",
+      "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+      "summary": "Article URL: https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster\nComments URL: https://news.ycombinator.com/item?id=50740540\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Jasonsf737",
+      "published": "Thu, 03 Dec 2026 03:56:19 +0000"
+    },
+    {
+      "name": "Tor adopts Agent guidelines for LLM assisted contribution",
+      "url": "https://gitlab.torproject.org/tpo/core/tor/-/blob/main/doc/HACKING/AgentPlanningWorkflow.md",
+      "summary": "Article URL: https://gitlab.torproject.org/tpo/core/tor/-/blob/main/doc/HACKING/AgentPlanningWorkflow.md\nComments URL: https://news.ycombinator.com/item?id=50735685\nPoints: 3\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "rustyhancock",
+      "published": "Wed, 02 Dec 2026 20:35:01 +0000"
+    },
+    {
+      "name": "Plato's Key: One Rotation Lets One LLM Use Another's Memory",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\nComments URL: https://news.ycombinator.com/item?id=50735139\nPoints: 3\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "cybermango",
+      "published": "Wed, 02 Dec 2026 20:05:02 +0000"
+    },
+    {
+      "name": "Tracing LLM lineage using their weights",
+      "url": "https://matthewritch.com/blog/2026/12/01/Spanner-LLM-Lineage/",
+      "summary": "Article URL: https://matthewritch.com/blog/2026/12/01/Spanner-LLM-Lineage/\nComments URL: https://news.ycombinator.com/item?id=50733999\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "mdritch",
+      "published": "Wed, 02 Dec 2026 18:59:34 +0000"
+    },
+    {
+      "name": "I tried billing LLM inference by the GPU-hour; it ended up tracking per-token",
+      "url": "https://davidbarajas.com/writing/tokens-are-just-gpu-seconds-in-disguise/",
+      "summary": "Article URL: https://davidbarajas.com/writing/tokens-are-just-gpu-seconds-in-disguise/\nComments URL: https://news.ycombinator.com/item?id=50733887\nPoints: 3\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "dabbz",
+      "published": "Wed, 02 Dec 2026 18:53:21 +0000"
+    },
+    {
+      "name": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+      "url": "https://getresident.app",
+      "summary": "Hey HN!TL;DR: I built an app that puts a real harness around models that run with as little as 1GB of memory that can do real work (like using and loading 70+ tools from MCP servers like Linear and Gi",
+      "source": "hacker_news",
+      "score": null,
+      "author": "pamplemeese",
+      "published": "Wed, 02 Dec 2026 18:03:35 +0000"
+    },
+    {
+      "name": "SubQSavant: 4M Context Window LLM",
+      "url": "https://subq.ai/",
+      "summary": "Article URL: https://subq.ai/\nComments URL: https://news.ycombinator.com/item?id=50731233\nPoints: 57\n# Comments: 15",
+      "source": "hacker_news",
+      "score": null,
+      "author": "sunbum",
+      "published": "Wed, 02 Dec 2026 16:21:27 +0000"
+    },
+    {
+      "name": "Frontier LLM behavior changed in 2026",
+      "url": "https://vegardstikbakke.com/llm-evolution-2026/",
+      "summary": "Article URL: https://vegardstikbakke.com/llm-evolution-2026/\nComments URL: https://news.ycombinator.com/item?id=50729800\nPoints: 3\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "tosh",
+      "published": "Wed, 02 Dec 2026 14:57:23 +0000"
+    },
+    {
+      "name": "Show HN: LLM API prices, each with the quote, page and date it was read from",
+      "url": "https://aisignalhq.com/api-pricing/",
+      "summary": "Article URL: https://aisignalhq.com/api-pricing/\nComments URL: https://news.ycombinator.com/item?id=50728179\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "alvarolucero",
+      "published": "Wed, 02 Dec 2026 12:21:52 +0000"
+    },
+    {
+      "name": "Is Curriculum Learning in LLM pre-training still a thing? I ran some experiments",
+      "url": "https://miguelconner.substack.com/p/experiment-easy-to-hard-curriculum",
+      "summary": "Article URL: https://miguelconner.substack.com/p/experiment-easy-to-hard-curriculum\nComments URL: https://news.ycombinator.com/item?id=50727860\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "dothereading",
+      "published": "Wed, 02 Dec 2026 11:42:09 +0000"
+    },
+    {
+      "name": "An open-source scanner that finds wasted LLM tokens in your code",
+      "url": "https://github.com/florijan12/llm-cost-audit",
+      "summary": "Article URL: https://github.com/florijan12/llm-cost-audit\nComments URL: https://news.ycombinator.com/item?id=50727063\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "florijan12",
+      "published": "Wed, 02 Dec 2026 09:39:03 +0000"
+    },
+    {
+      "name": "Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash",
+      "url": "https://troupekit.org",
+      "summary": "Article URL: https://troupekit.org\nComments URL: https://news.ycombinator.com/item?id=50726942\nPoints: 3\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "ChaoticQubit",
+      "published": "Wed, 02 Dec 2026 09:19:54 +0000"
+    },
+    {
+      "name": "Deterministic pre-execution gate vs. LLM refusal on identical grid JSON",
+      "url": "https://github.com/panxnubis/MidnightSun",
+      "summary": "Article URL: https://github.com/panxnubis/MidnightSun\nComments URL: https://news.ycombinator.com/item?id=50726487\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "midnightsuncorp",
+      "published": "Wed, 02 Dec 2026 08:09:37 +0000"
+    },
+    {
+      "name": "Heretic: Complete Guide to Automatic LLM Censorship Removal",
+      "url": "https://explainx.ai/blog/heretic-llm-abliteration-guide-2026",
+      "summary": "Article URL: https://explainx.ai/blog/heretic-llm-abliteration-guide-2026\nComments URL: https://news.ycombinator.com/item?id=50725016\nPoints: 4\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Alien1Being",
+      "published": "Wed, 02 Dec 2026 04:27:42 +0000"
+    },
+    {
+      "name": "LLM Inference Engineering Roadmap",
+      "url": "https://machinelearningmastery.com/llm-inference-engineering-roadmap/",
+      "summary": "Article URL: https://machinelearningmastery.com/llm-inference-engineering-roadmap/\nComments URL: https://news.ycombinator.com/item?id=50723665\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "eigenBasis",
+      "published": "Wed, 02 Dec 2026 01:09:39 +0000"
+    },
+    {
+      "name": "When LLM Decompilers Recompile More and Preserve Less",
+      "url": "https://arxiv.org/abs/2609.05370",
+      "summary": "Article URL: https://arxiv.org/abs/2609.05370\nComments URL: https://news.ycombinator.com/item?id=50723500\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "matt_d",
+      "published": "Wed, 02 Dec 2026 00:51:29 +0000"
+    },
+    {
+      "name": "When an LLM gets the answer wrong, a score doesn't tell you why",
+      "url": "https://tech.affirm.com/from-customer-conversations-to-merchant-risk-signals-1fd161cbb991",
+      "summary": "Article URL: https://tech.affirm.com/from-customer-conversations-to-merchant-risk-signals-1fd161cbb991\nComments URL: https://news.ycombinator.com/item?id=50723234\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "alexanderstatni",
+      "published": "Wed, 02 Dec 2026 00:24:12 +0000"
+    },
+    {
+      "name": "Bel-0 is the first end-to-end encrypted LLM",
+      "url": "https://bel.belfortlabs.com/about/how-bel-0-works",
+      "summary": "Article URL: https://bel.belfortlabs.com/about/how-bel-0-works\nComments URL: https://news.ycombinator.com/item?id=50722108\nPoints: 2\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "cpeterso",
+      "published": "Tue, 01 Dec 2026 22:42:54 +0000"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-03T09:47:37.128834+00:00",
+  "items": [
+    {
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 2405,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ]
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "stars": 1014,
+      "language": "HTML",
+      "topics": []
+    },
+    {
+      "name": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "summary": "Truss is a programming language designed for agent-written software",
+      "stars": 677,
+      "language": "Rust",
+      "topics": []
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "summary": "去你妈的限速，百度网盘不限速下载！",
+      "stars": 622,
+      "language": "Go",
+      "topics": [
+        "baidu",
+        "baidu-api",
+        "baidu-netdisk",
+        "baidu-pan",
+        "baidunetdisk",
+        "baidupan"
+      ]
+    },
+    {
+      "name": "firecrawl/yoji",
+      "url": "https://github.com/firecrawl/yoji",
+      "summary": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+      "stars": 508,
+      "language": "TypeScript",
+      "topics": []
+    },
+    {
+      "name": "nullmoth/daisy",
+      "url": "https://github.com/nullmoth/daisy",
+      "summary": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+      "stars": 495,
+      "language": "C",
+      "topics": []
+    },
+    {
+      "name": "Lilpez/LPZ-Framegen",
+      "url": "https://github.com/Lilpez/LPZ-Framegen",
+      "summary": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard",
+      "stars": 481,
+      "language": "C",
+      "topics": [
+        "60fps",
+        "frame-generation",
+        "framegen",
+        "gpu",
+        "homebrew",
+        "neural-network",
+        "ps5",
+        "ps5-jailbreak",
+        "ps5-payload",
+        "shaders"
+      ]
+    }
+  ]
+}
