@@ -1,0 +1,116 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-04T16:38:16.163115+00:00",
+  "items": [
+    {
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "stars": 1240,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "summary": "Honeypots that hack the hacking agent back",
+      "stars": 755,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "stars": 750,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "dictation",
+        "telegram",
+        "whisper",
+        "windows"
+      ]
+    },
+    {
+      "name": "lumtekvn/lumreels",
+      "url": "https://github.com/lumtekvn/lumreels",
+      "summary": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+      "stars": 517,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "mcp",
+        "reels",
+        "short-video",
+        "text-to-video",
+        "video-generation",
+        "vietnamese",
+        "webgl"
+      ]
+    },
+    {
+      "name": "Swordpdf/ps5-mvfg",
+      "url": "https://github.com/Swordpdf/ps5-mvfg",
+      "summary": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
+      "stars": 500,
+      "language": "C",
+      "topics": []
+    },
+    {
+      "name": "JamesDimachkie/make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "summary": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "stars": 465,
+      "language": null,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "creative-coding",
+        "cursor",
+        "ffmpeg",
+        "motion-graphics",
+        "opengl",
+        "shaders",
+        "video",
+        "video-generation"
+      ]
+    },
+    {
+      "name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "stars": 438,
+      "language": "Python",
+      "topics": [
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai",
+        "nvr",
+        "ollama",
+        "onvif",
+        "pgvector",
+        "proxmox",
+        "security-camera",
+        "self-hosted",
+        "ubiquiti",
+        "unifi",
+        "unifi-protect",
+        "unraid"
+      ]
+    },
+    {
+      "name": "starx237/readable-ai-writing",
+      "url": "https://github.com/starx237/readable-ai-writing",
+      "summary": "解决 GPT 不说人话问题的强效 prompt",
+      "stars": 398,
+      "language": null,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "91a5fc6d-4bbb-4c4c-849a-e5c6f4d2508f",
+    "title": "luka0x12/Lyra",
+    "source_url": "https://github.com/luka0x12/Lyra",
+    "source": "unknown",
+    "collected_at": "2026-12-04T16:38:43.836195+00:00",
+    "analyzed_at": "2026-12-04T16:38:43.836195+00:00",
+    "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1240,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "ba6eb148-0470-4817-9eb8-762501733652",
+    "title": "NebuSec/ArtexPot",
+    "source_url": "https://github.com/NebuSec/ArtexPot",
+    "source": "unknown",
+    "collected_at": "2026-12-04T16:38:45.088616+00:00",
+    "analyzed_at": "2026-12-04T16:38:45.088616+00:00",
+    "summary": "Honeypots that hack the hacking agent back",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 755,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "5fed8adc-d63d-4419-af01-ed9e3313b97f",
+    "title": "sarvarbekabdupattoyev/dictator-win",
+    "source_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+    "source": "unknown",
+    "collected_at": "2026-12-04T16:38:46.342886+00:00",
+    "analyzed_at": "2026-12-04T16:38:46.342886+00:00",
+    "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 750,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "3aa59c05-9d69-491a-98cb-298a1c4911fd",
+    "title": "lumtekvn/lumreels",
+    "source_url": "https://github.com/lumtekvn/lumreels",
+    "source": "unknown",
+    "collected_at": "2026-12-04T16:38:47.593983+00:00",
+    "analyzed_at": "2026-12-04T16:38:47.593983+00:00",
+    "summary": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 517,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "03ca4df1-a0e4-40dc-970d-5eb236278ea4",
+    "title": "Swordpdf/ps5-mvfg",
+    "source_url": "https://github.com/Swordpdf/ps5-mvfg",
+    "source": "unknown",
+    "collected_at": "2026-12-04T16:38:48.846085+00:00",
+    "analyzed_at": "2026-12-04T16:38:48.846085+00:00",
+    "summary": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 500,
+      "score": null,
+      "author": null,
+      "language": "C"
+    }
+  },
+  {
+    "id": "8fd7f47a-af8b-46bc-bc26-c4ce7808002f",
+    "title": "JamesDimachkie/make-the-film",
+    "source_url": "https://github.com/JamesDimachkie/make-the-film",
+    "source": "unknown",
+    "collected_at": "2026-12-04T16:38:50.103933+00:00",
+    "analyzed_at": "2026-12-04T16:38:50.103933+00:00",
+    "summary": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 465,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "f760e1ab-9767-4826-81a4-63bacbad518c",
+    "title": "seeARMS/keystone",
+    "source_url": "https://github.com/seeARMS/keystone",
+    "source": "unknown",
+    "collected_at": "2026-12-04T16:38:51.336568+00:00",
+    "analyzed_at": "2026-12-04T16:38:51.336568+00:00",
+    "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 438,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "56f663b9-28ee-4bfe-97c3-51b9807ec58f",
+    "title": "starx237/readable-ai-writing",
+    "source_url": "https://github.com/starx237/readable-ai-writing",
+    "source": "unknown",
+    "collected_at": "2026-12-04T16:38:52.569621+00:00",
+    "analyzed_at": "2026-12-04T16:38:52.569621+00:00",
+    "summary": "解决 GPT 不说人话问题的强效 prompt",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 398,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  }
+]
