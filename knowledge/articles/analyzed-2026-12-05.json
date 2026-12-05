@@ -1,0 +1,422 @@
+[
+  {
+    "id": "5164b13a-c177-441e-abbc-1f1c08e639ae",
+    "title": "openai/mcpfs",
+    "source_url": "https://github.com/openai/mcpfs",
+    "source": "unknown",
+    "collected_at": "2026-12-05T16:48:01.408718+00:00",
+    "analyzed_at": "2026-12-05T16:48:01.408718+00:00",
+    "summary": "MCP Filesystem Tools",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 955,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "4e26f1f1-2287-4b8e-9b6f-0d12b6ad5357",
+    "title": "rinbayconra1977/mit-institute-free-ai-api",
+    "source_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+    "source": "unknown",
+    "collected_at": "2026-12-05T16:48:02.755860+00:00",
+    "analyzed_at": "2026-12-05T16:48:02.755860+00:00",
+    "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 730,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "0081e6b2-63d2-4f55-bc55-95107c9894db",
+    "title": "okimesem1983/blender-ai-mcp-addon",
+    "source_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "source": "unknown",
+    "collected_at": "2026-12-05T16:48:03.937548+00:00",
+    "analyzed_at": "2026-12-05T16:48:03.937548+00:00",
+    "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 719,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "2599b393-8cbe-4b9c-bef2-e9a2cca6107b",
+    "title": "GTA-Vl-Port-PC/.github",
+    "source_url": "https://github.com/GTA-Vl-Port-PC/.github",
+    "source": "unknown",
+    "collected_at": "2026-12-05T16:48:05.255629+00:00",
+    "analyzed_at": "2026-12-05T16:48:05.255629+00:00",
+    "summary": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 713,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "e7153fcc-72fd-49b6-9ac5-7445a75f9837",
+    "title": "DimitriFourny/vibeOS",
+    "source_url": "https://github.com/DimitriFourny/vibeOS",
+    "source": "unknown",
+    "collected_at": "2026-12-05T16:48:06.422406+00:00",
+    "analyzed_at": "2026-12-05T16:48:06.422406+00:00",
+    "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 523,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "438d9355-26a9-4f63-94d0-d055eaee7cd0",
+    "title": "First-ever AI movie hits theaters as Hollywood grapples with AI use",
+    "source_url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:07.589555+00:00",
+    "analyzed_at": "2026-12-05T16:48:07.589555+00:00",
+    "summary": "Article URL: https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/\nComments URL: https://news.ycombinator.com/item?id=50775242\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "satvikpendem",
+      "language": null
+    }
+  },
+  {
+    "id": "6fbfd482-f5be-4b1f-998f-298d4c096157",
+    "title": "Show HN: Open Academy, a structured way to learn anything with AI",
+    "source_url": "https://openacademy.dev/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:08.762029+00:00",
+    "analyzed_at": "2026-12-05T16:48:08.762029+00:00",
+    "summary": "Article URL: https://openacademy.dev/\nComments URL: https://news.ycombinator.com/item?id=50775155\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Jonathanvw",
+      "language": null
+    }
+  },
+  {
+    "id": "4c046052-cb6c-4358-81d0-31eabac1461b",
+    "title": "Microsoft Patents AI That Can Rewrite Your Words Live – and Make Your Lips Match",
+    "source_url": "https://www.computerworld.com/article/4244752/microsoft-files-patent-for-ai-that-can-alter-what-people-say-during-live-broadcasts.html",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:09.944610+00:00",
+    "analyzed_at": "2026-12-05T16:48:09.944610+00:00",
+    "summary": "Article URL: https://www.computerworld.com/article/4244752/microsoft-files-patent-for-ai-that-can-alter-what-people-say-during-live-broadcasts.html\nComments URL: https://news.ycombinator.com/item?id=5",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mrkn1",
+      "language": null
+    }
+  },
+  {
+    "id": "38a75d86-7403-4812-8d54-1e8aca68f972",
+    "title": "AI notetakers are spreading at work. The legal risks are growing",
+    "source_url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:11.111586+00:00",
+    "analyzed_at": "2026-12-05T16:48:11.111586+00:00",
+    "summary": "Article URL: https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html\nComments URL: https://news.ycombinator.com/item?id=50774786\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gwu78",
+      "language": null
+    }
+  },
+  {
+    "id": "55f9ed8c-5a71-485c-8324-c4c16a332922",
+    "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+    "source_url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:12.279675+00:00",
+    "analyzed_at": "2026-12-05T16:48:12.279675+00:00",
+    "summary": "Article URL: https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/\nComments URL: https://news.ycombinator.com/item?id=507745",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gwu78",
+      "language": null
+    }
+  },
+  {
+    "id": "c876c24d-e552-4769-928b-cb23770f9d80",
+    "title": "Crypto's Crisis of Faith Deepens as AI Threatens to Crack Code",
+    "source_url": "https://news.bloomberglaw.com/crypto/cryptos-crisis-of-faith-deepens-as-ai-threatens-to-crack-code",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:13.459408+00:00",
+    "analyzed_at": "2026-12-05T16:48:13.459408+00:00",
+    "summary": "Article URL: https://news.bloomberglaw.com/crypto/cryptos-crisis-of-faith-deepens-as-ai-threatens-to-crack-code\nComments URL: https://news.ycombinator.com/item?id=50774542\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gwu78",
+      "language": null
+    }
+  },
+  {
+    "id": "25344b29-58f0-49eb-96cc-ab91c1efe60c",
+    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+    "source_url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:14.637605+00:00",
+    "analyzed_at": "2026-12-05T16:48:14.637605+00:00",
+    "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/\nComments URL: https://news.ycombinator.com/item?id=50774533\nPoints: 27\n",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "ClearwayLaw",
+      "language": null
+    }
+  },
+  {
+    "id": "6f319788-8bf6-4f40-9305-4e35e3c613ab",
+    "title": "AI data centers are paying up to 20x more than homebuilders for land",
+    "source_url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:15.810081+00:00",
+    "analyzed_at": "2026-12-05T16:48:15.810081+00:00",
+    "summary": "Article URL: https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo\nComments URL: https://news.ycombinator.com/item?id=50774430\nPoints: 11\n# Comments",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gwu78",
+      "language": null
+    }
+  },
+  {
+    "id": "830bb411-c7d4-4e97-bb4d-57a5b5875dce",
+    "title": "MI6 chief warns of catastrophic risks of AI",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:16.983706+00:00",
+    "analyzed_at": "2026-12-05T16:48:16.983706+00:00",
+    "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning\nComments URL: https://news.ycombinator.com/item?id=50774007\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "amelius",
+      "language": null
+    }
+  },
+  {
+    "id": "7b7abfae-82f1-456c-b513-761538b54e24",
+    "title": "Chamberlain giving itself permanent license to your data: may use it to train AI",
+    "source_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:18.150872+00:00",
+    "analyzed_at": "2026-12-05T16:48:18.150872+00:00",
+    "summary": "Article URL: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license\nComments URL: https://news.ycombinator.com/item?id=50773995\nPoints: 2\n# ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "bookofjoe",
+      "language": null
+    }
+  },
+  {
+    "id": "3f51309b-1005-447f-9e64-a871d081ef55",
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "source_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:19.318021+00:00",
+    "analyzed_at": "2026-12-05T16:48:19.318021+00:00",
+    "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442\nComments URL: https://news.ycombinator.com/item?id=50773867\nPoints: 7\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "rbanffy",
+      "language": null
+    }
+  },
+  {
+    "id": "9a1567c0-cbaf-46f3-9a49-5687e9e99495",
+    "title": "Orbital AI compute is a chip-temperature problem: radiator mass per megawatt",
+    "source_url": "https://theorbiteconomy.com/research/orbital-ai-heat",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:20.497250+00:00",
+    "analyzed_at": "2026-12-05T16:48:20.497250+00:00",
+    "summary": "Article URL: https://theorbiteconomy.com/research/orbital-ai-heat\nComments URL: https://news.ycombinator.com/item?id=50773732\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "theorbiteconomy",
+      "language": null
+    }
+  },
+  {
+    "id": "57578ca0-a546-495f-9e91-79644d5fccd7",
+    "title": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble",
+    "source_url": "https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:21.668825+00:00",
+    "analyzed_at": "2026-12-05T16:48:21.668825+00:00",
+    "summary": "Article URL: https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/\nComments URL: https://news.ycombinator.com/item?id=50773507\nPoints: 2\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "cdrnsf",
+      "language": null
+    }
+  },
+  {
+    "id": "ecc53ad4-89f5-4db7-af72-c33ef6936086",
+    "title": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall",
+    "source_url": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:22.839073+00:00",
+    "analyzed_at": "2026-12-05T16:48:22.839073+00:00",
+    "summary": "Article URL: https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/\nComments URL: https://news.ycombinator.com/item?id=5077345",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sanderhovden",
+      "language": null
+    }
+  },
+  {
+    "id": "c4bec911-1615-4aae-a411-958c6805de4e",
+    "title": "AI startups raise faster mostly because they're younger",
+    "source_url": "https://datahyena.com/research/venture-now-runs-on-two-clocks/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-05T16:48:24.017695+00:00",
+    "analyzed_at": "2026-12-05T16:48:24.017695+00:00",
+    "summary": "Article URL: https://datahyena.com/research/venture-now-runs-on-two-clocks/\nComments URL: https://news.ycombinator.com/item?id=50773110\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "ghostfoxgod",
+      "language": null
+    }
+  }
+]

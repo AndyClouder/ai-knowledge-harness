@@ -1,0 +1,102 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-05T16:47:37.821774+00:00",
+  "items": [
+    {
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "summary": "MCP Filesystem Tools",
+      "stars": 955,
+      "language": "Rust",
+      "topics": []
+    },
+    {
+      "name": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "stars": 730,
+      "language": null,
+      "topics": [
+        "ai-api",
+        "ai-models",
+        "api-gateway",
+        "artificial-intelligence",
+        "chatbot",
+        "claude",
+        "developer-tools",
+        "free-ai",
+        "free-api",
+        "free-llm",
+        "glm",
+        "gpt",
+        "institute",
+        "institute-of-technology",
+        "llm",
+        "llm-api",
+        "massachusetts-institute-of-technology",
+        "mit",
+        "openai-compatible",
+        "opencode"
+      ]
+    },
+    {
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
+      "stars": 719,
+      "language": null,
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin",
+        "blender-scripting",
+        "bpy",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-for-blender",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "opencode"
+      ]
+    },
+    {
+      "name": "GTA-Vl-Port-PC/.github",
+      "url": "https://github.com/GTA-Vl-Port-PC/.github",
+      "summary": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+      "stars": 713,
+      "language": null,
+      "topics": [
+        "cyberleak-launcher",
+        "game-software",
+        "grand-theft-auto",
+        "grand-theft-auto-v",
+        "gta",
+        "gta-six-pc",
+        "gta-v-windows",
+        "gta-vi-pc-hype",
+        "gta6-pc-port-windows",
+        "gtaiv",
+        "gtapc",
+        "leaked-assets"
+      ]
+    },
+    {
+      "name": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "stars": 523,
+      "language": "Rust",
+      "topics": []
+    }
+  ]
+}
