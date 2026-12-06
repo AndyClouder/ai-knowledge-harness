@@ -1,0 +1,25 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-06T16:47:46.987979+00:00",
+  "items": [
+    {
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "summary": "Making things with agents.",
+      "stars": 1384,
+      "language": "Markdown",
+      "topics": [
+        "skills"
+      ]
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "summary": "An Agent Skill for making pixel art games and animations",
+      "stars": 706,
+      "language": "JavaScript",
+      "topics": []
+    }
+  ]
+}

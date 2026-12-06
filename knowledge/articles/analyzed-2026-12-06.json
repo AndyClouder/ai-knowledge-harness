@@ -1,0 +1,401 @@
+[
+  {
+    "id": "09f9b79d-a31c-4544-b61e-eb49341c2bc5",
+    "title": "ibelick/skills",
+    "source_url": "https://github.com/ibelick/skills",
+    "source": "unknown",
+    "collected_at": "2026-12-06T16:48:11.785678+00:00",
+    "analyzed_at": "2026-12-06T16:48:11.785678+00:00",
+    "summary": "Making things with agents.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1384,
+      "score": null,
+      "author": null,
+      "language": "Markdown"
+    }
+  },
+  {
+    "id": "5d17064c-86ae-46bd-8901-a68f3abe1b33",
+    "title": "xikhar/pixelcore",
+    "source_url": "https://github.com/xikhar/pixelcore",
+    "source": "unknown",
+    "collected_at": "2026-12-06T16:48:12.999480+00:00",
+    "analyzed_at": "2026-12-06T16:48:12.999480+00:00",
+    "summary": "An Agent Skill for making pixel art games and animations",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 706,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "32161045-aed3-465d-8118-aa33bb7846ec",
+    "title": "The NSA just exposed the whole AI shitshow [video]",
+    "source_url": "https://www.youtube.com/watch?v=FgAE-TbwCDY",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:14.228502+00:00",
+    "analyzed_at": "2026-12-06T16:48:14.228502+00:00",
+    "summary": "Article URL: https://www.youtube.com/watch?v=FgAE-TbwCDY\nComments URL: https://news.ycombinator.com/item?id=50785208\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Bender",
+      "language": null
+    }
+  },
+  {
+    "id": "7f3a84ee-ca38-4f37-bb9f-ba3858debdc6",
+    "title": "Protesters march in London to demand AI regulation",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:15.453733+00:00",
+    "analyzed_at": "2026-12-06T16:48:15.453733+00:00",
+    "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation\nComments URL: https://news.ycombinator.com/item?id=50785156\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "pseudolus",
+      "language": null
+    }
+  },
+  {
+    "id": "28ac5e7e-3833-4b9b-b095-786b4473445b",
+    "title": "Economists study AI's effect on labour. Now it is coming for their jobs",
+    "source_url": "https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:16.665333+00:00",
+    "analyzed_at": "2026-12-06T16:48:16.665333+00:00",
+    "summary": "Article URL: https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da\nComments URL: https://news.ycombinator.com/item?id=50784966\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mooreds",
+      "language": null
+    }
+  },
+  {
+    "id": "d455becf-3c51-417d-8b31-fd0df526c29a",
+    "title": "Pleione: AI Playground with Community",
+    "source_url": "https://getpleione.com/en",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:17.877208+00:00",
+    "analyzed_at": "2026-12-06T16:48:17.877208+00:00",
+    "summary": "Article URL: https://getpleione.com/en\nComments URL: https://news.ycombinator.com/item?id=50784913\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "octemberr",
+      "language": null
+    }
+  },
+  {
+    "id": "3f41d28f-706c-492e-9ec7-989760f340bc",
+    "title": "The first archive for AI-generated math with anonymous submissions",
+    "source_url": "https://anonymath.ai",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:19.079023+00:00",
+    "analyzed_at": "2026-12-06T16:48:19.079023+00:00",
+    "summary": "Article URL: https://anonymath.ai\nComments URL: https://news.ycombinator.com/item?id=50784876\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "_skyforest",
+      "language": null
+    }
+  },
+  {
+    "id": "30174f33-aa48-4f88-8fda-7856ed1e859a",
+    "title": "Show HN: Overload – Mac battery manager showing AI agent usage in % per hour",
+    "source_url": "https://overloadmac.com/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:20.294637+00:00",
+    "analyzed_at": "2026-12-06T16:48:20.294637+00:00",
+    "summary": "Article URL: https://overloadmac.com/\nComments URL: https://news.ycombinator.com/item?id=50784763\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "tudorbuildsai",
+      "language": null
+    }
+  },
+  {
+    "id": "29b9b1cc-b219-4447-923c-2c85501880e8",
+    "title": "Software factory is a conversion funnel for AI agents",
+    "source_url": "https://matmati.dev/posts/software-factory-is-a-conversion-funnel/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:21.506145+00:00",
+    "analyzed_at": "2026-12-06T16:48:21.506145+00:00",
+    "summary": "Article URL: https://matmati.dev/posts/software-factory-is-a-conversion-funnel/\nComments URL: https://news.ycombinator.com/item?id=50784534\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "ralfhn",
+      "language": null
+    }
+  },
+  {
+    "id": "ef867109-134c-4165-b14a-45d0e6ff586b",
+    "title": "OpenOffice's Volunteers Walked Out When Oracle Took over (AI Voice)",
+    "source_url": "https://www.youtube.com/watch?v=fD9qUS_RydY",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:22.710854+00:00",
+    "analyzed_at": "2026-12-06T16:48:22.710854+00:00",
+    "summary": "Article URL: https://www.youtube.com/watch?v=fD9qUS_RydY\nComments URL: https://news.ycombinator.com/item?id=50784509\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "initramfs",
+      "language": null
+    }
+  },
+  {
+    "id": "f6ee32b5-7c04-4250-a9e8-7fdc24e01fb4",
+    "title": "Oil and Water Moment of AI Companies",
+    "source_url": "https://www.infoq.com/articles/oil-water-moment-ai-architecture/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:24.085410+00:00",
+    "analyzed_at": "2026-12-06T16:48:24.085410+00:00",
+    "summary": "Article URL: https://www.infoq.com/articles/oil-water-moment-ai-architecture/\nComments URL: https://news.ycombinator.com/item?id=50784502\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "AIArchitect",
+      "language": null
+    }
+  },
+  {
+    "id": "29810ee1-f950-4e69-81ab-dc126f221784",
+    "title": "Apple Needs to Reinvent iOS for AI, Not Replace the iPhone",
+    "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:25.300576+00:00",
+    "analyzed_at": "2026-12-06T16:48:25.300576+00:00",
+    "summary": "Article URL: https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement\nComments URL: https://news.ycombinator.com/item?id=50",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mfiguiere",
+      "language": null
+    }
+  },
+  {
+    "id": "579ee055-3f31-487c-9e1e-4fd320c0163f",
+    "title": "Editors Should Reject Bad AI-Written Academic Articles Because They're Bad",
+    "source_url": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:26.504107+00:00",
+    "analyzed_at": "2026-12-06T16:48:26.504107+00:00",
+    "summary": "Article URL: https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written\nComments URL: https://news.ycombinator.com/item?id=50784070\nPoints: 9\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "km_im6y9ykc",
+      "language": null
+    }
+  },
+  {
+    "id": "d2afa48b-35ee-43ff-9c57-5c76c7b03158",
+    "title": "I let an AI agent organise my life and it became weirdly protective of me",
+    "source_url": "https://www.bbc.com/news/articles/cxvg21mzypyyo",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:27.719860+00:00",
+    "analyzed_at": "2026-12-06T16:48:27.719860+00:00",
+    "summary": "Article URL: https://www.bbc.com/news/articles/cxvg21mzypyyo\nComments URL: https://news.ycombinator.com/item?id=50783949\nPoints: 2\n# Comments: 2",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "saikatsg",
+      "language": null
+    }
+  },
+  {
+    "id": "0ee2a6e6-ec5e-4bbb-a3bf-02f0a64f8faf",
+    "title": "AI Is Transforming Sex Dolls into Romantic Companions",
+    "source_url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:28.924164+00:00",
+    "analyzed_at": "2026-12-06T16:48:28.924164+00:00",
+    "summary": "Article URL: https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/\nComments URL: https://news.ycombinator.com/item?id=50783794\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "blondie9x",
+      "language": null
+    }
+  },
+  {
+    "id": "87ce0c21-0626-40c4-8920-1609235bfa99",
+    "title": "Show HN: Maurice – open-source AI assistant that works from your own notes",
+    "source_url": "https://www.chezmaurice.eu/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:30.134315+00:00",
+    "analyzed_at": "2026-12-06T16:48:30.134315+00:00",
+    "summary": "Article URL: https://www.chezmaurice.eu/\nComments URL: https://news.ycombinator.com/item?id=50783739\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "ckemmler",
+      "language": null
+    }
+  },
+  {
+    "id": "5816e934-eacf-49fe-b34b-083524299445",
+    "title": "\"What Should I Do?\" Guidelines for Responsibly Integrating AI in SWE Engineering",
+    "source_url": "https://arxiv.org/abs/2611.28996",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:31.344485+00:00",
+    "analyzed_at": "2026-12-06T16:48:31.344485+00:00",
+    "summary": "Article URL: https://arxiv.org/abs/2611.28996\nComments URL: https://news.ycombinator.com/item?id=50783698\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "imakwana",
+      "language": null
+    }
+  },
+  {
+    "id": "7fdaffc2-5bab-4b77-912d-ae755baa632d",
+    "title": "The AI Initiative for Fundamental Science",
+    "source_url": "https://aifscience.org/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:32.548152+00:00",
+    "analyzed_at": "2026-12-06T16:48:32.548152+00:00",
+    "summary": "Article URL: https://aifscience.org/\nComments URL: https://news.ycombinator.com/item?id=50783613\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "artninja1988",
+      "language": null
+    }
+  },
+  {
+    "id": "7f3bd1ea-35c4-4e50-8b5d-e3a30937ac71",
+    "title": "UK business secretary rejects calls for new law to regulate AI",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+    "source": "hacker_news",
+    "collected_at": "2026-12-06T16:48:33.757892+00:00",
+    "analyzed_at": "2026-12-06T16:48:33.757892+00:00",
+    "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai\nComments URL: https://news.ycombinator.com/item?id=50783603\nPo",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "chrisjj",
+      "language": null
+    }
+  }
+]
