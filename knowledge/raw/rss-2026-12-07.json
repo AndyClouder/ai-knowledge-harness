@@ -1,0 +1,187 @@
+{
+  "source": "rss",
+  "skill": "rss",
+  "collected_at": "2026-12-07T21:23:10.153933+00:00",
+  "items": [
+    {
+      "name": "Show HN: Agent-librarian – find the stale notes in Claude Code's memory",
+      "url": "https://github.com/gesposito/agent-librarian",
+      "summary": "Article URL: https://github.com/gesposito/agent-librarian\nComments URL: https://news.ycombinator.com/item?id=50800707\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "tilt",
+      "published": "Mon, 07 Dec 2026 21:08:45 +0000"
+    },
+    {
+      "name": "Actava Agent Cloud automates FDE workflow",
+      "url": "https://cloud.actava.ai/",
+      "summary": "Article URL: https://cloud.actava.ai/\nComments URL: https://news.ycombinator.com/item?id=50799515\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Raven603",
+      "published": "Mon, 07 Dec 2026 19:38:16 +0000"
+    },
+    {
+      "name": "Google engineers build production AI agent loops",
+      "url": "https://twitter.com/GoogleCloudTech/status/2129999268446400616",
+      "summary": "Article URL: https://twitter.com/GoogleCloudTech/status/2129999268446400616\nComments URL: https://news.ycombinator.com/item?id=50799492\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "qainsights",
+      "published": "Mon, 07 Dec 2026 19:37:03 +0000"
+    },
+    {
+      "name": "Can the SRE agent build a better version of itself?",
+      "url": "https://cloudywithachanceoflatency.net/blog_06-sre-singularity.html",
+      "summary": "Article URL: https://cloudywithachanceoflatency.net/blog_06-sre-singularity.html\nComments URL: https://news.ycombinator.com/item?id=50799307\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "rixed",
+      "published": "Mon, 07 Dec 2026 19:24:21 +0000"
+    },
+    {
+      "name": "Squint · Design gallery your AI agent learns your taste from",
+      "url": "https://squint.to",
+      "summary": "Article URL: https://squint.to\nComments URL: https://news.ycombinator.com/item?id=50799134\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "handfuloflight",
+      "published": "Mon, 07 Dec 2026 19:09:38 +0000"
+    },
+    {
+      "name": "Show HN: Plasmite 2.0 – Schemaless IPC for agent swarms and small devices",
+      "url": "https://github.com/sandover/plasmite",
+      "summary": "Plasmite is a schemaless IPC library. Programs, agents and devices talk through \"pools\": fixed-size ring buffers of JSON messages, backed by an inspectable text file on disk. Any number of processes c",
+      "source": "hacker_news",
+      "score": null,
+      "author": "sandover",
+      "published": "Mon, 07 Dec 2026 18:34:20 +0000"
+    },
+    {
+      "name": "Ask HN: How do you give coding agent memory accross session",
+      "url": "https://news.ycombinator.com/item?id=50798228",
+      "summary": "Comments URL: https://news.ycombinator.com/item?id=50798228\nPoints: 1\n# Comments: 3",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Alien_here",
+      "published": "Mon, 07 Dec 2026 17:59:26 +0000"
+    },
+    {
+      "name": "Agent Batch – Cut coding-agent multi-file refactor tokens with rollback",
+      "url": "https://github.com/nick353/agent-batch-skill",
+      "summary": "Article URL: https://github.com/nick353/agent-batch-skill\nComments URL: https://news.ycombinator.com/item?id=50797878\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "nick353",
+      "published": "Mon, 07 Dec 2026 17:29:30 +0000"
+    },
+    {
+      "name": "Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "summary": "Article URL: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/\nComments URL: https://news.ycombinator.com/item?id=50797808\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "swolpers",
+      "published": "Mon, 07 Dec 2026 17:23:10 +0000"
+    },
+    {
+      "name": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful\nComments URL: https://news.ycombinator.com/item?id=50797795\nPoints: 6\n# Comm",
+      "source": "hacker_news",
+      "score": null,
+      "author": "charliewestbroo",
+      "published": "Mon, 07 Dec 2026 17:21:52 +0000"
+    },
+    {
+      "name": "One-step local coding agent for an 8 GB gaming GPU",
+      "url": "https://techloom.it/blog/local-model-coding-agent-opencode-8gb-gpu/",
+      "summary": "Article URL: https://techloom.it/blog/local-model-coding-agent-opencode-8gb-gpu/\nComments URL: https://news.ycombinator.com/item?id=50797211\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "jchilcher",
+      "published": "Mon, 07 Dec 2026 16:35:22 +0000"
+    },
+    {
+      "name": "Show HN: I turned Qwen into an interactive voice agent",
+      "url": "https://github.com/speakrail/speakrail",
+      "summary": "Hello HN! I wanted to create a local voice agent that can be both interactive and useful, and this is what I got. In the demo video in the README you can see Qwen4-35B-A3B UD-Q4_K_XL running on Strata",
+      "source": "hacker_news",
+      "score": null,
+      "author": "RND_RandoM",
+      "published": "Mon, 07 Dec 2026 16:24:40 +0000"
+    },
+    {
+      "name": "Show HN: Make your coding agent prove every security bug with a failing test",
+      "url": "https://github.com/CybeDefend/cybedefend",
+      "summary": "Article URL: https://github.com/CybeDefend/cybedefend\nComments URL: https://news.ycombinator.com/item?id=50795315\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "JulienZammit",
+      "published": "Mon, 07 Dec 2026 13:58:43 +0000"
+    },
+    {
+      "name": "Show HN: Session tree toolbox for the Pi Coding Agent",
+      "url": "https://github.com/asakin/pi-tva-toolbox",
+      "summary": "Article URL: https://github.com/asakin/pi-tva-toolbox\nComments URL: https://news.ycombinator.com/item?id=50795313\nPoints: 3\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "asakin",
+      "published": "Mon, 07 Dec 2026 13:58:31 +0000"
+    },
+    {
+      "name": "Show HN: Wsr – an agent edits model weights, and a judge decides if it ships",
+      "url": "https://github.com/ayushh0110/Weight-Space-Repair",
+      "summary": "Article URL: https://github.com/ayushh0110/Weight-Space-Repair\nComments URL: https://news.ycombinator.com/item?id=50795151\nPoints: 6\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "shekharayush45",
+      "published": "Mon, 07 Dec 2026 13:44:20 +0000"
+    },
+    {
+      "name": "Show HN: Malveon – Catch what your coding agent broke or added without asking",
+      "url": "https://www.malveon.com",
+      "summary": "Article URL: https://www.malveon.com\nComments URL: https://news.ycombinator.com/item?id=50795129\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Ladson-A",
+      "published": "Mon, 07 Dec 2026 13:42:18 +0000"
+    },
+    {
+      "name": "Least-Privilege Sandboxing for Autonomous Agent Development",
+      "url": "https://aconcan.io/blog/ralph-in-a-box/",
+      "summary": "Article URL: https://aconcan.io/blog/ralph-in-a-box/\nComments URL: https://news.ycombinator.com/item?id=50794839\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "aconcan",
+      "published": "Mon, 07 Dec 2026 13:11:33 +0000"
+    },
+    {
+      "name": "Show HN: Agent Tabs – see which coding agent needs you, in IntelliJ tabs",
+      "url": "https://github.com/seunggabi/jetbrains-agent-tabs",
+      "summary": "Article URL: https://github.com/seunggabi/jetbrains-agent-tabs\nComments URL: https://news.ycombinator.com/item?id=50794369\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "seunggabi",
+      "published": "Mon, 07 Dec 2026 12:21:13 +0000"
+    },
+    {
+      "name": "One click on a Perplexity link ran its cloud agent with your Gmail access",
+      "url": "https://apiiro.com/blog/perplexity-computer-one-click-link",
+      "summary": "Article URL: https://apiiro.com/blog/perplexity-computer-one-click-link\nComments URL: https://news.ycombinator.com/item?id=50794306\nPoints: 4\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "shmulc",
+      "published": "Mon, 07 Dec 2026 12:14:01 +0000"
+    },
+    {
+      "name": "Hax: An AI coding agent as a lightweight Unix tool – Ubuntu Summit 26.10 [video]",
+      "url": "https://www.youtube.com/watch?v=4mS7UvCFc6c",
+      "summary": "Article URL: https://www.youtube.com/watch?v=4mS7UvCFc6c\nComments URL: https://news.ycombinator.com/item?id=50794252\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "OleksandrC",
+      "published": "Mon, 07 Dec 2026 12:07:09 +0000"
+    }
+  ]
+}

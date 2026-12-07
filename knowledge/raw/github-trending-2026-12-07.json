@@ -1,0 +1,161 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-07T21:22:40.017808+00:00",
+  "items": [
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 12585,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ]
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "summary": "Game-Anything: Play Games. Learn Anything",
+      "stars": 2223,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ]
+    },
+    {
+      "name": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "summary": "📚 《从零开始设计智能体》",
+      "stars": 775,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "summary": "Blender MCP, in Rust. 20x faster tool calls.",
+      "stars": 684,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ]
+    },
+    {
+      "name": "l0K1ngg/how-to-train-your-gpt-zh",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "stars": 548,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "chinese",
+        "deep-learning",
+        "from-scratch",
+        "gpt",
+        "llm",
+        "lora",
+        "pytorch",
+        "transformer",
+        "tutorial"
+      ]
+    },
+    {
+      "name": "sidharthrajaram/walle",
+      "url": "https://github.com/sidharthrajaram/walle",
+      "summary": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+      "stars": 526,
+      "language": "Swift",
+      "topics": [
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "codex-skill",
+        "coding-agents",
+        "skills",
+        "space-optimization",
+        "storage"
+      ]
+    },
+    {
+      "name": "Donglai-Wang/scholar-board",
+      "url": "https://github.com/Donglai-Wang/scholar-board",
+      "summary": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+      "stars": 495,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ap-courses",
+        "canvas",
+        "college-admissions",
+        "deepseek",
+        "electron",
+        "gpa",
+        "macos",
+        "note-taking",
+        "react",
+        "students",
+        "study-planner",
+        "windows"
+      ]
+    },
+    {
+      "name": "xuliang2024/wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "summary": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "stars": 493,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "cursor",
+        "docker",
+        "notifications",
+        "push-notification",
+        "pushplus",
+        "python",
+        "self-hosted",
+        "serverchan",
+        "webhook",
+        "wechat",
+        "wechat-notify",
+        "wechat-push",
+        "wechat-work",
+        "wecom",
+        "wecom-push",
+        "wecomchan",
+        "weixin"
+      ]
+    }
+  ]
+}

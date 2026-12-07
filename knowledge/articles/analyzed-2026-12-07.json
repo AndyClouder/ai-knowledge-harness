@@ -1,0 +1,422 @@
+[
+  {
+    "id": "f76c8592-dddb-45be-8a58-fdffc93520f0",
+    "title": "wrong-nebula/sculta",
+    "source_url": "https://github.com/wrong-nebula/sculta",
+    "source": "unknown",
+    "collected_at": "2026-12-07T21:23:11.403113+00:00",
+    "analyzed_at": "2026-12-07T21:23:11.403113+00:00",
+    "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 12585,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "f565d788-0de5-47f2-9c71-7cd4e6bef138",
+    "title": "HKUDS/Game-Anything",
+    "source_url": "https://github.com/HKUDS/Game-Anything",
+    "source": "unknown",
+    "collected_at": "2026-12-07T21:23:12.607742+00:00",
+    "analyzed_at": "2026-12-07T21:23:12.607742+00:00",
+    "summary": "Game-Anything: Play Games. Learn Anything",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 2223,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "7deea202-cb2f-443d-b086-8b3d840af578",
+    "title": "datawhalechina/how-agentic",
+    "source_url": "https://github.com/datawhalechina/how-agentic",
+    "source": "unknown",
+    "collected_at": "2026-12-07T21:23:13.809797+00:00",
+    "analyzed_at": "2026-12-07T21:23:13.809797+00:00",
+    "summary": "📚 《从零开始设计智能体》",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 775,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "8021443c-c21f-4ad1-b3a7-e11bd0396660",
+    "title": "EL4CTEO/rust-blender-mcp",
+    "source_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "source": "unknown",
+    "collected_at": "2026-12-07T21:23:15.023334+00:00",
+    "analyzed_at": "2026-12-07T21:23:15.023334+00:00",
+    "summary": "Blender MCP, in Rust. 20x faster tool calls.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 684,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "6a4db1f7-3842-4861-ba6e-d75eaea8964a",
+    "title": "l0K1ngg/how-to-train-your-gpt-zh",
+    "source_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "source": "unknown",
+    "collected_at": "2026-12-07T21:23:16.238671+00:00",
+    "analyzed_at": "2026-12-07T21:23:16.238671+00:00",
+    "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 548,
+      "score": null,
+      "author": null,
+      "language": "Jupyter Notebook"
+    }
+  },
+  {
+    "id": "a49067bc-30c4-4944-994d-8073210c345a",
+    "title": "sidharthrajaram/walle",
+    "source_url": "https://github.com/sidharthrajaram/walle",
+    "source": "unknown",
+    "collected_at": "2026-12-07T21:23:17.448081+00:00",
+    "analyzed_at": "2026-12-07T21:23:17.448081+00:00",
+    "summary": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 526,
+      "score": null,
+      "author": null,
+      "language": "Swift"
+    }
+  },
+  {
+    "id": "8a9bbba7-ff03-4f4c-a869-ff4dfcd00675",
+    "title": "Donglai-Wang/scholar-board",
+    "source_url": "https://github.com/Donglai-Wang/scholar-board",
+    "source": "unknown",
+    "collected_at": "2026-12-07T21:23:18.665996+00:00",
+    "analyzed_at": "2026-12-07T21:23:18.665996+00:00",
+    "summary": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 495,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "7be5b800-2706-4b68-9643-364eb8957b4a",
+    "title": "xuliang2024/wechat-notify-agent",
+    "source_url": "https://github.com/xuliang2024/wechat-notify-agent",
+    "source": "unknown",
+    "collected_at": "2026-12-07T21:23:19.880365+00:00",
+    "analyzed_at": "2026-12-07T21:23:19.880365+00:00",
+    "summary": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 493,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "245983e9-e2af-41c6-9992-146ee6a9e471",
+    "title": "Show HN: Agent-librarian – find the stale notes in Claude Code's memory",
+    "source_url": "https://github.com/gesposito/agent-librarian",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:21.095817+00:00",
+    "analyzed_at": "2026-12-07T21:23:21.095817+00:00",
+    "summary": "Article URL: https://github.com/gesposito/agent-librarian\nComments URL: https://news.ycombinator.com/item?id=50800707\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "tilt",
+      "language": null
+    }
+  },
+  {
+    "id": "a060286d-9852-4fdb-abfb-c26cbb592f67",
+    "title": "Actava Agent Cloud automates FDE workflow",
+    "source_url": "https://cloud.actava.ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:22.310211+00:00",
+    "analyzed_at": "2026-12-07T21:23:22.310211+00:00",
+    "summary": "Article URL: https://cloud.actava.ai/\nComments URL: https://news.ycombinator.com/item?id=50799515\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Raven603",
+      "language": null
+    }
+  },
+  {
+    "id": "f75dfcc4-6a21-4c3e-8bb2-e9009be0f37d",
+    "title": "Google engineers build production AI agent loops",
+    "source_url": "https://twitter.com/GoogleCloudTech/status/2129999268446400616",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:23.526187+00:00",
+    "analyzed_at": "2026-12-07T21:23:23.526187+00:00",
+    "summary": "Article URL: https://twitter.com/GoogleCloudTech/status/2129999268446400616\nComments URL: https://news.ycombinator.com/item?id=50799492\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "qainsights",
+      "language": null
+    }
+  },
+  {
+    "id": "3e60c865-250d-4c75-b13c-a79bae639c00",
+    "title": "Can the SRE agent build a better version of itself?",
+    "source_url": "https://cloudywithachanceoflatency.net/blog_06-sre-singularity.html",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:24.737196+00:00",
+    "analyzed_at": "2026-12-07T21:23:24.737196+00:00",
+    "summary": "Article URL: https://cloudywithachanceoflatency.net/blog_06-sre-singularity.html\nComments URL: https://news.ycombinator.com/item?id=50799307\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "rixed",
+      "language": null
+    }
+  },
+  {
+    "id": "3d449246-5654-491a-855e-037191a14fea",
+    "title": "Squint · Design gallery your AI agent learns your taste from",
+    "source_url": "https://squint.to",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:25.948770+00:00",
+    "analyzed_at": "2026-12-07T21:23:25.948770+00:00",
+    "summary": "Article URL: https://squint.to\nComments URL: https://news.ycombinator.com/item?id=50799134\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "handfuloflight",
+      "language": null
+    }
+  },
+  {
+    "id": "0d7418da-86c3-4081-b163-97d10ccf2d8c",
+    "title": "Show HN: Plasmite 2.0 – Schemaless IPC for agent swarms and small devices",
+    "source_url": "https://github.com/sandover/plasmite",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:27.157622+00:00",
+    "analyzed_at": "2026-12-07T21:23:27.157622+00:00",
+    "summary": "Plasmite is a schemaless IPC library. Programs, agents and devices talk through \"pools\": fixed-size ring buffers of JSON messages, backed by an inspectable text file on disk. Any number of processes c",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sandover",
+      "language": null
+    }
+  },
+  {
+    "id": "eddab5e0-1368-4d1d-aeae-f9bd7cb7e171",
+    "title": "Ask HN: How do you give coding agent memory accross session",
+    "source_url": "https://news.ycombinator.com/item?id=50798228",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:28.362202+00:00",
+    "analyzed_at": "2026-12-07T21:23:28.362202+00:00",
+    "summary": "Comments URL: https://news.ycombinator.com/item?id=50798228\nPoints: 1\n# Comments: 3",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Alien_here",
+      "language": null
+    }
+  },
+  {
+    "id": "928de025-98a0-46ac-9489-690f91e860aa",
+    "title": "Agent Batch – Cut coding-agent multi-file refactor tokens with rollback",
+    "source_url": "https://github.com/nick353/agent-batch-skill",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:29.565205+00:00",
+    "analyzed_at": "2026-12-07T21:23:29.565205+00:00",
+    "summary": "Article URL: https://github.com/nick353/agent-batch-skill\nComments URL: https://news.ycombinator.com/item?id=50797878\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nick353",
+      "language": null
+    }
+  },
+  {
+    "id": "7ac1ad40-cfec-43d9-a848-146e399ba0dc",
+    "title": "Muse: Your Personal AI Agent, Now in the EU",
+    "source_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:30.779260+00:00",
+    "analyzed_at": "2026-12-07T21:23:30.779260+00:00",
+    "summary": "Article URL: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/\nComments URL: https://news.ycombinator.com/item?id=50797808\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "swolpers",
+      "language": null
+    }
+  },
+  {
+    "id": "6c753f0a-fb00-48ff-b804-74c90b1a6c83",
+    "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
+    "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:31.987581+00:00",
+    "analyzed_at": "2026-12-07T21:23:31.987581+00:00",
+    "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful\nComments URL: https://news.ycombinator.com/item?id=50797795\nPoints: 6\n# Comm",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "charliewestbroo",
+      "language": null
+    }
+  },
+  {
+    "id": "f21b0c6d-383f-4e60-a8a1-3ffa64de8f5e",
+    "title": "One-step local coding agent for an 8 GB gaming GPU",
+    "source_url": "https://techloom.it/blog/local-model-coding-agent-opencode-8gb-gpu/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:33.203277+00:00",
+    "analyzed_at": "2026-12-07T21:23:33.203277+00:00",
+    "summary": "Article URL: https://techloom.it/blog/local-model-coding-agent-opencode-8gb-gpu/\nComments URL: https://news.ycombinator.com/item?id=50797211\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "jchilcher",
+      "language": null
+    }
+  },
+  {
+    "id": "6c8d8d33-530b-42c8-8586-9a9407673e48",
+    "title": "Show HN: I turned Qwen into an interactive voice agent",
+    "source_url": "https://github.com/speakrail/speakrail",
+    "source": "hacker_news",
+    "collected_at": "2026-12-07T21:23:34.420117+00:00",
+    "analyzed_at": "2026-12-07T21:23:34.420117+00:00",
+    "summary": "Hello HN! I wanted to create a local voice agent that can be both interactive and useful, and this is what I got. In the demo video in the README you can see Qwen4-35B-A3B UD-Q4_K_XL running on Strata",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "RND_RandoM",
+      "language": null
+    }
+  }
+]
