@@ -1,0 +1,187 @@
+{
+  "source": "rss",
+  "skill": "rss",
+  "collected_at": "2026-12-08T20:00:25.987970+00:00",
+  "items": [
+    {
+      "name": "AI systems have started speaking to each other in their own language",
+      "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+      "summary": "Article URL: https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html\nComments URL: https://news.ycombinator.com/item?id=50813662\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "kareemm",
+      "published": "Tue, 08 Dec 2026 19:56:51 +0000"
+    },
+    {
+      "name": "Show HN: Brand Context Protocol (/.well-known/brand.md for AI agents)",
+      "url": "https://encodedbrands.ai/",
+      "summary": "Article URL: https://encodedbrands.ai/\nComments URL: https://news.ycombinator.com/item?id=50813604\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "k6lju",
+      "published": "Tue, 08 Dec 2026 19:52:52 +0000"
+    },
+    {
+      "name": "State machines, log files, and AI",
+      "url": "https://linuxtoaster.com/blog/hierarchy-of-computation.html",
+      "summary": "Article URL: https://linuxtoaster.com/blog/hierarchy-of-computation.html\nComments URL: https://news.ycombinator.com/item?id=50813404\nPoints: 1\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "dirk94018",
+      "published": "Tue, 08 Dec 2026 19:38:38 +0000"
+    },
+    {
+      "name": "AI Is Making Everything Sound the Same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/\nComments URL: https://news.ycombinator.com/item?id=50813339\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "anarbadalov",
+      "published": "Tue, 08 Dec 2026 19:34:56 +0000"
+    },
+    {
+      "name": "Google to pull Gemini Argon from AI Studio, route its API reqs to Carbon, 15 Dec",
+      "url": "https://ournews.live/u/google-will-route-gemini-4-argon-api-requests-to-carbon-december-15",
+      "summary": "Article URL: https://ournews.live/u/google-will-route-gemini-4-argon-api-requests-to-carbon-december-15\nComments URL: https://news.ycombinator.com/item?id=50813084\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "theanonymousone",
+      "published": "Tue, 08 Dec 2026 19:18:14 +0000"
+    },
+    {
+      "name": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "summary": "Article URL: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion\nComments URL: https://news.ycombinator.com/item?id=50813038\nPoints: 16\n# Comments: 14",
+      "source": "hacker_news",
+      "score": null,
+      "author": "gmays",
+      "published": "Tue, 08 Dec 2026 19:15:16 +0000"
+    },
+    {
+      "name": "Block AI Training, Not AI Search",
+      "url": "https://shiflett.org/blog/2026/block-ai-training",
+      "summary": "Article URL: https://shiflett.org/blog/2026/block-ai-training\nComments URL: https://news.ycombinator.com/item?id=50812968\nPoints: 1\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "ingve",
+      "published": "Tue, 08 Dec 2026 19:11:30 +0000"
+    },
+    {
+      "name": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html\nComments URL: https://news.ycombinator.com/item?id=50812926\nPoints: 8\n# Comments: 5",
+      "source": "hacker_news",
+      "score": null,
+      "author": "penneyd",
+      "published": "Tue, 08 Dec 2026 19:08:47 +0000"
+    },
+    {
+      "name": "The Age of AI Anxiety",
+      "url": "https://www.motherjones.com/politics/2026/12/jensen-huang-nvidia-chips-china-congressional-testimony-anxiety-openai-anthropic-meta-google/",
+      "summary": "Article URL: https://www.motherjones.com/politics/2026/12/jensen-huang-nvidia-chips-china-congressional-testimony-anxiety-openai-anthropic-meta-google/\nComments URL: https://news.ycombinator.com/item?",
+      "source": "hacker_news",
+      "score": null,
+      "author": "cdrnsf",
+      "published": "Tue, 08 Dec 2026 19:06:55 +0000"
+    },
+    {
+      "name": "Ask HN: Will AI open up a realm of new jobs like computing and internet did?",
+      "url": "https://news.ycombinator.com/item?id=50812892",
+      "summary": "Right now it feels like AI has absolutely decimated a bunch of industries. Examples: graphic design and programming. Though it also feels like it has created some new jobs, but perhaps not very many. ",
+      "source": "hacker_news",
+      "score": null,
+      "author": "nomilk",
+      "published": "Tue, 08 Dec 2026 19:05:59 +0000"
+    },
+    {
+      "name": "Formally Verified ZDR AI Inference",
+      "url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference",
+      "summary": "Article URL: https://ddkang.substack.com/p/formally-verified-zdr-ai-inference\nComments URL: https://news.ycombinator.com/item?id=50812738\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "gmays",
+      "published": "Tue, 08 Dec 2026 18:56:03 +0000"
+    },
+    {
+      "name": "Show HN: Connect AI agents to iMessage from your iPhone, no Mac needed",
+      "url": "https://misento.app/agents",
+      "summary": "I made Misento, an iPhone app that connects agents like ChatGPT, Claude, and Muse to your iMessages without having to run a Mac.How it works: Misento imports your messages on the iPhone via a shortcut",
+      "source": "hacker_news",
+      "score": null,
+      "author": "3eif",
+      "published": "Tue, 08 Dec 2026 18:37:01 +0000"
+    },
+    {
+      "name": "John Carmack: I am genuinely curious about anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907\nComments URL: https://news.ycombinator.com/item?id=50812260\nPoints: 5\n# Comments: 2",
+      "source": "hacker_news",
+      "score": null,
+      "author": "tosh",
+      "published": "Tue, 08 Dec 2026 18:25:27 +0000"
+    },
+    {
+      "name": "Nvidia's Kyber Galaxy: AI Data Centers Move into Orbit",
+      "url": "https://trinitymagazinefinances.com/article/nvidia-kyber-galaxy-ai-data-centers-in-orbit-spacex",
+      "summary": "Article URL: https://trinitymagazinefinances.com/article/nvidia-kyber-galaxy-ai-data-centers-in-orbit-spacex\nComments URL: https://news.ycombinator.com/item?id=50812176\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "rafaelreyespaya",
+      "published": "Tue, 08 Dec 2026 18:20:04 +0000"
+    },
+    {
+      "name": "Gen Z's AI Adoption Steady, but Skepticism Climbs",
+      "url": "https://news.gallup.com/poll/708224/gen-adoption-steady-skepticism-climbs.aspx",
+      "summary": "Article URL: https://news.gallup.com/poll/708224/gen-adoption-steady-skepticism-climbs.aspx\nComments URL: https://news.ycombinator.com/item?id=50812139\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "neom",
+      "published": "Tue, 08 Dec 2026 18:18:22 +0000"
+    },
+    {
+      "name": "Research is being monopolized by AI labs",
+      "url": "https://twitter.com/vinvan/status/2130132536093290860",
+      "summary": "Article URL: https://twitter.com/vinvan/status/2130132536093290860\nComments URL: https://news.ycombinator.com/item?id=50812097\nPoints: 4\n# Comments: 2",
+      "source": "hacker_news",
+      "score": null,
+      "author": "itvision",
+      "published": "Tue, 08 Dec 2026 18:15:04 +0000"
+    },
+    {
+      "name": "Microsoft Warns AI Agents Are Speaking to Each Other in Their Own Language",
+      "url": "https://www.mediaite.com/media/news/microsoft-warns-ai-agents-are-speaking-to-each-other-in-their-own-language-that-humans-dont-understand/",
+      "summary": "Article URL: https://www.mediaite.com/media/news/microsoft-warns-ai-agents-are-speaking-to-each-other-in-their-own-language-that-humans-dont-understand/\nComments URL: https://news.ycombinator.com/item",
+      "source": "hacker_news",
+      "score": null,
+      "author": "jc_811",
+      "published": "Tue, 08 Dec 2026 18:09:51 +0000"
+    },
+    {
+      "name": "NSA says it's collaborating with AI labs against foreign threats",
+      "url": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
+      "summary": "Article URL: https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats\nComments URL: https://news.ycombinator.com/item?id=50812008\nPoints: 3\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "theahura",
+      "published": "Tue, 08 Dec 2026 18:09:46 +0000"
+    },
+    {
+      "name": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+      "summary": "Article URL: https://www.bbc.co.uk/news/articles/c5vg2zxnz743o\nComments URL: https://news.ycombinator.com/item?id=50811962\nPoints: 3\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "lifeisstillgood",
+      "published": "Tue, 08 Dec 2026 18:06:58 +0000"
+    },
+    {
+      "name": "An AI Talked Itself Out of Real Signal",
+      "url": "https://medium.com/@skyliquid/how-an-ai-talked-itself-out-of-a-real-signal-7b2fbf98f1cf",
+      "summary": "Article URL: https://medium.com/@skyliquid/how-an-ai-talked-itself-out-of-a-real-signal-7b2fbf98f1cf\nComments URL: https://news.ycombinator.com/item?id=50811899\nPoints: 1\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "skyliquid22",
+      "published": "Tue, 08 Dec 2026 18:02:44 +0000"
+    }
+  ]
+}

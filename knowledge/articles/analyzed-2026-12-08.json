@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ca5c45e7-fd58-4c80-bfcd-97a6b5af6ca6",
+    "title": "sai2fast/zword",
+    "source_url": "https://github.com/sai2fast/zword",
+    "source": "unknown",
+    "collected_at": "2026-12-08T20:00:27.027676+00:00",
+    "analyzed_at": "2026-12-08T20:00:27.027676+00:00",
+    "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1149,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "c7f8ae86-33c1-4b91-8727-740388d30f3a",
+    "title": "QwinkleTee/fastsh",
+    "source_url": "https://github.com/QwinkleTee/fastsh",
+    "source": "unknown",
+    "collected_at": "2026-12-08T20:00:28.241643+00:00",
+    "analyzed_at": "2026-12-08T20:00:28.241643+00:00",
+    "summary": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 765,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "c05cfe21-f22c-40dc-91ab-376fdcb44f8c",
+    "title": "liebridunin1973/meshmuse",
+    "source_url": "https://github.com/liebridunin1973/meshmuse",
+    "source": "unknown",
+    "collected_at": "2026-12-08T20:00:29.457030+00:00",
+    "analyzed_at": "2026-12-08T20:00:29.457030+00:00",
+    "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 753,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "ca9cc1f2-ba81-4715-a9e1-67a1732d168e",
+    "title": "aporiafox/AI-Xue",
+    "source_url": "https://github.com/aporiafox/AI-Xue",
+    "source": "unknown",
+    "collected_at": "2026-12-08T20:00:30.655775+00:00",
+    "analyzed_at": "2026-12-08T20:00:30.655775+00:00",
+    "summary": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 689,
+      "score": null,
+      "author": null,
+      "language": "Typst"
+    }
+  },
+  {
+    "id": "9e6cf0b9-8e4a-438b-9fd2-bd079470f08f",
+    "title": "onuncapca1973/patchmind-free-api-for-blender",
+    "source_url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "source": "unknown",
+    "collected_at": "2026-12-08T20:00:31.857793+00:00",
+    "analyzed_at": "2026-12-08T20:00:31.857793+00:00",
+    "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 615,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "329cfa08-2ffc-4a53-81f0-78782dd9574e",
+    "title": "matheusmongarde/zapflow",
+    "source_url": "https://github.com/matheusmongarde/zapflow",
+    "source": "unknown",
+    "collected_at": "2026-12-08T20:00:33.070278+00:00",
+    "analyzed_at": "2026-12-08T20:00:33.070278+00:00",
+    "summary": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 465,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "e623140a-8b73-4685-9088-914508ddcd1f",
+    "title": "suyash-singh101/fast-dpdfnet",
+    "source_url": "https://github.com/suyash-singh101/fast-dpdfnet",
+    "source": "unknown",
+    "collected_at": "2026-12-08T20:00:34.286087+00:00",
+    "analyzed_at": "2026-12-08T20:00:34.286087+00:00",
+    "summary": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 432,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "5403ad18-a052-4561-8b0e-47de66a22bb9",
+    "title": "AI systems have started speaking to each other in their own language",
+    "source_url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:35.502766+00:00",
+    "analyzed_at": "2026-12-08T20:00:35.502766+00:00",
+    "summary": "Article URL: https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html\nComments URL: https://news.ycombinator.com/item?id=50813662\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "kareemm",
+      "language": null
+    }
+  },
+  {
+    "id": "a49c6765-d7a7-499a-a9bc-02d8b3f9548b",
+    "title": "Show HN: Brand Context Protocol (/.well-known/brand.md for AI agents)",
+    "source_url": "https://encodedbrands.ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:36.708401+00:00",
+    "analyzed_at": "2026-12-08T20:00:36.708401+00:00",
+    "summary": "Article URL: https://encodedbrands.ai/\nComments URL: https://news.ycombinator.com/item?id=50813604\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "k6lju",
+      "language": null
+    }
+  },
+  {
+    "id": "c0dfa7f4-da0e-4e48-acf8-304bfce40714",
+    "title": "State machines, log files, and AI",
+    "source_url": "https://linuxtoaster.com/blog/hierarchy-of-computation.html",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:37.906716+00:00",
+    "analyzed_at": "2026-12-08T20:00:37.906716+00:00",
+    "summary": "Article URL: https://linuxtoaster.com/blog/hierarchy-of-computation.html\nComments URL: https://news.ycombinator.com/item?id=50813404\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "dirk94018",
+      "language": null
+    }
+  },
+  {
+    "id": "c6a13c75-f4a7-4c2d-b6c8-f9058563f84c",
+    "title": "AI Is Making Everything Sound the Same",
+    "source_url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:39.103362+00:00",
+    "analyzed_at": "2026-12-08T20:00:39.103362+00:00",
+    "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/\nComments URL: https://news.ycombinator.com/item?id=50813339\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "anarbadalov",
+      "language": null
+    }
+  },
+  {
+    "id": "d1b9f799-432a-465b-969c-b5d6d4c0602a",
+    "title": "Google to pull Gemini Argon from AI Studio, route its API reqs to Carbon, 15 Dec",
+    "source_url": "https://ournews.live/u/google-will-route-gemini-4-argon-api-requests-to-carbon-december-15",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:40.301910+00:00",
+    "analyzed_at": "2026-12-08T20:00:40.301910+00:00",
+    "summary": "Article URL: https://ournews.live/u/google-will-route-gemini-4-argon-api-requests-to-carbon-december-15\nComments URL: https://news.ycombinator.com/item?id=50813084\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "theanonymousone",
+      "language": null
+    }
+  },
+  {
+    "id": "e1e834ef-c31a-4c92-ac71-200938cf1057",
+    "title": "Why I worry about superhuman AI persuasion",
+    "source_url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:41.651160+00:00",
+    "analyzed_at": "2026-12-08T20:00:41.651160+00:00",
+    "summary": "Article URL: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion\nComments URL: https://news.ycombinator.com/item?id=50813038\nPoints: 16\n# Comments: 14",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gmays",
+      "language": null
+    }
+  },
+  {
+    "id": "012703b4-919d-4687-9efd-e74a5e4032a9",
+    "title": "Block AI Training, Not AI Search",
+    "source_url": "https://shiflett.org/blog/2026/block-ai-training",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:42.867760+00:00",
+    "analyzed_at": "2026-12-08T20:00:42.867760+00:00",
+    "summary": "Article URL: https://shiflett.org/blog/2026/block-ai-training\nComments URL: https://news.ycombinator.com/item?id=50812968\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "ingve",
+      "language": null
+    }
+  },
+  {
+    "id": "2795d094-e522-4531-ab60-7e39e7ca7901",
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "source_url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:44.082424+00:00",
+    "analyzed_at": "2026-12-08T20:00:44.082424+00:00",
+    "summary": "Article URL: https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html\nComments URL: https://news.ycombinator.com/item?id=50812926\nPoints: 8\n# Comments: 5",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "penneyd",
+      "language": null
+    }
+  },
+  {
+    "id": "fa4d8377-751b-4720-b493-691527e438ae",
+    "title": "The Age of AI Anxiety",
+    "source_url": "https://www.motherjones.com/politics/2026/12/jensen-huang-nvidia-chips-china-congressional-testimony-anxiety-openai-anthropic-meta-google/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:45.278342+00:00",
+    "analyzed_at": "2026-12-08T20:00:45.278342+00:00",
+    "summary": "Article URL: https://www.motherjones.com/politics/2026/12/jensen-huang-nvidia-chips-china-congressional-testimony-anxiety-openai-anthropic-meta-google/\nComments URL: https://news.ycombinator.com/item?",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "cdrnsf",
+      "language": null
+    }
+  },
+  {
+    "id": "80970cbf-9390-4234-a60c-28a2f913b7d7",
+    "title": "Ask HN: Will AI open up a realm of new jobs like computing and internet did?",
+    "source_url": "https://news.ycombinator.com/item?id=50812892",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:46.499404+00:00",
+    "analyzed_at": "2026-12-08T20:00:46.499404+00:00",
+    "summary": "Right now it feels like AI has absolutely decimated a bunch of industries. Examples: graphic design and programming. Though it also feels like it has created some new jobs, but perhaps not very many. ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nomilk",
+      "language": null
+    }
+  },
+  {
+    "id": "cd49b0a6-1004-4e66-83a7-fd81a91d3014",
+    "title": "Formally Verified ZDR AI Inference",
+    "source_url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:47.699358+00:00",
+    "analyzed_at": "2026-12-08T20:00:47.699358+00:00",
+    "summary": "Article URL: https://ddkang.substack.com/p/formally-verified-zdr-ai-inference\nComments URL: https://news.ycombinator.com/item?id=50812738\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gmays",
+      "language": null
+    }
+  },
+  {
+    "id": "82a7a99a-afb6-4f78-953a-3683e08cc33e",
+    "title": "Show HN: Connect AI agents to iMessage from your iPhone, no Mac needed",
+    "source_url": "https://misento.app/agents",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:48.905125+00:00",
+    "analyzed_at": "2026-12-08T20:00:48.905125+00:00",
+    "summary": "I made Misento, an iPhone app that connects agents like ChatGPT, Claude, and Muse to your iMessages without having to run a Mac.How it works: Misento imports your messages on the iPhone via a shortcut",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "3eif",
+      "language": null
+    }
+  },
+  {
+    "id": "d9d65eed-c972-4ec8-9049-0d1110851100",
+    "title": "John Carmack: I am genuinely curious about anti-AI motivations",
+    "source_url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "source": "hacker_news",
+    "collected_at": "2026-12-08T20:00:50.111902+00:00",
+    "analyzed_at": "2026-12-08T20:00:50.111902+00:00",
+    "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907\nComments URL: https://news.ycombinator.com/item?id=50812260\nPoints: 5\n# Comments: 2",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "tosh",
+      "language": null
+    }
+  }
+]
