@@ -1,0 +1,101 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-09T23:03:45.574237+00:00",
+  "items": [
+    {
+      "name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "summary": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built ",
+      "stars": 1186,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "editor",
+        "electron",
+        "knowledge-base",
+        "markdown",
+        "mcp",
+        "miro",
+        "notes",
+        "notion",
+        "notion-alternative",
+        "office-suite",
+        "pptx",
+        "table",
+        "whiteboard",
+        "wiki",
+        "workspace",
+        "xlsx"
+      ]
+    },
+    {
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "summary": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "stars": 700,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ]
+    },
+    {
+      "name": "DominikScholz/walzer",
+      "url": "https://github.com/DominikScholz/walzer",
+      "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "stars": 639,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "audio",
+        "game-audio",
+        "live-coding",
+        "music",
+        "rust",
+        "typescript",
+        "wasm",
+        "web-audio"
+      ]
+    },
+    {
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "stars": 527,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ]
+    },
+    {
+      "name": "coytx/gora",
+      "url": "https://github.com/coytx/gora",
+      "summary": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+      "stars": 494,
+      "language": "TypeScript",
+      "topics": []
+    }
+  ]
+}

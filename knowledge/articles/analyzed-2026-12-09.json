@@ -1,0 +1,422 @@
+[
+  {
+    "id": "73a24cd4-2c78-45de-9a43-fdb3350943a6",
+    "title": "mrnote-ai/MRNote",
+    "source_url": "https://github.com/mrnote-ai/MRNote",
+    "source": "unknown",
+    "collected_at": "2026-12-09T23:04:26.315453+00:00",
+    "analyzed_at": "2026-12-09T23:04:26.315453+00:00",
+    "summary": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1186,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "84c52131-b95c-455f-8a08-118adc66d60a",
+    "title": "NVlabs/nanolize",
+    "source_url": "https://github.com/NVlabs/nanolize",
+    "source": "unknown",
+    "collected_at": "2026-12-09T23:04:27.512159+00:00",
+    "analyzed_at": "2026-12-09T23:04:27.512159+00:00",
+    "summary": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 700,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "3c0b0249-35e0-4781-a6c6-e7c20045d78c",
+    "title": "DominikScholz/walzer",
+    "source_url": "https://github.com/DominikScholz/walzer",
+    "source": "unknown",
+    "collected_at": "2026-12-09T23:04:28.707633+00:00",
+    "analyzed_at": "2026-12-09T23:04:28.707633+00:00",
+    "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 639,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "398d707d-bc14-4823-9e3b-4a3b26a2f8f4",
+    "title": "erkamyaman/sleepytoken",
+    "source_url": "https://github.com/erkamyaman/sleepytoken",
+    "source": "unknown",
+    "collected_at": "2026-12-09T23:04:29.901334+00:00",
+    "analyzed_at": "2026-12-09T23:04:29.901334+00:00",
+    "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 527,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "49349360-1643-4d01-a657-9df2e439cf3c",
+    "title": "coytx/gora",
+    "source_url": "https://github.com/coytx/gora",
+    "source": "unknown",
+    "collected_at": "2026-12-09T23:04:31.092501+00:00",
+    "analyzed_at": "2026-12-09T23:04:31.092501+00:00",
+    "summary": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 494,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "8a3356fd-dcc9-4df7-b4c3-682665e52ab9",
+    "title": "Could the AI boom give index investors another lost decade?",
+    "source_url": "https://www.assetroom.net/blog/ai-boom-index-investors-lost-decade",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:32.291366+00:00",
+    "analyzed_at": "2026-12-09T23:04:32.291366+00:00",
+    "summary": "Article URL: https://www.assetroom.net/blog/ai-boom-index-investors-lost-decade\nComments URL: https://news.ycombinator.com/item?id=50830239\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "aaronds",
+      "language": null
+    }
+  },
+  {
+    "id": "b724283c-3987-4d90-97b8-c4427414ae6b",
+    "title": "Google AI Ultra plan in eligible coding agents",
+    "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:33.479010+00:00",
+    "analyzed_at": "2026-12-09T23:04:33.479010+00:00",
+    "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/\nComments URL: https://news.ycombinator.com/item?id=50830140\nPoints: 3\n# Comments:",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "rbinv",
+      "language": null
+    }
+  },
+  {
+    "id": "da863eda-9cd3-4c38-855d-9ebe2f32ab8c",
+    "title": "After Moses – A book about what happens when AI disappears",
+    "source_url": "https://michaelfkane.com/products/after-moses-e-book",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:34.665636+00:00",
+    "analyzed_at": "2026-12-09T23:04:34.665636+00:00",
+    "summary": "Article URL: https://michaelfkane.com/products/after-moses-e-book\nComments URL: https://news.ycombinator.com/item?id=50830083\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "focusedone",
+      "language": null
+    }
+  },
+  {
+    "id": "4999c9cf-c19b-4105-882a-6a9723593922",
+    "title": "Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:35.863822+00:00",
+    "analyzed_at": "2026-12-09T23:04:35.863822+00:00",
+    "summary": "Article URL: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/\nComments URL: https://news.ycombinator.com/item?id=50830",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "happyopossum",
+      "language": null
+    }
+  },
+  {
+    "id": "89290455-b366-4432-9802-07bb544207d4",
+    "title": "Rex: Mitchell Hashimoto's New Terminal Built for AI Coding Agents",
+    "source_url": "https://www.mindstudio.ai/blog/rex-terminal-mitchell-hashimoto",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:37.049942+00:00",
+    "analyzed_at": "2026-12-09T23:04:37.049942+00:00",
+    "summary": "Article URL: https://www.mindstudio.ai/blog/rex-terminal-mitchell-hashimoto\nComments URL: https://news.ycombinator.com/item?id=50830039\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "simonebrunozzi",
+      "language": null
+    }
+  },
+  {
+    "id": "feaae88b-e75e-4c9e-bb14-b262d617b09c",
+    "title": "Tilichu: An AI-powered wavetable synthesizer",
+    "source_url": "https://www.kvraudio.com/product/tilichu-by-butterlamp-audio",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:38.244156+00:00",
+    "analyzed_at": "2026-12-09T23:04:38.244156+00:00",
+    "summary": "Article URL: https://www.kvraudio.com/product/tilichu-by-butterlamp-audio\nComments URL: https://news.ycombinator.com/item?id=50830022\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "boxstream",
+      "language": null
+    }
+  },
+  {
+    "id": "d2fc14b1-b1d9-402c-a50e-a39801263ae5",
+    "title": "AI Is Creating a World of Thinkers and Think-Nots (PG)",
+    "source_url": "https://paulgraham.com/writes.html",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:39.434754+00:00",
+    "analyzed_at": "2026-12-09T23:04:39.434754+00:00",
+    "summary": "Article URL: https://paulgraham.com/writes.html\nComments URL: https://news.ycombinator.com/item?id=50829851\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mrkn1",
+      "language": null
+    }
+  },
+  {
+    "id": "6d177803-af91-4e62-bd38-a3c8bc2e3c36",
+    "title": "Vercel: Open-weight models went from 7% to 62% of AI Gateway tokens in 2026",
+    "source_url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:40.630564+00:00",
+    "analyzed_at": "2026-12-09T23:04:40.630564+00:00",
+    "summary": "Article URL: https://vercel.com/blog/the-state-of-production-ai-in-2026\nComments URL: https://news.ycombinator.com/item?id=50829819\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "dvaplima",
+      "language": null
+    }
+  },
+  {
+    "id": "ec291942-3efd-457d-a571-e5d435aa2210",
+    "title": "Longrun – Research towards robust AI alignment",
+    "source_url": "https://longrun.com",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:41.825394+00:00",
+    "analyzed_at": "2026-12-09T23:04:41.825394+00:00",
+    "summary": "Article URL: https://longrun.com\nComments URL: https://news.ycombinator.com/item?id=50829709\nPoints: 4\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "tosh",
+      "language": null
+    }
+  },
+  {
+    "id": "d76807b4-01c8-42b6-be07-b142d98ac4c2",
+    "title": "An open letter to the people building advanced AI",
+    "source_url": "https://whatsyourredline.ai",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:43.018558+00:00",
+    "analyzed_at": "2026-12-09T23:04:43.018558+00:00",
+    "summary": "Article URL: https://whatsyourredline.ai\nComments URL: https://news.ycombinator.com/item?id=50829472\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "jspdown",
+      "language": null
+    }
+  },
+  {
+    "id": "410ef439-3434-4545-afd9-843261e48da7",
+    "title": "Swarms of AI bots are tearing through Australia's ageing tech stacks",
+    "source_url": "https://www.afr.com/technology/swarms-of-ai-bots-are-tearing-through-australia-s-ageing-tech-stacks-20261209-p61kz5",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:44.210074+00:00",
+    "analyzed_at": "2026-12-09T23:04:44.210074+00:00",
+    "summary": "Article URL: https://www.afr.com/technology/swarms-of-ai-bots-are-tearing-through-australia-s-ageing-tech-stacks-20261209-p61kz5\nComments URL: https://news.ycombinator.com/item?id=50829205\nPoints: 2\n#",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Khaine",
+      "language": null
+    }
+  },
+  {
+    "id": "053856cf-0f89-4841-aab5-f0260e638c87",
+    "title": "Pgveil – Zero-AI DB masking and subsetting CLI (6 engines) + 12 local tools",
+    "source_url": "https://pgveil.com/en/tools",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:45.408125+00:00",
+    "analyzed_at": "2026-12-09T23:04:45.408125+00:00",
+    "summary": "Article URL: https://pgveil.com/en/tools\nComments URL: https://news.ycombinator.com/item?id=50829023\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "thinkairo",
+      "language": null
+    }
+  },
+  {
+    "id": "e8002b84-b015-4fd5-b7db-98f4bc182054",
+    "title": "Stages of AI Grief",
+    "source_url": "https://text.npr.org/nx-s1-6064131",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:46.604595+00:00",
+    "analyzed_at": "2026-12-09T23:04:46.604595+00:00",
+    "summary": "Article URL: https://text.npr.org/nx-s1-6064131\nComments URL: https://news.ycombinator.com/item?id=50829002\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mooreds",
+      "language": null
+    }
+  },
+  {
+    "id": "b28b3e96-30a0-48ad-aa55-867b910b109c",
+    "title": "How much water and electricity does AI use?",
+    "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:47.801288+00:00",
+    "analyzed_at": "2026-12-09T23:04:47.801288+00:00",
+    "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/\nComments URL: https://news.ycombinator.com/item?id=50828791\nPoints: 79\n# Comments: 104",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "tedsanders",
+      "language": null
+    }
+  },
+  {
+    "id": "29331359-1504-4d07-a897-faddd6c03615",
+    "title": "Watch out: Cloudflare's new AI discovery",
+    "source_url": "https://vic.demuzere.be/articles/watch-out-cloudflare-ai-discovery/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-09T23:04:48.989813+00:00",
+    "analyzed_at": "2026-12-09T23:04:48.989813+00:00",
+    "summary": "Article URL: https://vic.demuzere.be/articles/watch-out-cloudflare-ai-discovery/\nComments URL: https://news.ycombinator.com/item?id=50828641\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sorcix",
+      "language": null
+    }
+  }
+]
