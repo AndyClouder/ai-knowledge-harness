@@ -1,0 +1,110 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-11T01:02:39.843379+00:00",
+  "items": [
+    {
+      "name": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "summary": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "stars": 15615,
+      "language": "HLSL",
+      "topics": []
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "stars": 2921,
+      "language": "Python",
+      "topics": [
+        "aws-trainium",
+        "llm-inference",
+        "mixture-of-experts",
+        "neuron-sdk",
+        "nki",
+        "pytorch",
+        "vllm"
+      ]
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "stars": 1687,
+      "language": "TypeScript",
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ]
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": 1189,
+      "language": "Python",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ]
+    },
+    {
+      "name": "facebookresearch/universal-brain",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "summary": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "stars": 1107,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    {
+      "name": "weightspacelabs/theta",
+      "url": "https://github.com/weightspacelabs/theta",
+      "summary": "Theta - a foundation model of neural networks",
+      "stars": 611,
+      "language": "Python",
+      "topics": [
+        "hugginface",
+        "latent-space",
+        "transformers",
+        "weight-space-learning",
+        "weight-space-programming"
+      ]
+    },
+    {
+      "name": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "stars": 522,
+      "language": "Python",
+      "topics": []
+    }
+  ]
+}

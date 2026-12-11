@@ -1,0 +1,149 @@
+[
+  {
+    "id": "929546f7-dffe-4b44-b213-04466c558ad1",
+    "title": "larpcity/larp",
+    "source_url": "https://github.com/larpcity/larp",
+    "source": "unknown",
+    "collected_at": "2026-12-11T01:02:43.333624+00:00",
+    "analyzed_at": "2026-12-11T01:02:43.333624+00:00",
+    "summary": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 15615,
+      "score": null,
+      "author": null,
+      "language": "HLSL"
+    }
+  },
+  {
+    "id": "c460c22b-f2ae-4ff8-9ca1-6e1d114778da",
+    "title": "Covex-Code/covex-neuron",
+    "source_url": "https://github.com/Covex-Code/covex-neuron",
+    "source": "unknown",
+    "collected_at": "2026-12-11T01:02:44.530250+00:00",
+    "analyzed_at": "2026-12-11T01:02:44.530250+00:00",
+    "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 2921,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "72dcb2f4-c59a-42f2-aee7-b2a1f9d26670",
+    "title": "Misakago/langcore-live2d-studio",
+    "source_url": "https://github.com/Misakago/langcore-live2d-studio",
+    "source": "unknown",
+    "collected_at": "2026-12-11T01:02:45.728649+00:00",
+    "analyzed_at": "2026-12-11T01:02:45.728649+00:00",
+    "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1687,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "90bcdb4f-29a7-4a91-99f7-a25ce28cc9f2",
+    "title": "51bodila/all-uncensored-ai",
+    "source_url": "https://github.com/51bodila/all-uncensored-ai",
+    "source": "unknown",
+    "collected_at": "2026-12-11T01:02:46.925130+00:00",
+    "analyzed_at": "2026-12-11T01:02:46.925130+00:00",
+    "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1189,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "15633b91-9efe-4c6f-bea2-05163b1aac69",
+    "title": "facebookresearch/universal-brain",
+    "source_url": "https://github.com/facebookresearch/universal-brain",
+    "source": "unknown",
+    "collected_at": "2026-12-11T01:02:48.125153+00:00",
+    "analyzed_at": "2026-12-11T01:02:48.125153+00:00",
+    "summary": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1107,
+      "score": null,
+      "author": null,
+      "language": "Jupyter Notebook"
+    }
+  },
+  {
+    "id": "6d9a562c-c387-40e0-8aca-04a1af2c0330",
+    "title": "weightspacelabs/theta",
+    "source_url": "https://github.com/weightspacelabs/theta",
+    "source": "unknown",
+    "collected_at": "2026-12-11T01:02:49.322763+00:00",
+    "analyzed_at": "2026-12-11T01:02:49.322763+00:00",
+    "summary": "Theta - a foundation model of neural networks",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 611,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "e65691bf-1c89-4ca5-8535-74a9341004ad",
+    "title": "maobao-ai/banana3-25d-parallax",
+    "source_url": "https://github.com/maobao-ai/banana3-25d-parallax",
+    "source": "unknown",
+    "collected_at": "2026-12-11T01:02:50.518921+00:00",
+    "analyzed_at": "2026-12-11T01:02:50.518921+00:00",
+    "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 522,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  }
+]
