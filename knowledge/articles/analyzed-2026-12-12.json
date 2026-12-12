@@ -82,5 +82,425 @@
       "author": null,
       "language": "Rust"
     }
+  },
+  {
+    "id": "3990a01b-e84f-4ba8-ba73-73786992ffe6",
+    "title": "ACE-Music/ACE-Music-V1-Flash",
+    "source_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "source": "unknown",
+    "collected_at": "2026-12-12T23:40:46.605039+00:00",
+    "analyzed_at": "2026-12-12T23:40:46.605039+00:00",
+    "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1238,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "525a3f69-d087-43b4-9ac0-f621364930df",
+    "title": "anomalyco/blood",
+    "source_url": "https://github.com/anomalyco/blood",
+    "source": "unknown",
+    "collected_at": "2026-12-12T23:40:47.811800+00:00",
+    "analyzed_at": "2026-12-12T23:40:47.811800+00:00",
+    "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1070,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "291daea3-f9f1-4f3f-85d4-c91173da4a72",
+    "title": "Jaksenc/icon-design",
+    "source_url": "https://github.com/Jaksenc/icon-design",
+    "source": "unknown",
+    "collected_at": "2026-12-12T23:40:49.017832+00:00",
+    "analyzed_at": "2026-12-12T23:40:49.017832+00:00",
+    "summary": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 639,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "c6a5f3eb-9cc8-4dde-85db-96f4f9c3501f",
+    "title": "AI #198: Introduction to Cryptography",
+    "source_url": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:40:50.221918+00:00",
+    "analyzed_at": "2026-12-12T23:40:50.221918+00:00",
+    "summary": "Article URL: https://thezvi.substack.com/p/ai-198-introduction-to-cryptography\nComments URL: https://news.ycombinator.com/item?id=50871083\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "paulpauper",
+      "language": null
+    }
+  },
+  {
+    "id": "8c82d61d-004e-454f-98bd-35178da6b888",
+    "title": "Experts sound the alarm about AI-enabled toys ahead of the holidays",
+    "source_url": "https://www.washingtonpost.com/style/2026/12/12/many-toys-that-have-artificial-intelligence-arent-safe-kids-experts-warn/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:40:51.424667+00:00",
+    "analyzed_at": "2026-12-12T23:40:51.424667+00:00",
+    "summary": "Article URL: https://www.washingtonpost.com/style/2026/12/12/many-toys-that-have-artificial-intelligence-arent-safe-kids-experts-warn/\nComments URL: https://news.ycombinator.com/item?id=50871079\nPoint",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "bookofjoe",
+      "language": null
+    }
+  },
+  {
+    "id": "b8d0e72b-5a76-4eed-a1e1-0c94b35533f0",
+    "title": "Abliterated Models – Our Ticket to AI Freedom [video]",
+    "source_url": "https://www.youtube.com/watch?v=BAXINBeihZ0",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:40:52.624680+00:00",
+    "analyzed_at": "2026-12-12T23:40:52.624680+00:00",
+    "summary": "Article URL: https://www.youtube.com/watch?v=BAXINBeihZ0\nComments URL: https://news.ycombinator.com/item?id=50871055\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Bender",
+      "language": null
+    }
+  },
+  {
+    "id": "30de9f26-9089-4516-a4d9-1b167b1eabaf",
+    "title": "Show HN: A slow SIM game built as an MCP with AI agent as client",
+    "source_url": "https://eremoterra.com/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:40:53.837030+00:00",
+    "analyzed_at": "2026-12-12T23:40:53.837030+00:00",
+    "summary": "Article URL: https://eremoterra.com/\nComments URL: https://news.ycombinator.com/item?id=50870822\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "lostskarb",
+      "language": null
+    }
+  },
+  {
+    "id": "25e383ca-1782-48c9-bf73-b05c7684eda1",
+    "title": "Show HN: Take your headless AI server on the road",
+    "source_url": "https://github.com/victorqribeiro/headless-anywhere",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:40:55.072529+00:00",
+    "analyzed_at": "2026-12-12T23:40:55.072529+00:00",
+    "summary": "Article URL: https://github.com/victorqribeiro/headless-anywhere\nComments URL: https://news.ycombinator.com/item?id=50870771\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "atum47",
+      "language": null
+    }
+  },
+  {
+    "id": "f67460dd-bbb0-47fe-a7ee-0a803e5a772a",
+    "title": "How to tell whether AI is safe",
+    "source_url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:40:56.280927+00:00",
+    "analyzed_at": "2026-12-12T23:40:56.280927+00:00",
+    "summary": "Article URL: https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52\nComments URL: https://news.ycombinator.com/item?id=50870564\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "furrowedbrow",
+      "language": null
+    }
+  },
+  {
+    "id": "bd7550a1-dc7e-4e5e-b66d-5b61d9251ddc",
+    "title": "Recent bachelor's grad authored 113 AI papers this year, 89 accepted to NeurIPS",
+    "source_url": "https://www.theguardian.com/technology/2025/dec/06/ai-research-papers",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:40:57.483510+00:00",
+    "analyzed_at": "2026-12-12T23:40:57.483510+00:00",
+    "summary": "Article URL: https://www.theguardian.com/technology/2025/dec/06/ai-research-papers\nComments URL: https://news.ycombinator.com/item?id=50870563\nPoints: 2\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "agnosticmantis",
+      "language": null
+    }
+  },
+  {
+    "id": "bfea179a-7a94-42df-8cea-a98705e4c5c2",
+    "title": "AI Lean Proof for Chess Ranger",
+    "source_url": "https://pdfhost.io/v/nv6qSPk8q3_AI_trust",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:40:58.703209+00:00",
+    "analyzed_at": "2026-12-12T23:40:58.703209+00:00",
+    "summary": "Article URL: https://pdfhost.io/v/nv6qSPk8q3_AI_trust\nComments URL: https://news.ycombinator.com/item?id=50870316\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sideline_seat",
+      "language": null
+    }
+  },
+  {
+    "id": "d218859a-4608-43a8-b7d7-645a16a039e7",
+    "title": "The Ed's Up – Ugh, Fine, Let's Talk About AI",
+    "source_url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:40:59.905872+00:00",
+    "analyzed_at": "2026-12-12T23:40:59.905872+00:00",
+    "summary": "Article URL: https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/\nComments URL: https://news.ycombinator.com/item?id=50870290\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "cyber1",
+      "language": null
+    }
+  },
+  {
+    "id": "2764da36-51f2-45f6-8680-b867256efdd5",
+    "title": "Show HN: After 15 years building FSM software, AI changed our whole strategy",
+    "source_url": "https://toolberry.app/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:41:01.104905+00:00",
+    "analyzed_at": "2026-12-12T23:41:01.104905+00:00",
+    "summary": "Article URL: https://toolberry.app/\nComments URL: https://news.ycombinator.com/item?id=50870239\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Cmacu",
+      "language": null
+    }
+  },
+  {
+    "id": "a8d35928-2592-4cb1-b3c6-5873f568ad7d",
+    "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+    "source_url": "https://twitter.com/kjaved_/status/2131425163702874339",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:41:02.320445+00:00",
+    "analyzed_at": "2026-12-12T23:41:02.320445+00:00",
+    "summary": "Article URL: https://twitter.com/kjaved_/status/2131425163702874339\nComments URL: https://news.ycombinator.com/item?id=50870210\nPoints: 16\n# Comments: 3",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "thoughtpeddler",
+      "language": null
+    }
+  },
+  {
+    "id": "03557a91-8d6a-410e-ac07-02bc0b27c581",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "source_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:41:03.547796+00:00",
+    "analyzed_at": "2026-12-12T23:41:03.547796+00:00",
+    "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\nComments URL: https://news.ycombinator.com/item?id=50869724\nPoints: 8\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "xnx",
+      "language": null
+    }
+  },
+  {
+    "id": "65d98e5e-0715-4660-a818-26d4ad0ea28b",
+    "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+    "source_url": "https://100toolkit.com/blog/uvb-76/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:41:04.750475+00:00",
+    "analyzed_at": "2026-12-12T23:41:04.750475+00:00",
+    "summary": "Article URL: https://100toolkit.com/blog/uvb-76/\nComments URL: https://news.ycombinator.com/item?id=50869673\nPoints: 41\n# Comments: 15",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "defly",
+      "language": null
+    }
+  },
+  {
+    "id": "13ec93f8-3afa-4813-83aa-1284b1b346da",
+    "title": "Bipartisan Legislation to Stop Cybercriminals from Using OS AI Hacking Tools",
+    "source_url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:41:05.950442+00:00",
+    "analyzed_at": "2026-12-12T23:41:05.950442+00:00",
+    "summary": "Article URL: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools\nComments URL: https://news.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "_____k",
+      "language": null
+    }
+  },
+  {
+    "id": "b1eb0456-cce2-438b-81a3-fb6dd541745a",
+    "title": "AI's newly minted millionaires want $20M starter homes close to the office",
+    "source_url": "https://nypost.com/2026/12/11/real-estate/ais-newest-millionaires-hunting-for-20m-starter-pads/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:41:07.149583+00:00",
+    "analyzed_at": "2026-12-12T23:41:07.149583+00:00",
+    "summary": "Article URL: https://nypost.com/2026/12/11/real-estate/ais-newest-millionaires-hunting-for-20m-starter-pads/\nComments URL: https://news.ycombinator.com/item?id=50869537\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "lisper",
+      "language": null
+    }
+  },
+  {
+    "id": "7c01350b-3f6b-40c0-8d81-51edad629af5",
+    "title": "Paintings, Creative Destruction and Generative AI",
+    "source_url": "https://www.datagubbe.se/aisludge/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:41:08.347795+00:00",
+    "analyzed_at": "2026-12-12T23:41:08.347795+00:00",
+    "summary": "Article URL: https://www.datagubbe.se/aisludge/\nComments URL: https://news.ycombinator.com/item?id=50869494\nPoints: 4\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "notfried",
+      "language": null
+    }
+  },
+  {
+    "id": "5d3292f0-d837-42a4-b6c4-cf32b57db276",
+    "title": "Hackers attacked unemployment websites across US with the help of AI",
+    "source_url": "https://mashable.com/tech/unemployment-benefits-hack-what-to-know",
+    "source": "hacker_news",
+    "collected_at": "2026-12-12T23:41:09.557369+00:00",
+    "analyzed_at": "2026-12-12T23:41:09.557369+00:00",
+    "summary": "Article URL: https://mashable.com/tech/unemployment-benefits-hack-what-to-know\nComments URL: https://news.ycombinator.com/item?id=50869236\nPoints: 4\n# Comments: 2",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "serdemozkan",
+      "language": null
+    }
   }
 ]
