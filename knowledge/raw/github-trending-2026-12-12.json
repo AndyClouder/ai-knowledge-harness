@@ -1,0 +1,70 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-12T01:08:02.311577+00:00",
+  "items": [
+    {
+      "name": "warpdotdev/open-factory-spec",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "stars": 693,
+      "language": null,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "coding-agents",
+        "developer-tools",
+        "factories-as-code",
+        "open-specification",
+        "software-factory"
+      ]
+    },
+    {
+      "name": "papapitufo/atlas",
+      "url": "https://github.com/papapitufo/atlas",
+      "summary": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+      "stars": 581,
+      "language": "JavaScript",
+      "topics": [
+        "architecture",
+        "claude-code",
+        "claude-code-plugin",
+        "codebase-map",
+        "git-history",
+        "visualization"
+      ]
+    },
+    {
+      "name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+      "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+      "summary": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+      "stars": 503,
+      "language": "TypeScript",
+      "topics": [
+        "claude-code",
+        "codex",
+        "remotion",
+        "skills",
+        "video-editing"
+      ]
+    },
+    {
+      "name": "agnogad/ohmyrust",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "summary": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "stars": 490,
+      "language": "Rust",
+      "topics": [
+        "agent-skill",
+        "antigravity",
+        "cargo",
+        "claude-code",
+        "clippy",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "rust"
+      ]
+    }
+  ]
+}
