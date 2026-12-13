@@ -1,0 +1,65 @@
+[
+  {
+    "id": "a10aa8c0-9ba5-4b70-b4be-e2e3f9e34dc5",
+    "title": "ShintoKosei/Opusetta",
+    "source_url": "https://github.com/ShintoKosei/Opusetta",
+    "source": "unknown",
+    "collected_at": "2026-12-13T23:28:29.555652+00:00",
+    "analyzed_at": "2026-12-13T23:28:29.555652+00:00",
+    "summary": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 794,
+      "score": null,
+      "author": null,
+      "language": "Kotlin"
+    }
+  },
+  {
+    "id": "7f3589c7-8f96-4194-98a7-0f624d7b71c9",
+    "title": "hejingzhouai/geminidock",
+    "source_url": "https://github.com/hejingzhouai/geminidock",
+    "source": "unknown",
+    "collected_at": "2026-12-13T23:28:30.745388+00:00",
+    "analyzed_at": "2026-12-13T23:28:30.745388+00:00",
+    "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 679,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "f88e6498-134c-42d2-839e-917e6ef6ecb0",
+    "title": "mikutyan4/P-Accept",
+    "source_url": "https://github.com/mikutyan4/P-Accept",
+    "source": "unknown",
+    "collected_at": "2026-12-13T23:28:31.927268+00:00",
+    "analyzed_at": "2026-12-13T23:28:31.927268+00:00",
+    "summary": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Code",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 642,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  }
+]
