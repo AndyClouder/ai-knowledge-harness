@@ -1,0 +1,422 @@
+[
+  {
+    "id": "5a6afd1c-f2cd-455b-bf36-903123cd5757",
+    "title": "zhenbai123/GPT-code-video-skills",
+    "source_url": "https://github.com/zhenbai123/GPT-code-video-skills",
+    "source": "unknown",
+    "collected_at": "2026-12-15T04:27:43.911136+00:00",
+    "analyzed_at": "2026-12-15T04:27:43.911136+00:00",
+    "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 801,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "876afb9b-4b1a-4047-9d29-446d6656d009",
+    "title": "O2eg/prompt-and-agent-engineering",
+    "source_url": "https://github.com/O2eg/prompt-and-agent-engineering",
+    "source": "unknown",
+    "collected_at": "2026-12-15T04:27:45.112709+00:00",
+    "analyzed_at": "2026-12-15T04:27:45.112709+00:00",
+    "summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 690,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "c6dc40fd-d478-43c4-b55c-8677674e915d",
+    "title": "lovisdotio/cloud-lab",
+    "source_url": "https://github.com/lovisdotio/cloud-lab",
+    "source": "unknown",
+    "collected_at": "2026-12-15T04:27:46.312421+00:00",
+    "analyzed_at": "2026-12-15T04:27:46.312421+00:00",
+    "summary": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 685,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "fb7d2045-831b-4bfd-b5a5-04f7e82f2107",
+    "title": "cayden970207/nb3-pixel-character-craft",
+    "source_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "source": "unknown",
+    "collected_at": "2026-12-15T04:27:47.538525+00:00",
+    "analyzed_at": "2026-12-15T04:27:47.538525+00:00",
+    "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 679,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "e4fd7276-d8d4-483d-b1b1-681a4e1c53bf",
+    "title": "anomalyco/baku",
+    "source_url": "https://github.com/anomalyco/baku",
+    "source": "unknown",
+    "collected_at": "2026-12-15T04:27:48.752382+00:00",
+    "analyzed_at": "2026-12-15T04:27:48.752382+00:00",
+    "summary": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 640,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "8d0dadbc-d8fe-4100-a178-3bfd2c500389",
+    "title": "Exploit-Garbage/Plumb",
+    "source_url": "https://github.com/Exploit-Garbage/Plumb",
+    "source": "unknown",
+    "collected_at": "2026-12-15T04:27:49.994689+00:00",
+    "analyzed_at": "2026-12-15T04:27:49.994689+00:00",
+    "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 596,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "df3813fb-f643-4f0a-ac40-3c919d19e34a",
+    "title": "xsser/agx",
+    "source_url": "https://github.com/xsser/agx",
+    "source": "unknown",
+    "collected_at": "2026-12-15T04:27:51.373874+00:00",
+    "analyzed_at": "2026-12-15T04:27:51.373874+00:00",
+    "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 545,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "55a17e63-1f0c-452b-b48a-ef2a3ce4a4dd",
+    "title": "AI slop is infecting the holidays",
+    "source_url": "https://disconnect.blog/ai-slop-is-infecting-the-holidays/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:27:52.574119+00:00",
+    "analyzed_at": "2026-12-15T04:27:52.574119+00:00",
+    "summary": "Article URL: https://disconnect.blog/ai-slop-is-infecting-the-holidays/\nComments URL: https://news.ycombinator.com/item?id=50900953\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "HotGarbage",
+      "language": null
+    }
+  },
+  {
+    "id": "935ce10e-96d5-4a27-b731-5d77382405bc",
+    "title": "Reviewing your home's network security as AI powered attacks become cheaper",
+    "source_url": "https://deepgains.substack.com/p/reviewing-your-homes-network-security",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:27:53.789306+00:00",
+    "analyzed_at": "2026-12-15T04:27:53.789306+00:00",
+    "summary": "Article URL: https://deepgains.substack.com/p/reviewing-your-homes-network-security\nComments URL: https://news.ycombinator.com/item?id=50900930\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "asasidh",
+      "language": null
+    }
+  },
+  {
+    "id": "8f0186f9-4c18-4c66-ad3b-7869131096d6",
+    "title": "Free Open-Source Tools for Managing Your AI Stack and Database",
+    "source_url": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:27:55.005041+00:00",
+    "analyzed_at": "2026-12-15T04:27:55.005041+00:00",
+    "summary": "Article URL: https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex\nComments URL: https://news.ycombinator.com/item?id=50900862\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "minimaxa",
+      "language": null
+    }
+  },
+  {
+    "id": "34982c95-d530-40ee-93fa-dc46542892ac",
+    "title": "OpenAI's Skydive shifts how we interact with AI",
+    "source_url": "https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:27:56.208483+00:00",
+    "analyzed_at": "2026-12-15T04:27:56.208483+00:00",
+    "summary": "Article URL: https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai\nComments URL: https://news.ycombinator.com/item?id=50900816\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "selami1983",
+      "language": null
+    }
+  },
+  {
+    "id": "d87597cb-0e71-4524-9159-dc2953d71966",
+    "title": "The AI-driven Russian cyberattack on Kyiv Independent and other targets",
+    "source_url": "https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:27:57.423183+00:00",
+    "analyzed_at": "2026-12-15T04:27:57.423183+00:00",
+    "summary": "Article URL: https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/\nComments URL: https://news.ycombinator.com/item?id=50900693\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "dgudkov",
+      "language": null
+    }
+  },
+  {
+    "id": "8eb20db2-b820-4f40-b366-07e993470e49",
+    "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+    "source_url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:27:58.637013+00:00",
+    "analyzed_at": "2026-12-15T04:27:58.637013+00:00",
+    "summary": "Article URL: https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/\nComments URL: https://news.ycombinator.com/item?id=50900592\nPoints: 4\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "NordStreamYacht",
+      "language": null
+    }
+  },
+  {
+    "id": "c84000c7-db5d-4704-bcc6-61e76cc5ec70",
+    "title": "Information mutation across AI-agent communication architectures",
+    "source_url": "https://www.nature.com/articles/s41598-026-77364-1",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:27:59.851878+00:00",
+    "analyzed_at": "2026-12-15T04:27:59.851878+00:00",
+    "summary": "Article URL: https://www.nature.com/articles/s41598-026-77364-1\nComments URL: https://news.ycombinator.com/item?id=50900515\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "geox",
+      "language": null
+    }
+  },
+  {
+    "id": "c86efe6a-69bd-4810-9a41-c58a3a127a81",
+    "title": "London protesters call for public control of AI privacy",
+    "source_url": "https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:28:01.076522+00:00",
+    "analyzed_at": "2026-12-15T04:28:01.076522+00:00",
+    "summary": "Article URL: https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands\nComments URL: https://news.ycombinator.com/item?id=50900339\nPoints: 2\n# Co",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "pierreneter",
+      "language": null
+    }
+  },
+  {
+    "id": "e207cb8d-a305-4d7e-81c0-ae38c6ac815d",
+    "title": "Ccode (Open Source):A Lightweight AI Coding Workspace with Ollama,Claude,Codex",
+    "source_url": "https://github.com/zhuzhuc/ccode",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:28:02.297439+00:00",
+    "analyzed_at": "2026-12-15T04:28:02.297439+00:00",
+    "summary": "Article URL: https://github.com/zhuzhuc/ccode\nComments URL: https://news.ycombinator.com/item?id=50900306\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "zzczhuzhu",
+      "language": null
+    }
+  },
+  {
+    "id": "7f9a59ba-8e40-4d0a-a4e3-40688b92f274",
+    "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+    "source_url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:28:03.536646+00:00",
+    "analyzed_at": "2026-12-15T04:28:03.536646+00:00",
+    "summary": "Article URL: https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f\nComments URL: https://news.ycombinator.com/item?id=50900274\nPoints: 5\n# Comments: ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gmays",
+      "language": null
+    }
+  },
+  {
+    "id": "22aa61b4-8681-4763-b723-e1e493b113b4",
+    "title": "Chinese AI developers shrink KV cache to skirt AI's memory wall",
+    "source_url": "https://www.sdxcentral.com/news/chinese-ai-developers-shrink-kv-cache-to-skirt-ais-memory-wall/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:28:04.738637+00:00",
+    "analyzed_at": "2026-12-15T04:28:04.738637+00:00",
+    "summary": "Article URL: https://www.sdxcentral.com/news/chinese-ai-developers-shrink-kv-cache-to-skirt-ais-memory-wall/\nComments URL: https://news.ycombinator.com/item?id=50900252\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "teleforce",
+      "language": null
+    }
+  },
+  {
+    "id": "3cfbe65b-695a-49b8-9fc5-fadea04b8d1f",
+    "title": "ReScript: JavaScript Made Simple for Humans and AI",
+    "source_url": "https://rescript-lang.org/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:28:05.962647+00:00",
+    "analyzed_at": "2026-12-15T04:28:05.962647+00:00",
+    "summary": "Article URL: https://rescript-lang.org/\nComments URL: https://news.ycombinator.com/item?id=50900210\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "auraham",
+      "language": null
+    }
+  },
+  {
+    "id": "b627a807-adc0-4b91-863a-35b14ee111e1",
+    "title": "AI agents are the greatest leverage in human history",
+    "source_url": "https://www.voska.org/blog/ai-agents-leverage/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-15T04:28:07.187899+00:00",
+    "analyzed_at": "2026-12-15T04:28:07.187899+00:00",
+    "summary": "Article URL: https://www.voska.org/blog/ai-agents-leverage/\nComments URL: https://news.ycombinator.com/item?id=50900095\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "voska",
+      "language": null
+    }
+  }
+]

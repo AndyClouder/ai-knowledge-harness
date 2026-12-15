@@ -1,0 +1,110 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-15T04:26:45.454540+00:00",
+  "items": [
+    {
+      "name": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "stars": 801,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "stars": 690,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-agents",
+        "code-review",
+        "context-engineering",
+        "large-language-models",
+        "llm-evaluation",
+        "prompt-engineering",
+        "spec-driven-development",
+        "textbook"
+      ]
+    },
+    {
+      "name": "lovisdotio/cloud-lab",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "summary": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "stars": 685,
+      "language": "JavaScript",
+      "topics": []
+    },
+    {
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+      "stars": 679,
+      "language": "Python",
+      "topics": [
+        "agent-skill",
+        "cc0",
+        "gamedev",
+        "godot",
+        "indie-game",
+        "isometric",
+        "nano-banana-3",
+        "pixel-art",
+        "sprite-sheet",
+        "top-down"
+      ]
+    },
+    {
+      "name": "anomalyco/baku",
+      "url": "https://github.com/anomalyco/baku",
+      "summary": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "stars": 640,
+      "language": "Rust",
+      "topics": []
+    },
+    {
+      "name": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "stars": 596,
+      "language": "Python",
+      "topics": [
+        "0day",
+        "ai-security",
+        "appsec",
+        "autonomous-agents",
+        "codex",
+        "cybersecurity",
+        "exploit-development",
+        "llm-agents",
+        "multi-agent",
+        "offensive-security",
+        "rce",
+        "reverse-engineering",
+        "security-research",
+        "vulnerability-research",
+        "zero-day"
+      ]
+    },
+    {
+      "name": "xsser/agx",
+      "url": "https://github.com/xsser/agx",
+      "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "stars": 545,
+      "language": "Python",
+      "topics": [
+        "antigravity",
+        "cli",
+        "gemini",
+        "mcp-server",
+        "subagents",
+        "tailscale",
+        "tui",
+        "vertex-ai"
+      ]
+    }
+  ]
+}
