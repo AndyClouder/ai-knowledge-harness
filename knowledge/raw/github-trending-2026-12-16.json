@@ -1,7 +1,7 @@
 {
   "source": "github-trending",
   "skill": "github-trending",
-  "collected_at": "2026-12-16T03:26:21.600044+00:00",
+  "collected_at": "2026-12-16T18:38:02.505333+00:00",
   "items": [
     {
       "name": "walidboulanouar/freefall",
@@ -77,6 +77,33 @@
       "stars": 634,
       "language": "HTML",
       "topics": []
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "stars": 829,
+      "language": "Rust",
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "gui-agent",
+        "linux",
+        "macos",
+        "mcp",
+        "ollama",
+        "openai-skydive",
+        "rust",
+        "skydive",
+        "skydive-alternative",
+        "voice-control",
+        "windows"
+      ]
     }
   ]
 }

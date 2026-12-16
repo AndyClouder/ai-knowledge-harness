@@ -82,5 +82,425 @@
       "author": null,
       "language": "HTML"
     }
+  },
+  {
+    "id": "644e8d3e-9193-4ded-abb0-3570b54e01fb",
+    "title": "lymvista/DeskDive",
+    "source_url": "https://github.com/lymvista/DeskDive",
+    "source": "unknown",
+    "collected_at": "2026-12-16T18:38:46.839017+00:00",
+    "analyzed_at": "2026-12-16T18:38:46.839017+00:00",
+    "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 829,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "93967108-ef36-471c-995b-b76d1832df94",
+    "title": "Friends don't let friends use AI on their own",
+    "source_url": "https://mechanicalsurvival.com/blog/friends-don-t-let-friends-use-ai-on-their-own/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:48.038825+00:00",
+    "analyzed_at": "2026-12-16T18:38:48.038825+00:00",
+    "summary": "Article URL: https://mechanicalsurvival.com/blog/friends-don-t-let-friends-use-ai-on-their-own/\nComments URL: https://news.ycombinator.com/item?id=50923796\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "duncanjbrown",
+      "language": null
+    }
+  },
+  {
+    "id": "758f5fb5-2b45-403d-9f2c-65636ce2c525",
+    "title": "I Gave My AI Model a Partner, Here's What Happened",
+    "source_url": "https://contra.io/blog/i-gave-my-ai-model-a-partner/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:49.234921+00:00",
+    "analyzed_at": "2026-12-16T18:38:49.234921+00:00",
+    "summary": "Article URL: https://contra.io/blog/i-gave-my-ai-model-a-partner/\nComments URL: https://news.ycombinator.com/item?id=50923780\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "contrahax",
+      "language": null
+    }
+  },
+  {
+    "id": "d31390b0-140d-49ac-8db8-6fe6a37e3938",
+    "title": "Universities and the Jagged Edge of AI Knowledge",
+    "source_url": "https://hollisrobbinsanecdotal.substack.com/p/universities-and-the-jagged-edge",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:50.433712+00:00",
+    "analyzed_at": "2026-12-16T18:38:50.433712+00:00",
+    "summary": "Article URL: https://hollisrobbinsanecdotal.substack.com/p/universities-and-the-jagged-edge\nComments URL: https://news.ycombinator.com/item?id=50923762\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "HR01",
+      "language": null
+    }
+  },
+  {
+    "id": "b66acbb0-b844-4515-a47b-fc6006243c11",
+    "title": "Just the Links: Giving You Control over AI Overviews",
+    "source_url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:51.627089+00:00",
+    "analyzed_at": "2026-12-16T18:38:51.627089+00:00",
+    "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews\nComments URL: https://news.ycombinator.com/item?id=50923740\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mysterydip",
+      "language": null
+    }
+  },
+  {
+    "id": "c4ba9fd5-333e-4e81-9ada-86e5974403cb",
+    "title": "AI agents keeps running after cancellation",
+    "source_url": "https://agenttrafficcop.com/blog/ai-agent-wont-stop-runaway-process/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:52.821471+00:00",
+    "analyzed_at": "2026-12-16T18:38:52.821471+00:00",
+    "summary": "Article URL: https://agenttrafficcop.com/blog/ai-agent-wont-stop-runaway-process/\nComments URL: https://news.ycombinator.com/item?id=50923711\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "bshafiq",
+      "language": null
+    }
+  },
+  {
+    "id": "28d0913a-62e7-4361-88e1-760c61aa9d12",
+    "title": "Show HN: Notedux MCP – No-login notes for AI agents",
+    "source_url": "https://mcp.notedux.com/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:54.020265+00:00",
+    "analyzed_at": "2026-12-16T18:38:54.020265+00:00",
+    "summary": "Article URL: https://mcp.notedux.com/\nComments URL: https://news.ycombinator.com/item?id=50923536\nPoints: 1\n# Comments: 2",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Beocinac",
+      "language": null
+    }
+  },
+  {
+    "id": "8f9ec8a8-771b-4f5e-8222-2eb09b9f6f58",
+    "title": "Faraday founder says AI will wipe out 95% of car companies",
+    "source_url": "https://www.businessinsider.com/jia-yueting-faraday-future-sell-ai-vanish-95-percent-automakers-2026-12",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:55.219513+00:00",
+    "analyzed_at": "2026-12-16T18:38:55.219513+00:00",
+    "summary": "Article URL: https://www.businessinsider.com/jia-yueting-faraday-future-sell-ai-vanish-95-percent-automakers-2026-12\nComments URL: https://news.ycombinator.com/item?id=50923406\nPoints: 3\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "RickJWagner",
+      "language": null
+    }
+  },
+  {
+    "id": "52cf8f11-ef55-4b3a-b731-288538ebd900",
+    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+    "source_url": "https://metr.org/blog/2026-12-15-monitorability/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:56.412746+00:00",
+    "analyzed_at": "2026-12-16T18:38:56.412746+00:00",
+    "summary": "Article URL: https://metr.org/blog/2026-12-15-monitorability/\nComments URL: https://news.ycombinator.com/item?id=50923331\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gmays",
+      "language": null
+    }
+  },
+  {
+    "id": "1ad24e98-91e0-4e22-86a7-4a112a8ff726",
+    "title": "Turn generative AI features off or on",
+    "source_url": "https://helpx.adobe.com/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:57.597968+00:00",
+    "analyzed_at": "2026-12-16T18:38:57.597968+00:00",
+    "summary": "Article URL: https://helpx.adobe.com/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html\nComments URL: https://news.ycombinator.com/item?id=50923286\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Hard_Space",
+      "language": null
+    }
+  },
+  {
+    "id": "fc05b315-7943-4f2a-9b03-76fedcaf9075",
+    "title": "AI is opening a new frontier of exploitation in the Global South",
+    "source_url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:58.783351+00:00",
+    "analyzed_at": "2026-12-16T18:38:58.783351+00:00",
+    "summary": "Article URL: https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south\nComments URL: https://news.ycombinator.com/item?id=50923160\nPoints: 3\n# Comm",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "devonnull",
+      "language": null
+    }
+  },
+  {
+    "id": "23c96c36-5421-44bc-b324-29ffb7aa1a4c",
+    "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
+    "source_url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:38:59.966669+00:00",
+    "analyzed_at": "2026-12-16T18:38:59.966669+00:00",
+    "summary": "Article URL: https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/\nComments URL: https://news.ycombinator.com/item?id=50923129\nPoints: 6\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Fervicus",
+      "language": null
+    }
+  },
+  {
+    "id": "544bd99b-625d-4620-acdd-182a6ccf6d94",
+    "title": "AI Writes the Code. Who Signs It? 2026 Review and 2027 Predictions",
+    "source_url": "https://www.youtube.com/watch?v=rhvN4q8rD-s",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:39:01.153482+00:00",
+    "analyzed_at": "2026-12-16T18:39:01.153482+00:00",
+    "summary": "Article URL: https://www.youtube.com/watch?v=rhvN4q8rD-s\nComments URL: https://news.ycombinator.com/item?id=50923116\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "luxshan_t",
+      "language": null
+    }
+  },
+  {
+    "id": "25523cab-62af-414c-ba19-8fcb4b38a87c",
+    "title": "States sue AI companies to block 'out-of-control' models",
+    "source_url": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:39:02.508426+00:00",
+    "analyzed_at": "2026-12-16T18:39:02.508426+00:00",
+    "summary": "Article URL: https://www.cnn.com/2026/12/16/business/states-sue-ai-companies\nComments URL: https://news.ycombinator.com/item?id=50922858\nPoints: 2\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mooreds",
+      "language": null
+    }
+  },
+  {
+    "id": "b9fd6490-4a99-4261-a56e-92bb7e34aee2",
+    "title": "Jeffries releases AI 'bill of rights,' laying out plan to regulate technology",
+    "source_url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:39:03.706828+00:00",
+    "analyzed_at": "2026-12-16T18:39:03.706828+00:00",
+    "summary": "Article URL: https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html\nComments URL: https://news.ycombinator.com/item?id=50922849\nPoints: 4\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Betelbuddy",
+      "language": null
+    }
+  },
+  {
+    "id": "4e1409f0-8926-4dd8-b6bd-14780748e448",
+    "title": "Wikipedia's AI woes: Hardware demand triples cost while scraping strains servers",
+    "source_url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:39:04.903777+00:00",
+    "analyzed_at": "2026-12-16T18:39:04.903777+00:00",
+    "summary": "Article URL: https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/\nComments URL: https://news.ycombinator.com/item?id=50922710\nPoints:",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nxobject",
+      "language": null
+    }
+  },
+  {
+    "id": "0ccd7b9c-ebf9-46f2-aaa1-d3386956ba40",
+    "title": "Show HN: Pocket Models – Nostalgic Open-World AI Model Catching Game",
+    "source_url": "https://pocketmodels.riskgaming.com/welcome",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:39:06.099616+00:00",
+    "analyzed_at": "2026-12-16T18:39:06.099616+00:00",
+    "summary": "Inspired by Simon Willison's posts on game development, my colleague spent the past two months developing this game that parodies many of the antics of the AI world today while also profoundly engagin",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "dancric",
+      "language": null
+    }
+  },
+  {
+    "id": "07ebd7bc-70b2-4a1d-8fd6-e9a7f1b7ec66",
+    "title": "Beware of creating digital hells: why decent treatment of AI matters",
+    "source_url": "https://www.nature.com/articles/d41586-026-04044-5",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:39:07.297710+00:00",
+    "analyzed_at": "2026-12-16T18:39:07.297710+00:00",
+    "summary": "Article URL: https://www.nature.com/articles/d41586-026-04044-5\nComments URL: https://news.ycombinator.com/item?id=50922658\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "geox",
+      "language": null
+    }
+  },
+  {
+    "id": "59100e9a-454b-495f-946b-f13aedcff7d0",
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "source_url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:39:08.493281+00:00",
+    "analyzed_at": "2026-12-16T18:39:08.493281+00:00",
+    "summary": "Article URL: https://www.bbc.com/news/articles/c3pw4glkp202o\nComments URL: https://news.ycombinator.com/item?id=50922597\nPoints: 5\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "onemoresoop",
+      "language": null
+    }
+  },
+  {
+    "id": "735b316f-9e3d-440d-8b89-b03bf587a2bf",
+    "title": "South Korea takes on ChatGPT with its own free AI service",
+    "source_url": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e",
+    "source": "hacker_news",
+    "collected_at": "2026-12-16T18:39:09.688542+00:00",
+    "analyzed_at": "2026-12-16T18:39:09.688542+00:00",
+    "summary": "Article URL: https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e\nComments URL: https://news.ycombinator.com/item?id=50922510\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "HSO",
+      "language": null
+    }
   }
 ]

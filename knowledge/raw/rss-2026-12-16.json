@@ -1,0 +1,187 @@
+{
+  "source": "rss",
+  "skill": "rss",
+  "collected_at": "2026-12-16T18:38:45.898271+00:00",
+  "items": [
+    {
+      "name": "Friends don't let friends use AI on their own",
+      "url": "https://mechanicalsurvival.com/blog/friends-don-t-let-friends-use-ai-on-their-own/",
+      "summary": "Article URL: https://mechanicalsurvival.com/blog/friends-don-t-let-friends-use-ai-on-their-own/\nComments URL: https://news.ycombinator.com/item?id=50923796\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "duncanjbrown",
+      "published": "Wed, 16 Dec 2026 18:33:27 +0000"
+    },
+    {
+      "name": "I Gave My AI Model a Partner, Here's What Happened",
+      "url": "https://contra.io/blog/i-gave-my-ai-model-a-partner/",
+      "summary": "Article URL: https://contra.io/blog/i-gave-my-ai-model-a-partner/\nComments URL: https://news.ycombinator.com/item?id=50923780\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "contrahax",
+      "published": "Wed, 16 Dec 2026 18:32:22 +0000"
+    },
+    {
+      "name": "Universities and the Jagged Edge of AI Knowledge",
+      "url": "https://hollisrobbinsanecdotal.substack.com/p/universities-and-the-jagged-edge",
+      "summary": "Article URL: https://hollisrobbinsanecdotal.substack.com/p/universities-and-the-jagged-edge\nComments URL: https://news.ycombinator.com/item?id=50923762\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "HR01",
+      "published": "Wed, 16 Dec 2026 18:31:34 +0000"
+    },
+    {
+      "name": "Just the Links: Giving You Control over AI Overviews",
+      "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+      "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews\nComments URL: https://news.ycombinator.com/item?id=50923740\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "mysterydip",
+      "published": "Wed, 16 Dec 2026 18:30:18 +0000"
+    },
+    {
+      "name": "AI agents keeps running after cancellation",
+      "url": "https://agenttrafficcop.com/blog/ai-agent-wont-stop-runaway-process/",
+      "summary": "Article URL: https://agenttrafficcop.com/blog/ai-agent-wont-stop-runaway-process/\nComments URL: https://news.ycombinator.com/item?id=50923711\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "bshafiq",
+      "published": "Wed, 16 Dec 2026 18:28:26 +0000"
+    },
+    {
+      "name": "Show HN: Notedux MCP – No-login notes for AI agents",
+      "url": "https://mcp.notedux.com/",
+      "summary": "Article URL: https://mcp.notedux.com/\nComments URL: https://news.ycombinator.com/item?id=50923536\nPoints: 1\n# Comments: 2",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Beocinac",
+      "published": "Wed, 16 Dec 2026 18:18:29 +0000"
+    },
+    {
+      "name": "Faraday founder says AI will wipe out 95% of car companies",
+      "url": "https://www.businessinsider.com/jia-yueting-faraday-future-sell-ai-vanish-95-percent-automakers-2026-12",
+      "summary": "Article URL: https://www.businessinsider.com/jia-yueting-faraday-future-sell-ai-vanish-95-percent-automakers-2026-12\nComments URL: https://news.ycombinator.com/item?id=50923406\nPoints: 3\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "RickJWagner",
+      "published": "Wed, 16 Dec 2026 18:09:13 +0000"
+    },
+    {
+      "name": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "summary": "Article URL: https://metr.org/blog/2026-12-15-monitorability/\nComments URL: https://news.ycombinator.com/item?id=50923331\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "gmays",
+      "published": "Wed, 16 Dec 2026 18:04:09 +0000"
+    },
+    {
+      "name": "Turn generative AI features off or on",
+      "url": "https://helpx.adobe.com/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html",
+      "summary": "Article URL: https://helpx.adobe.com/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html\nComments URL: https://news.ycombinator.com/item?id=50923286\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Hard_Space",
+      "published": "Wed, 16 Dec 2026 18:01:31 +0000"
+    },
+    {
+      "name": "AI is opening a new frontier of exploitation in the Global South",
+      "url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south",
+      "summary": "Article URL: https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south\nComments URL: https://news.ycombinator.com/item?id=50923160\nPoints: 3\n# Comm",
+      "source": "hacker_news",
+      "score": null,
+      "author": "devonnull",
+      "published": "Wed, 16 Dec 2026 17:54:18 +0000"
+    },
+    {
+      "name": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
+      "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+      "summary": "Article URL: https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/\nComments URL: https://news.ycombinator.com/item?id=50923129\nPoints: 6\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Fervicus",
+      "published": "Wed, 16 Dec 2026 17:52:52 +0000"
+    },
+    {
+      "name": "AI Writes the Code. Who Signs It? 2026 Review and 2027 Predictions",
+      "url": "https://www.youtube.com/watch?v=rhvN4q8rD-s",
+      "summary": "Article URL: https://www.youtube.com/watch?v=rhvN4q8rD-s\nComments URL: https://news.ycombinator.com/item?id=50923116\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "luxshan_t",
+      "published": "Wed, 16 Dec 2026 17:52:05 +0000"
+    },
+    {
+      "name": "States sue AI companies to block 'out-of-control' models",
+      "url": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies",
+      "summary": "Article URL: https://www.cnn.com/2026/12/16/business/states-sue-ai-companies\nComments URL: https://news.ycombinator.com/item?id=50922858\nPoints: 2\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "mooreds",
+      "published": "Wed, 16 Dec 2026 17:35:47 +0000"
+    },
+    {
+      "name": "Jeffries releases AI 'bill of rights,' laying out plan to regulate technology",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html\nComments URL: https://news.ycombinator.com/item?id=50922849\nPoints: 4\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Betelbuddy",
+      "published": "Wed, 16 Dec 2026 17:35:22 +0000"
+    },
+    {
+      "name": "Wikipedia's AI woes: Hardware demand triples cost while scraping strains servers",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "summary": "Article URL: https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/\nComments URL: https://news.ycombinator.com/item?id=50922710\nPoints:",
+      "source": "hacker_news",
+      "score": null,
+      "author": "nxobject",
+      "published": "Wed, 16 Dec 2026 17:25:37 +0000"
+    },
+    {
+      "name": "Show HN: Pocket Models – Nostalgic Open-World AI Model Catching Game",
+      "url": "https://pocketmodels.riskgaming.com/welcome",
+      "summary": "Inspired by Simon Willison's posts on game development, my colleague spent the past two months developing this game that parodies many of the antics of the AI world today while also profoundly engagin",
+      "source": "hacker_news",
+      "score": null,
+      "author": "dancric",
+      "published": "Wed, 16 Dec 2026 17:25:37 +0000"
+    },
+    {
+      "name": "Beware of creating digital hells: why decent treatment of AI matters",
+      "url": "https://www.nature.com/articles/d41586-026-04044-5",
+      "summary": "Article URL: https://www.nature.com/articles/d41586-026-04044-5\nComments URL: https://news.ycombinator.com/item?id=50922658\nPoints: 3\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "geox",
+      "published": "Wed, 16 Dec 2026 17:22:02 +0000"
+    },
+    {
+      "name": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+      "summary": "Article URL: https://www.bbc.com/news/articles/c3pw4glkp202o\nComments URL: https://news.ycombinator.com/item?id=50922597\nPoints: 5\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "onemoresoop",
+      "published": "Wed, 16 Dec 2026 17:18:16 +0000"
+    },
+    {
+      "name": "South Korea takes on ChatGPT with its own free AI service",
+      "url": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e",
+      "summary": "Article URL: https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e\nComments URL: https://news.ycombinator.com/item?id=50922510\nPoints: 1\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "HSO",
+      "published": "Wed, 16 Dec 2026 17:12:29 +0000"
+    },
+    {
+      "name": "Why is there such glee for AI subsuming humanity?",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "summary": "I ask this here, because I see it here so often.  HN seems to be biased in favor of AI, possibly through bots, or possibly authentically.  I don't have enough information to differentiate.  For some t",
+      "source": "hacker_news",
+      "score": null,
+      "author": "bubblegumcrisis",
+      "published": "Wed, 16 Dec 2026 17:10:35 +0000"
+    }
+  ]
+}
