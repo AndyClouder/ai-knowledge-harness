@@ -1,0 +1,86 @@
+[
+  {
+    "id": "b195e843-5b2c-432f-8219-4d83f13f03d7",
+    "title": "walidboulanouar/freefall",
+    "source_url": "https://github.com/walidboulanouar/freefall",
+    "source": "unknown",
+    "collected_at": "2026-12-16T03:26:26.234239+00:00",
+    "analyzed_at": "2026-12-16T03:26:26.234239+00:00",
+    "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 8335,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "977b17e8-ba69-49d0-9dd8-5952078e0883",
+    "title": "saadkamal/opensky",
+    "source_url": "https://github.com/saadkamal/opensky",
+    "source": "unknown",
+    "collected_at": "2026-12-16T03:26:27.676346+00:00",
+    "analyzed_at": "2026-12-16T03:26:27.676346+00:00",
+    "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1008,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "4e2090b2-6fec-4efa-8d93-e43010ab3b1d",
+    "title": "future-agi/omega",
+    "source_url": "https://github.com/future-agi/omega",
+    "source": "unknown",
+    "collected_at": "2026-12-16T03:26:28.908143+00:00",
+    "analyzed_at": "2026-12-16T03:26:28.908143+00:00",
+    "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 909,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "cb3297d8-5b87-4010-8ae8-6624be9ea8cf",
+    "title": "lmdk321321/AI-API-Gateway-Rankings",
+    "source_url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+    "source": "unknown",
+    "collected_at": "2026-12-16T03:26:30.139864+00:00",
+    "analyzed_at": "2026-12-16T03:26:30.139864+00:00",
+    "summary": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 634,
+      "score": null,
+      "author": null,
+      "language": "HTML"
+    }
+  }
+]
