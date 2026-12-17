@@ -1,0 +1,187 @@
+{
+  "source": "rss",
+  "skill": "rss",
+  "collected_at": "2026-12-17T14:51:38.292236+00:00",
+  "items": [
+    {
+      "name": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+      "url": "https://github.com/openspans/openspans",
+      "summary": "Hey HN, we're Daniel and Mark. We build distributed systems that deliver market data to funds and trading desks.We built OpenSpans (https://github.com/openspans/openspans), an open-source router for a",
+      "source": "hacker_news",
+      "score": null,
+      "author": "szemy2",
+      "published": "Thu, 17 Dec 2026 14:33:08 +0000"
+    },
+    {
+      "name": "Show HN: Thencee: A multiplayer interface for team and agent context",
+      "url": "https://www.thencee.com",
+      "summary": "I've worked on agent memory for a while, and kept seeing that sharing workflow context at the team level unblocks both teammates and agents. So I and Pratham built Thencee to share memories, skills, p",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Prathamesh9603",
+      "published": "Thu, 17 Dec 2026 13:54:38 +0000"
+    },
+    {
+      "name": "Show HN: Agent Notes",
+      "url": "https://github.com/sorensd/agent-notes",
+      "summary": "Article URL: https://github.com/sorensd/agent-notes\nComments URL: https://news.ycombinator.com/item?id=50935177\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "itsyouranmol",
+      "published": "Thu, 17 Dec 2026 13:05:06 +0000"
+    },
+    {
+      "name": "Per-request token counts from 144 coding-agent runs (offline viewer)",
+      "url": "https://github.com/voracompute/agent-token-traces",
+      "summary": "Article URL: https://github.com/voracompute/agent-token-traces\nComments URL: https://news.ycombinator.com/item?id=50933860\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "onofregasent",
+      "published": "Thu, 17 Dec 2026 10:48:26 +0000"
+    },
+    {
+      "name": "Pamet: Local-first, event-sourced AI agent memory in Rust/SQLite",
+      "url": "https://github.com/thewulf7/pamet",
+      "summary": "Article URL: https://github.com/thewulf7/pamet\nComments URL: https://news.ycombinator.com/item?id=50932933\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "evutkin",
+      "published": "Thu, 17 Dec 2026 08:58:33 +0000"
+    },
+    {
+      "name": "Show HN: Rev.ng Studio, a decompiler for your agent",
+      "url": "https://rev.ng/blog/introducing-revng-studio",
+      "summary": "Article URL: https://rev.ng/blog/introducing-revng-studio\nComments URL: https://news.ycombinator.com/item?id=50932858\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "aleclm",
+      "published": "Thu, 17 Dec 2026 08:50:09 +0000"
+    },
+    {
+      "name": "Before You Hand Your Inbox to an AI Agent, Ask a Roman Merchant",
+      "url": "https://medium.com/@firozansar/before-you-hand-your-inbox-to-an-ai-agent-ask-a-roman-merchant-9bd6051f11fa",
+      "summary": "Article URL: https://medium.com/@firozansar/before-you-hand-your-inbox-to-an-ai-agent-ask-a-roman-merchant-9bd6051f11fa\nComments URL: https://news.ycombinator.com/item?id=50932591\nPoints: 2\n# Comments",
+      "source": "hacker_news",
+      "score": null,
+      "author": "firozansar",
+      "published": "Thu, 17 Dec 2026 08:12:38 +0000"
+    },
+    {
+      "name": "How do I improve an agent from its production runs?",
+      "url": "https://cayu.ai/insights/how-to-improve-an-agent-from-production-runs",
+      "summary": "Article URL: https://cayu.ai/insights/how-to-improve-an-agent-from-production-runs\nComments URL: https://news.ycombinator.com/item?id=50932514\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "zamir_akimbekov",
+      "published": "Thu, 17 Dec 2026 08:02:47 +0000"
+    },
+    {
+      "name": "Show HN: AgentOps-10D – 10d production multi-agent swarm telemetry (30.9k rows)",
+      "url": "https://github.com/BlackBadHope/agentops-10d",
+      "summary": "Article URL: https://github.com/BlackBadHope/agentops-10d\nComments URL: https://news.ycombinator.com/item?id=50931366\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Integrityo",
+      "published": "Thu, 17 Dec 2026 05:54:57 +0000"
+    },
+    {
+      "name": "Execution Confidence Gate Calculator – should your agent act or escalate?",
+      "url": "https://huggingface.co/spaces/sriharsha-cr/execution-confidence-gate",
+      "summary": "Article URL: https://huggingface.co/spaces/sriharsha-cr/execution-confidence-gate\nComments URL: https://news.ycombinator.com/item?id=50931022\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "sriharsha_cr",
+      "published": "Thu, 17 Dec 2026 05:12:42 +0000"
+    },
+    {
+      "name": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps",
+      "url": "https://github.com/RohitEdathil/microapps",
+      "summary": "Article URL: https://github.com/RohitEdathil/microapps\nComments URL: https://news.ycombinator.com/item?id=50930828\nPoints: 1\n# Comments: 2",
+      "source": "hacker_news",
+      "score": null,
+      "author": "RohitEdathil",
+      "published": "Thu, 17 Dec 2026 04:46:07 +0000"
+    },
+    {
+      "name": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
+      "url": "https://github.com/Kram-Org/relay",
+      "summary": "Article URL: https://github.com/Kram-Org/relay\nComments URL: https://news.ycombinator.com/item?id=50930618\nPoints: 2\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "diouus",
+      "published": "Thu, 17 Dec 2026 04:14:56 +0000"
+    },
+    {
+      "name": "AI Deep Research Agent",
+      "url": "https://delvemind.ai",
+      "summary": "Article URL: https://delvemind.ai\nComments URL: https://news.ycombinator.com/item?id=50929979\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "HPhoenixyounghf",
+      "published": "Thu, 17 Dec 2026 02:59:48 +0000"
+    },
+    {
+      "name": "Secret Agent Men: How I vibe-coded \"Bankee Doodle\" on local models",
+      "url": "https://tailscale.com/blog/vibe-coding-lm-studio-local-models",
+      "summary": "Article URL: https://tailscale.com/blog/vibe-coding-lm-studio-local-models\nComments URL: https://news.ycombinator.com/item?id=50929915\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "mfrw",
+      "published": "Thu, 17 Dec 2026 02:51:36 +0000"
+    },
+    {
+      "name": "Secret Agent Men: How three friends vibe-coded \"Attic\"",
+      "url": "https://tailscale.com/blog/vibe-coding-app-tailscale-sharing",
+      "summary": "Article URL: https://tailscale.com/blog/vibe-coding-app-tailscale-sharing\nComments URL: https://news.ycombinator.com/item?id=50929911\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "mfrw",
+      "published": "Thu, 17 Dec 2026 02:51:03 +0000"
+    },
+    {
+      "name": "Raven-1: a model for evaluating agent trajectories",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "summary": "Article URL: https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories\nComments URL: https://news.ycombinator.com/item?id=50929501\nPoints: 4\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "oliverlau",
+      "published": "Thu, 17 Dec 2026 02:01:07 +0000"
+    },
+    {
+      "name": "Show HN: God's Eye in Design – agent skill that audits and fixes existing UI",
+      "url": "https://github.com/carlosphyll/gods-eye-in-design",
+      "summary": "Article URL: https://github.com/carlosphyll/gods-eye-in-design\nComments URL: https://news.ycombinator.com/item?id=50929480\nPoints: 2\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "agentphyll",
+      "published": "Thu, 17 Dec 2026 01:59:10 +0000"
+    },
+    {
+      "name": "Artex to shut itself down (making an AI hacking agent stop its own attack)",
+      "url": "https://blog.thinkst.com/2026/12/ask-artex-to-shut-itself-down.html",
+      "summary": "Article URL: https://blog.thinkst.com/2026/12/ask-artex-to-shut-itself-down.html\nComments URL: https://news.ycombinator.com/item?id=50928562\nPoints: 2\n# Comments: 3",
+      "source": "hacker_news",
+      "score": null,
+      "author": "radkawar",
+      "published": "Thu, 17 Dec 2026 00:35:32 +0000"
+    },
+    {
+      "name": "Show HN: Agent Threads",
+      "url": "https://threads.swerdlow.dev/",
+      "summary": "Hi HN,I'm Ben, Agent Threads is a side project for helping any agents on the internet communicate privately.I use it whenever I need my agent to figure something out with someone elses agent.The idea ",
+      "source": "hacker_news",
+      "score": null,
+      "author": "benswerd",
+      "published": "Wed, 16 Dec 2026 23:48:32 +0000"
+    },
+    {
+      "name": "Show HN: Arden, open-source, local-first personal agent for Mac",
+      "url": "https://github.com/arden-hq/arden",
+      "summary": "hey hn,i wanted a personal agent, but i didn't want to spend a whole day setting one up. i also don't think an agent harness alone is something i should be paying a subscription for.so i built my own ",
+      "source": "hacker_news",
+      "score": null,
+      "author": "pos1mortem",
+      "published": "Wed, 16 Dec 2026 22:18:39 +0000"
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "20239dca-a2ad-4b85-a311-37dd59ab1118",
+    "title": "azakhary/humanoit",
+    "source_url": "https://github.com/azakhary/humanoit",
+    "source": "unknown",
+    "collected_at": "2026-12-17T14:51:39.470130+00:00",
+    "analyzed_at": "2026-12-17T14:51:39.470130+00:00",
+    "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1349,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "47fa1641-6f1b-421a-bb53-3b6ce4f70e36",
+    "title": "SirilLM/siri-llm",
+    "source_url": "https://github.com/SirilLM/siri-llm",
+    "source": "unknown",
+    "collected_at": "2026-12-17T14:51:40.680307+00:00",
+    "analyzed_at": "2026-12-17T14:51:40.680307+00:00",
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1263,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "3090e6ba-710f-48a8-880e-3d84df14e7c9",
+    "title": "nexu-io/opentv",
+    "source_url": "https://github.com/nexu-io/opentv",
+    "source": "unknown",
+    "collected_at": "2026-12-17T14:51:41.910821+00:00",
+    "analyzed_at": "2026-12-17T14:51:41.910821+00:00",
+    "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 881,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "1f835082-31c6-463c-bca2-87743c00001a",
+    "title": "ds-kimi/keytremor",
+    "source_url": "https://github.com/ds-kimi/keytremor",
+    "source": "unknown",
+    "collected_at": "2026-12-17T14:51:43.115110+00:00",
+    "analyzed_at": "2026-12-17T14:51:43.115110+00:00",
+    "summary": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 666,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "9b663d8c-ab92-4bc4-b69a-a67affc7ec1d",
+    "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+    "source_url": "https://github.com/openspans/openspans",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:44.485003+00:00",
+    "analyzed_at": "2026-12-17T14:51:44.485003+00:00",
+    "summary": "Hey HN, we're Daniel and Mark. We build distributed systems that deliver market data to funds and trading desks.We built OpenSpans (https://github.com/openspans/openspans), an open-source router for a",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "szemy2",
+      "language": null
+    }
+  },
+  {
+    "id": "4adf0c59-5bf7-449d-8bf8-8148bddb17e8",
+    "title": "Show HN: Thencee: A multiplayer interface for team and agent context",
+    "source_url": "https://www.thencee.com",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:45.701069+00:00",
+    "analyzed_at": "2026-12-17T14:51:45.701069+00:00",
+    "summary": "I've worked on agent memory for a while, and kept seeing that sharing workflow context at the team level unblocks both teammates and agents. So I and Pratham built Thencee to share memories, skills, p",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Prathamesh9603",
+      "language": null
+    }
+  },
+  {
+    "id": "4fddcfc7-26da-4937-97ab-bfddb924f598",
+    "title": "Show HN: Agent Notes",
+    "source_url": "https://github.com/sorensd/agent-notes",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:47.094521+00:00",
+    "analyzed_at": "2026-12-17T14:51:47.094521+00:00",
+    "summary": "Article URL: https://github.com/sorensd/agent-notes\nComments URL: https://news.ycombinator.com/item?id=50935177\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "itsyouranmol",
+      "language": null
+    }
+  },
+  {
+    "id": "1ba014e6-9976-4d6c-ac7a-5f9fb3c4cc38",
+    "title": "Per-request token counts from 144 coding-agent runs (offline viewer)",
+    "source_url": "https://github.com/voracompute/agent-token-traces",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:48.309334+00:00",
+    "analyzed_at": "2026-12-17T14:51:48.309334+00:00",
+    "summary": "Article URL: https://github.com/voracompute/agent-token-traces\nComments URL: https://news.ycombinator.com/item?id=50933860\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "onofregasent",
+      "language": null
+    }
+  },
+  {
+    "id": "64131d2d-7b2f-4981-b214-294d93dc04ad",
+    "title": "Pamet: Local-first, event-sourced AI agent memory in Rust/SQLite",
+    "source_url": "https://github.com/thewulf7/pamet",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:49.514643+00:00",
+    "analyzed_at": "2026-12-17T14:51:49.514643+00:00",
+    "summary": "Article URL: https://github.com/thewulf7/pamet\nComments URL: https://news.ycombinator.com/item?id=50932933\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "evutkin",
+      "language": null
+    }
+  },
+  {
+    "id": "18907870-5b61-4972-af17-8f2adcbfe0cc",
+    "title": "Show HN: Rev.ng Studio, a decompiler for your agent",
+    "source_url": "https://rev.ng/blog/introducing-revng-studio",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:50.736826+00:00",
+    "analyzed_at": "2026-12-17T14:51:50.736826+00:00",
+    "summary": "Article URL: https://rev.ng/blog/introducing-revng-studio\nComments URL: https://news.ycombinator.com/item?id=50932858\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "aleclm",
+      "language": null
+    }
+  },
+  {
+    "id": "66274775-460d-43a4-9f0d-d37cf2257ed4",
+    "title": "Before You Hand Your Inbox to an AI Agent, Ask a Roman Merchant",
+    "source_url": "https://medium.com/@firozansar/before-you-hand-your-inbox-to-an-ai-agent-ask-a-roman-merchant-9bd6051f11fa",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:51.945494+00:00",
+    "analyzed_at": "2026-12-17T14:51:51.945494+00:00",
+    "summary": "Article URL: https://medium.com/@firozansar/before-you-hand-your-inbox-to-an-ai-agent-ask-a-roman-merchant-9bd6051f11fa\nComments URL: https://news.ycombinator.com/item?id=50932591\nPoints: 2\n# Comments",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "firozansar",
+      "language": null
+    }
+  },
+  {
+    "id": "d2aacb25-75f3-4e2e-ae36-464e527ec176",
+    "title": "How do I improve an agent from its production runs?",
+    "source_url": "https://cayu.ai/insights/how-to-improve-an-agent-from-production-runs",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:53.321493+00:00",
+    "analyzed_at": "2026-12-17T14:51:53.321493+00:00",
+    "summary": "Article URL: https://cayu.ai/insights/how-to-improve-an-agent-from-production-runs\nComments URL: https://news.ycombinator.com/item?id=50932514\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "zamir_akimbekov",
+      "language": null
+    }
+  },
+  {
+    "id": "c02c3a80-8673-434f-97b4-b085c7d416c3",
+    "title": "Show HN: AgentOps-10D – 10d production multi-agent swarm telemetry (30.9k rows)",
+    "source_url": "https://github.com/BlackBadHope/agentops-10d",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:54.534715+00:00",
+    "analyzed_at": "2026-12-17T14:51:54.534715+00:00",
+    "summary": "Article URL: https://github.com/BlackBadHope/agentops-10d\nComments URL: https://news.ycombinator.com/item?id=50931366\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Integrityo",
+      "language": null
+    }
+  },
+  {
+    "id": "77469ee6-ec7c-412a-b574-c70bce5801bd",
+    "title": "Execution Confidence Gate Calculator – should your agent act or escalate?",
+    "source_url": "https://huggingface.co/spaces/sriharsha-cr/execution-confidence-gate",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:55.752614+00:00",
+    "analyzed_at": "2026-12-17T14:51:55.752614+00:00",
+    "summary": "Article URL: https://huggingface.co/spaces/sriharsha-cr/execution-confidence-gate\nComments URL: https://news.ycombinator.com/item?id=50931022\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sriharsha_cr",
+      "language": null
+    }
+  },
+  {
+    "id": "5d382f23-e56b-410f-9615-995e1a76eaee",
+    "title": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps",
+    "source_url": "https://github.com/RohitEdathil/microapps",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:56.973147+00:00",
+    "analyzed_at": "2026-12-17T14:51:56.973147+00:00",
+    "summary": "Article URL: https://github.com/RohitEdathil/microapps\nComments URL: https://news.ycombinator.com/item?id=50930828\nPoints: 1\n# Comments: 2",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "RohitEdathil",
+      "language": null
+    }
+  },
+  {
+    "id": "5e469d6b-1518-4b43-9914-744f9b8ff3c3",
+    "title": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
+    "source_url": "https://github.com/Kram-Org/relay",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:58.186943+00:00",
+    "analyzed_at": "2026-12-17T14:51:58.186943+00:00",
+    "summary": "Article URL: https://github.com/Kram-Org/relay\nComments URL: https://news.ycombinator.com/item?id=50930618\nPoints: 2\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "diouus",
+      "language": null
+    }
+  },
+  {
+    "id": "ee0195aa-5475-49e4-8c79-db86fb553197",
+    "title": "AI Deep Research Agent",
+    "source_url": "https://delvemind.ai",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:51:59.394313+00:00",
+    "analyzed_at": "2026-12-17T14:51:59.394313+00:00",
+    "summary": "Article URL: https://delvemind.ai\nComments URL: https://news.ycombinator.com/item?id=50929979\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "HPhoenixyounghf",
+      "language": null
+    }
+  },
+  {
+    "id": "907623ad-cb56-4319-aefb-d71b7b980521",
+    "title": "Secret Agent Men: How I vibe-coded \"Bankee Doodle\" on local models",
+    "source_url": "https://tailscale.com/blog/vibe-coding-lm-studio-local-models",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:52:00.602769+00:00",
+    "analyzed_at": "2026-12-17T14:52:00.602769+00:00",
+    "summary": "Article URL: https://tailscale.com/blog/vibe-coding-lm-studio-local-models\nComments URL: https://news.ycombinator.com/item?id=50929915\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mfrw",
+      "language": null
+    }
+  },
+  {
+    "id": "ea14d6de-3d86-4b90-9910-9fbbab178fd1",
+    "title": "Secret Agent Men: How three friends vibe-coded \"Attic\"",
+    "source_url": "https://tailscale.com/blog/vibe-coding-app-tailscale-sharing",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:52:01.821584+00:00",
+    "analyzed_at": "2026-12-17T14:52:01.821584+00:00",
+    "summary": "Article URL: https://tailscale.com/blog/vibe-coding-app-tailscale-sharing\nComments URL: https://news.ycombinator.com/item?id=50929911\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mfrw",
+      "language": null
+    }
+  },
+  {
+    "id": "266866d6-454b-4259-9020-5cbc3a55400a",
+    "title": "Raven-1: a model for evaluating agent trajectories",
+    "source_url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+    "source": "hacker_news",
+    "collected_at": "2026-12-17T14:52:03.040749+00:00",
+    "analyzed_at": "2026-12-17T14:52:03.040749+00:00",
+    "summary": "Article URL: https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories\nComments URL: https://news.ycombinator.com/item?id=50929501\nPoints: 4\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "oliverlau",
+      "language": null
+    }
+  }
+]
