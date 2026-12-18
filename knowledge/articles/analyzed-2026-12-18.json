@@ -1,0 +1,65 @@
+[
+  {
+    "id": "fea57ad5-d2ef-4da9-988c-f8640da1aa0a",
+    "title": "xzx34/PaperDraw",
+    "source_url": "https://github.com/xzx34/PaperDraw",
+    "source": "unknown",
+    "collected_at": "2026-12-18T14:39:36.670181+00:00",
+    "analyzed_at": "2026-12-18T14:39:36.670181+00:00",
+    "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 828,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "e2216bf6-1543-4245-a111-735f4b2a9ee9",
+    "title": "TiElixir/blender-anything",
+    "source_url": "https://github.com/TiElixir/blender-anything",
+    "source": "unknown",
+    "collected_at": "2026-12-18T14:39:37.908894+00:00",
+    "analyzed_at": "2026-12-18T14:39:37.908894+00:00",
+    "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 786,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "76f9f275-785e-43f0-a08a-1e909cb04019",
+    "title": "51bodila/101-percent-of-astra-6.3",
+    "source_url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+    "source": "unknown",
+    "collected_at": "2026-12-18T14:39:39.146789+00:00",
+    "analyzed_at": "2026-12-18T14:39:39.146789+00:00",
+    "summary": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 758,
+      "score": null,
+      "author": null,
+      "language": "PowerShell"
+    }
+  }
+]
