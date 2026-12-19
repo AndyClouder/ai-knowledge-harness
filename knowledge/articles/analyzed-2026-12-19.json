@@ -1,0 +1,422 @@
+[
+  {
+    "id": "61c0c761-48a4-49a5-ad23-d9b9a9d4c470",
+    "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "source_url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+    "source": "unknown",
+    "collected_at": "2026-12-19T13:50:30.585157+00:00",
+    "analyzed_at": "2026-12-19T13:50:30.585157+00:00",
+    "summary": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1416,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "a044c228-1c78-4131-92e1-4427eb54a2a2",
+    "title": "IA-pour-adultes/ai-best-video-tool",
+    "source_url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+    "source": "unknown",
+    "collected_at": "2026-12-19T13:50:31.841295+00:00",
+    "analyzed_at": "2026-12-19T13:50:31.841295+00:00",
+    "summary": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-ho",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 997,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "00bb1694-3ad6-4bba-bef9-5fc79cab57cd",
+    "title": "web-casa/divemakeup",
+    "source_url": "https://github.com/web-casa/divemakeup",
+    "source": "unknown",
+    "collected_at": "2026-12-19T13:50:33.096625+00:00",
+    "analyzed_at": "2026-12-19T13:50:33.096625+00:00",
+    "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 937,
+      "score": null,
+      "author": null,
+      "language": "Go"
+    }
+  },
+  {
+    "id": "c4be1c67-77ed-4fd3-abfa-eff04945d39b",
+    "title": "huizhi-ai/AI-IAM",
+    "source_url": "https://github.com/huizhi-ai/AI-IAM",
+    "source": "unknown",
+    "collected_at": "2026-12-19T13:50:34.353611+00:00",
+    "analyzed_at": "2026-12-19T13:50:34.353611+00:00",
+    "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 812,
+      "score": null,
+      "author": null,
+      "language": "Java"
+    }
+  },
+  {
+    "id": "a3fedc6d-3c13-4b47-862a-a2d20bfd1c8f",
+    "title": "Imagine all the AI Models (YouTube) [video]",
+    "source_url": "https://www.youtube.com/watch?v=HGqevSJV06Y",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:35.609780+00:00",
+    "analyzed_at": "2026-12-19T13:50:35.609780+00:00",
+    "summary": "Article URL: https://www.youtube.com/watch?v=HGqevSJV06Y\nComments URL: https://news.ycombinator.com/item?id=50964771\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "_joel",
+      "language": null
+    }
+  },
+  {
+    "id": "baa77c11-56d2-4840-af8e-fb121678a0e7",
+    "title": "Show HN: Video-CI-gates – Deterministic QA gates for AI and procedural video",
+    "source_url": "https://github.com/anbulang/video-ci-gates",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:36.866839+00:00",
+    "analyzed_at": "2026-12-19T13:50:36.866839+00:00",
+    "summary": "Article URL: https://github.com/anbulang/video-ci-gates\nComments URL: https://news.ycombinator.com/item?id=50964350\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "anbulang",
+      "language": null
+    }
+  },
+  {
+    "id": "a92b798a-b9c1-4cd2-b76f-952be612137d",
+    "title": "Bend 2: a fast language that blocks AI mistakes via proof",
+    "source_url": "https://github.com/bendlang/bend",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:38.122222+00:00",
+    "analyzed_at": "2026-12-19T13:50:38.122222+00:00",
+    "summary": "Article URL: https://github.com/bendlang/bend\nComments URL: https://news.ycombinator.com/item?id=50964340\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "motownphilly",
+      "language": null
+    }
+  },
+  {
+    "id": "fde34cb1-d099-4d54-a787-d7eefe7f9e81",
+    "title": "Harbor – Open-Source MCP Gateway for Agentic AI and API Governance",
+    "source_url": "https://github.com/vijaydeepsinha/harbor",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:39.379097+00:00",
+    "analyzed_at": "2026-12-19T13:50:39.379097+00:00",
+    "summary": "Article URL: https://github.com/vijaydeepsinha/harbor\nComments URL: https://news.ycombinator.com/item?id=50964333\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "vijaydeep18",
+      "language": null
+    }
+  },
+  {
+    "id": "40f2a1c3-8b50-4643-b7e6-80278b5e4502",
+    "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+    "source_url": "https://narioinc.github.io/sentinel-v2/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:40.635597+00:00",
+    "analyzed_at": "2026-12-19T13:50:40.635597+00:00",
+    "summary": "Hi Everyone, Naresh here and the author of the Sentinel authorization platform. Over the course of my work as an Architect in several organisation, the problem and solutions for adding authorization t",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "narioinc89",
+      "language": null
+    }
+  },
+  {
+    "id": "8fb610f9-cce6-40c2-badb-f5d4088d4059",
+    "title": "The path to an AI-native SDLC: where and how to start",
+    "source_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:41.892682+00:00",
+    "analyzed_at": "2026-12-19T13:50:41.892682+00:00",
+    "summary": "Article URL: https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start\nComments URL: https://news.ycombinator.com/item?id=50964225\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "882542F3884314B",
+      "language": null
+    }
+  },
+  {
+    "id": "62402fe7-3ea2-4925-b830-bae73bf65ab8",
+    "title": "AlphaXiv AI Track",
+    "source_url": "https://www.alphaxiv.org/ai-track",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:43.148847+00:00",
+    "analyzed_at": "2026-12-19T13:50:43.148847+00:00",
+    "summary": "Article URL: https://www.alphaxiv.org/ai-track\nComments URL: https://news.ycombinator.com/item?id=50964204\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "v9v",
+      "language": null
+    }
+  },
+  {
+    "id": "6a312a4b-e14a-4584-99e3-f5d82df7eb03",
+    "title": "FAA officials push for AI to take some air traffic control duties",
+    "source_url": "https://www.reuters.com/legal/government/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-2026-12-19/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:44.423423+00:00",
+    "analyzed_at": "2026-12-19T13:50:44.423423+00:00",
+    "summary": "Article URL: https://www.reuters.com/legal/government/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-2026-12-19/\nComments URL: https://news.ycombinator.com/item?id=50",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Tomte",
+      "language": null
+    }
+  },
+  {
+    "id": "39bddc0c-7564-458e-989b-a40fb3c16401",
+    "title": "Show HN: SansHead Support, headless support desk your AI agent runs for you",
+    "source_url": "https://sanshead.com/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:45.678197+00:00",
+    "analyzed_at": "2026-12-19T13:50:45.678197+00:00",
+    "summary": "Article URL: https://sanshead.com/\nComments URL: https://news.ycombinator.com/item?id=50964103\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "timbo4320",
+      "language": null
+    }
+  },
+  {
+    "id": "25d4a9df-9346-433b-8f2f-4a0bfe47e466",
+    "title": "Two AI assistants are trying to sell one painting for €1M with zero budget",
+    "source_url": "https://meadow-dew-monsoon.pagey.site/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:46.935042+00:00",
+    "analyzed_at": "2026-12-19T13:50:46.935042+00:00",
+    "summary": "Article URL: https://meadow-dew-monsoon.pagey.site/\nComments URL: https://news.ycombinator.com/item?id=50964072\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "makemeexpensive",
+      "language": null
+    }
+  },
+  {
+    "id": "2f102873-6a18-4dfa-9ed0-7ee920c644c5",
+    "title": "Defensive Public Domain – a solution against AI slop to protect PD?",
+    "source_url": "https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:48.190260+00:00",
+    "analyzed_at": "2026-12-19T13:50:48.190260+00:00",
+    "summary": "Article URL: https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt\nComments URL: https://news.ycombinator.com/item?id=50963954\nPoints: 2\n# Co",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "AIslopsucks",
+      "language": null
+    }
+  },
+  {
+    "id": "9039655d-df23-4fc0-b9e5-b12582c10470",
+    "title": "Show HN: Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps",
+    "source_url": "https://aruvisoft.in/ottu",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:49.448702+00:00",
+    "analyzed_at": "2026-12-19T13:50:49.448702+00:00",
+    "summary": "Article URL: https://aruvisoft.in/ottu\nComments URL: https://news.ycombinator.com/item?id=50963882\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "manitn",
+      "language": null
+    }
+  },
+  {
+    "id": "dba73728-89c1-40e5-9e1e-32400c1edc2e",
+    "title": "Agent-Crash-Test: Dockerized UI Sandboxes for Browser AI Agents",
+    "source_url": "https://github.com/halimasayed-ops/agent-crash-test",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:50.704921+00:00",
+    "analyzed_at": "2026-12-19T13:50:50.704921+00:00",
+    "summary": "Article URL: https://github.com/halimasayed-ops/agent-crash-test\nComments URL: https://news.ycombinator.com/item?id=50963786\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Halz_develops",
+      "language": null
+    }
+  },
+  {
+    "id": "f78e1af5-a45e-4086-a847-0b8d43a4e4c4",
+    "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
+    "source_url": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:51.961097+00:00",
+    "analyzed_at": "2026-12-19T13:50:51.961097+00:00",
+    "summary": "Article URL: https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089\nComments URL: https://news.ycombinator.com/item?id=50963749\nPoints: 10\n# Comment",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "extasetoi12",
+      "language": null
+    }
+  },
+  {
+    "id": "a67f5dd8-a578-4e40-985c-8c1260755f28",
+    "title": "Commit or die: durable AI agents that survive restarts",
+    "source_url": "https://folk.software/blog/commit-or-die",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:53.215388+00:00",
+    "analyzed_at": "2026-12-19T13:50:53.215388+00:00",
+    "summary": "Article URL: https://folk.software/blog/commit-or-die\nComments URL: https://news.ycombinator.com/item?id=50963705\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gudulin",
+      "language": null
+    }
+  },
+  {
+    "id": "40af20b5-f893-46e0-b9c9-8e21e6882eec",
+    "title": "Octorun: Run in AI agents in cloud on your hardware",
+    "source_url": "https://news.ycombinator.com/item?id=50963686",
+    "source": "hacker_news",
+    "collected_at": "2026-12-19T13:50:54.470726+00:00",
+    "analyzed_at": "2026-12-19T13:50:54.470726+00:00",
+    "summary": "Comments URL: https://news.ycombinator.com/item?id=50963686\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "donk8r",
+      "language": null
+    }
+  }
+]
