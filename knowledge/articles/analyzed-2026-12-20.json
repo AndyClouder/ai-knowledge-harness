@@ -1,0 +1,422 @@
+[
+  {
+    "id": "f2c7caee-17b8-406d-9970-c66849447a5b",
+    "title": "the-shop/mitnc",
+    "source_url": "https://github.com/the-shop/mitnc",
+    "source": "unknown",
+    "collected_at": "2026-12-20T14:03:31.894509+00:00",
+    "analyzed_at": "2026-12-20T14:03:31.894509+00:00",
+    "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 8367,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "34084d0f-0200-408d-a36f-eeeb897c3690",
+    "title": "Bndrwe/bob",
+    "source_url": "https://github.com/Bndrwe/bob",
+    "source": "unknown",
+    "collected_at": "2026-12-20T14:03:33.096384+00:00",
+    "analyzed_at": "2026-12-20T14:03:33.096384+00:00",
+    "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 2040,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "761cd7db-c78c-4302-8e6f-8f8732abe268",
+    "title": "khanhduytran0/3uFPSync",
+    "source_url": "https://github.com/khanhduytran0/3uFPSync",
+    "source": "unknown",
+    "collected_at": "2026-12-20T14:03:34.297434+00:00",
+    "analyzed_at": "2026-12-20T14:03:34.297434+00:00",
+    "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1218,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "a25b554f-dfd0-4b4c-9b2b-aa6cadda1598",
+    "title": "xuliang2024/lowb",
+    "source_url": "https://github.com/xuliang2024/lowb",
+    "source": "unknown",
+    "collected_at": "2026-12-20T14:03:35.498665+00:00",
+    "analyzed_at": "2026-12-20T14:03:35.498665+00:00",
+    "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 839,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "98f623a8-5e65-402d-bbea-dc7fda531591",
+    "title": "rustyardorg/rustyard",
+    "source_url": "https://github.com/rustyardorg/rustyard",
+    "source": "unknown",
+    "collected_at": "2026-12-20T14:03:36.716583+00:00",
+    "analyzed_at": "2026-12-20T14:03:36.716583+00:00",
+    "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 795,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "2e94ad10-e941-4bc6-a10c-3ffbb6035b7f",
+    "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+    "source_url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+    "source": "unknown",
+    "collected_at": "2026-12-20T14:03:37.911865+00:00",
+    "analyzed_at": "2026-12-20T14:03:37.911865+00:00",
+    "summary": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude A",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 768,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "53e4070f-96e5-48b3-be21-23db9020e66c",
+    "title": "Lost in Ghost Trails: Seasonal Architecture After AI Software Factories",
+    "source_url": "https://grupavii.eu/blog/lost-in-ghost-trails-seasonal-architecture/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:39.105423+00:00",
+    "analyzed_at": "2026-12-20T14:03:39.105423+00:00",
+    "summary": "Article URL: https://grupavii.eu/blog/lost-in-ghost-trails-seasonal-architecture/\nComments URL: https://news.ycombinator.com/item?id=50976706\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "szymonkaczorows",
+      "language": null
+    }
+  },
+  {
+    "id": "70ea95ff-da5b-4a44-837a-484ac66f7435",
+    "title": "AI Search Engine Optimization",
+    "source_url": "https://shodenltd.com/blog/ai-search-engine-optimization/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:40.297310+00:00",
+    "analyzed_at": "2026-12-20T14:03:40.297310+00:00",
+    "summary": "Article URL: https://shodenltd.com/blog/ai-search-engine-optimization/\nComments URL: https://news.ycombinator.com/item?id=50976553\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sharp_entrepren",
+      "language": null
+    }
+  },
+  {
+    "id": "f8be5373-ded4-4bb8-9650-de48bd7790e2",
+    "title": "The Case Against Banning AI Chips to China",
+    "source_url": "https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:41.489420+00:00",
+    "analyzed_at": "2026-12-20T14:03:41.489420+00:00",
+    "summary": "Article URL: https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/\nComments URL: https://news.ycombinator.com/item?id=50976545\nPoints: 3\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "pseudolus",
+      "language": null
+    }
+  },
+  {
+    "id": "812cd050-96a7-4dbe-a46a-46a9793a6595",
+    "title": "Charts of the Break: Fresh Data on Paid Consumer AI",
+    "source_url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:42.679806+00:00",
+    "analyzed_at": "2026-12-20T14:03:42.679806+00:00",
+    "summary": "Article URL: https://www.a16z.news/p/charts-of-the-break-peering-into\nComments URL: https://news.ycombinator.com/item?id=50976531\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "ksec",
+      "language": null
+    }
+  },
+  {
+    "id": "08d268c5-da65-40c8-acb8-f7a6b28dc08d",
+    "title": "Progress reports in de-slopification efforts for AI-generated proofs",
+    "source_url": "https://mathoverflow.net/questions/519844/progress-reports-in-de-slopification-efforts-for-ai-generated-proofs",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:43.878502+00:00",
+    "analyzed_at": "2026-12-20T14:03:43.878502+00:00",
+    "summary": "Article URL: https://mathoverflow.net/questions/519844/progress-reports-in-de-slopification-efforts-for-ai-generated-proofs\nComments URL: https://news.ycombinator.com/item?id=50976529\nPoints: 2\n# Comm",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "jjgreen",
+      "language": null
+    }
+  },
+  {
+    "id": "59fb0379-95f3-4478-bd9a-bbb820f8e76b",
+    "title": "Let Us Decide If AI Bots Can Read Our ArXiv Papers",
+    "source_url": "https://math.mit.edu/~elmos/petition.html",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:45.067222+00:00",
+    "analyzed_at": "2026-12-20T14:03:45.067222+00:00",
+    "summary": "Article URL: https://math.mit.edu/~elmos/petition.html\nComments URL: https://news.ycombinator.com/item?id=50976527\nPoints: 2\n# Comments: 5",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Betelbuddy",
+      "language": null
+    }
+  },
+  {
+    "id": "c8e79e18-1aa5-4076-854e-77b46865a5a4",
+    "title": "Show HN: A local audit of 14 days of AI agent sessions",
+    "source_url": "https://8hats.ai/checkup",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:46.255664+00:00",
+    "analyzed_at": "2026-12-20T14:03:46.255664+00:00",
+    "summary": "Article URL: https://8hats.ai/checkup\nComments URL: https://news.ycombinator.com/item?id=50976252\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "distomin",
+      "language": null
+    }
+  },
+  {
+    "id": "1fac3fe2-6512-4483-86bd-5d2d960bcf42",
+    "title": "Researchers gave AI a fifth grade education. Could it pass eighth grade tests?",
+    "source_url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:47.452660+00:00",
+    "analyzed_at": "2026-12-20T14:03:47.452660+00:00",
+    "summary": "Article URL: https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests\nComments URL: https://news.ycombinator.com/item?id=50976038\nPoints",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "bucket2015",
+      "language": null
+    }
+  },
+  {
+    "id": "0477446f-6ee2-4265-b569-017e66c6421c",
+    "title": "Well-Organized AI Plot – Anthropic",
+    "source_url": "https://news.ycombinator.com/item?id=50975815",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:48.653057+00:00",
+    "analyzed_at": "2026-12-20T14:03:48.653057+00:00",
+    "summary": "Am I the only one who thinks Anthropic is making a dangerous move to worsen the situation and force the government to acquire it to clean up the mess?A Well-organized AI Plot!\n\nComments URL: https://n",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "dumindunuwan",
+      "language": null
+    }
+  },
+  {
+    "id": "01617eeb-4154-458d-b3cd-711800d137b3",
+    "title": "Ask HN: Is x.com currently a bubble of AI hype?",
+    "source_url": "https://news.ycombinator.com/item?id=50975670",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:49.845138+00:00",
+    "analyzed_at": "2026-12-20T14:03:49.845138+00:00",
+    "summary": "Comments URL: https://news.ycombinator.com/item?id=50975670\nPoints: 4\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Gooblebrai",
+      "language": null
+    }
+  },
+  {
+    "id": "22026b24-a163-455a-80f5-f1ca730d7a41",
+    "title": "PromptLayer AI provider API keys exposed and abused",
+    "source_url": "https://news.ycombinator.com/item?id=50975620",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:51.047857+00:00",
+    "analyzed_at": "2026-12-20T14:03:51.047857+00:00",
+    "summary": "Yesterday I received an email from OpenAI that they had noticed suspicious activity on one of my API keys. This turned out to be a key that I used with PromptLayer in the past.A couple of hours later ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "jhogervorst",
+      "language": null
+    }
+  },
+  {
+    "id": "a4303802-9357-42a4-93f2-d1b96d9da9ec",
+    "title": "Doctors Fear AI Could Hurt Patients, but They're Still Training It",
+    "source_url": "https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:52.241786+00:00",
+    "analyzed_at": "2026-12-20T14:03:52.241786+00:00",
+    "summary": "Article URL: https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients/\nComments URL: https://news.ycombinator.com/item?id=50975589\nPoints: 4\n# Commen",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "DeepLogin",
+      "language": null
+    }
+  },
+  {
+    "id": "60e135ab-155d-47d7-8eaa-566b60e5db06",
+    "title": "A clinical psychiatrist's take on AI 'brain fry'",
+    "source_url": "https://www.unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:53.441127+00:00",
+    "analyzed_at": "2026-12-20T14:03:53.441127+00:00",
+    "summary": "Article URL: https://www.unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry/\nComments URL: https://news.ycombinator.com/item?id=50975511\nPoints: 4\n# Comments: 2",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "50kIters",
+      "language": null
+    }
+  },
+  {
+    "id": "7498f59d-6603-4e28-99a2-82eeea8a30f0",
+    "title": "Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough",
+    "source_url": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca",
+    "source": "hacker_news",
+    "collected_at": "2026-12-20T14:03:54.644761+00:00",
+    "analyzed_at": "2026-12-20T14:03:54.644761+00:00",
+    "summary": "Article URL: https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca\nComments URL: https://news.ycombinator.com/item?id=50975384\nPoints: 3\n# Commen",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Brajeshwar",
+      "language": null
+    }
+  }
+]
