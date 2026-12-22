@@ -1,0 +1,44 @@
+[
+  {
+    "id": "8853151b-ae93-4319-bd0a-a1c81f04b632",
+    "title": "yushu-ing/MacOverseas",
+    "source_url": "https://github.com/yushu-ing/MacOverseas",
+    "source": "unknown",
+    "collected_at": "2026-12-22T15:32:15.808356+00:00",
+    "analyzed_at": "2026-12-22T15:32:15.808356+00:00",
+    "summary": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1357,
+      "score": null,
+      "author": null,
+      "language": "Swift"
+    }
+  },
+  {
+    "id": "a8e1ec5e-171c-4d2a-9105-96c8d0c1efb2",
+    "title": "RitOnchain/opentick",
+    "source_url": "https://github.com/RitOnchain/opentick",
+    "source": "unknown",
+    "collected_at": "2026-12-22T15:32:17.075241+00:00",
+    "analyzed_at": "2026-12-22T15:32:17.075241+00:00",
+    "summary": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1324,
+      "score": null,
+      "author": null,
+      "language": "HTML"
+    }
+  }
+]
