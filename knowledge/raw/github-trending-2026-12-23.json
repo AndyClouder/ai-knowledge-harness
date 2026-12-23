@@ -1,0 +1,63 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-23T15:29:12.192708+00:00",
+  "items": [
+    {
+      "name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "stars": 1187,
+      "language": "Swift",
+      "topics": []
+    },
+    {
+      "name": "soci-art/3uFPSync-iOS",
+      "url": "https://github.com/soci-art/3uFPSync-iOS",
+      "summary": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+      "stars": 971,
+      "language": "Swift",
+      "topics": []
+    },
+    {
+      "name": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "stars": 940,
+      "language": "Rust",
+      "topics": [
+        "adb",
+        "ai-agent",
+        "android",
+        "chatgpt",
+        "cli",
+        "computer-use",
+        "desktop-app",
+        "ios",
+        "mcp",
+        "rust",
+        "scrcpy",
+        "skydive",
+        "tauri",
+        "voice-control",
+        "webrtc"
+      ]
+    },
+    {
+      "name": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "summary": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "stars": 885,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "LEXUGE/robotic",
+      "url": "https://github.com/LEXUGE/robotic",
+      "summary": "Block known Anthropic source networks",
+      "stars": 870,
+      "language": null,
+      "topics": []
+    }
+  ]
+}

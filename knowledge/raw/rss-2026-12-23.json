@@ -1,0 +1,187 @@
+{
+  "source": "rss",
+  "skill": "rss",
+  "collected_at": "2026-12-23T15:29:43.697681+00:00",
+  "items": [
+    {
+      "name": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "summary": "Article URL: https://github.com/erfanzar/inferrex\nComments URL: https://news.ycombinator.com/item?id=51022963\nPoints: 81\n# Comments: 13",
+      "source": "hacker_news",
+      "score": null,
+      "author": "erfanzar",
+      "published": "Wed, 23 Dec 2026 13:43:24 +0000"
+    },
+    {
+      "name": "So u wanna build LLM-based feature",
+      "url": "https://medium.com/@viktorlove/so-u-wanna-build-llm-based-feature-42b4e70a9321",
+      "summary": "Article URL: https://medium.com/@viktorlove/so-u-wanna-build-llm-based-feature-42b4e70a9321\nComments URL: https://news.ycombinator.com/item?id=51020402\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "nsinreal",
+      "published": "Wed, 23 Dec 2026 09:05:08 +0000"
+    },
+    {
+      "name": "LLM & Quantization",
+      "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
+      "summary": "Article URL: https://engineering.drawthings.ai/p/llm-and-quantization\nComments URL: https://news.ycombinator.com/item?id=51015182\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "liuliu",
+      "published": "Tue, 22 Dec 2026 22:47:08 +0000"
+    },
+    {
+      "name": "Which LLM reads 18th–19th century Russian handwriting best: December models",
+      "url": "https://verso-genealogy.github.io/articles/en/december/",
+      "summary": "Article URL: https://verso-genealogy.github.io/articles/en/december/\nComments URL: https://news.ycombinator.com/item?id=51014871\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "dmalch",
+      "published": "Tue, 22 Dec 2026 22:27:38 +0000"
+    },
+    {
+      "name": "Hugging Face's Local LLM Leaderboard",
+      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+      "summary": "Article URL: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard\nComments URL: https://news.ycombinator.com/item?id=51014003\nPoints: 17\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "nielz_r",
+      "published": "Tue, 22 Dec 2026 21:33:48 +0000"
+    },
+    {
+      "name": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "summary": "A link is all you need to connect your LLM to anything you control.That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval.PCP writes over GET (we know it's evil) b",
+      "source": "hacker_news",
+      "score": null,
+      "author": "thomheinrich",
+      "published": "Tue, 22 Dec 2026 20:11:22 +0000"
+    },
+    {
+      "name": "LLM Class 2025–2026",
+      "url": "https://yoavg.github.io/llm-class-2025-2026/",
+      "summary": "Article URL: https://yoavg.github.io/llm-class-2025-2026/\nComments URL: https://news.ycombinator.com/item?id=51011197\nPoints: 1\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "azhenley",
+      "published": "Tue, 22 Dec 2026 18:45:09 +0000"
+    },
+    {
+      "name": "Show HN: Aultrai – C++20/Vulkan 1.4 LLM runtime (new releases, Muse support)",
+      "url": "https://github.com/bartosl/aultrai/releases",
+      "summary": "Article URL: https://github.com/bartosl/aultrai/releases\nComments URL: https://news.ycombinator.com/item?id=51011040\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "bartosl",
+      "published": "Tue, 22 Dec 2026 18:33:20 +0000"
+    },
+    {
+      "name": "Show HN: InfiniteGPU: Run a single big LLM across multiple consumer PC",
+      "url": "https://www.infinite-gpu.scalerize.fr/",
+      "summary": "Article URL: https://www.infinite-gpu.scalerize.fr/\nComments URL: https://news.ycombinator.com/item?id=51009709\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "scalerize",
+      "published": "Tue, 22 Dec 2026 17:06:24 +0000"
+    },
+    {
+      "name": "Show HN: Running a 30B Vision LLM and DFlash-2 on a 16 GB Mac with 0 MB Swap",
+      "url": "https://github.com/lucky0612/muse-glimmer-1.5-16gb-mac",
+      "summary": "Article URL: https://github.com/lucky0612/muse-glimmer-1.5-16gb-mac\nComments URL: https://news.ycombinator.com/item?id=51009529\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "lucky_2003",
+      "published": "Tue, 22 Dec 2026 16:54:43 +0000"
+    },
+    {
+      "name": "Trapping an LLM in a Socratic loop with its own autocomplete",
+      "url": "https://news.ycombinator.com/item?id=51009163",
+      "summary": "In some philosophical conversations I’ve been having with the AI, the predictive text/autocomplete feature started popping up with suggested questions—very pertinent ones, by the way. I started feedin",
+      "source": "hacker_news",
+      "score": null,
+      "author": "chirli",
+      "published": "Tue, 22 Dec 2026 16:33:18 +0000"
+    },
+    {
+      "name": "Show HN: TokenHubs – Monthly LLM API cost calculator, shareable links",
+      "url": "https://tokenhubs.dev/",
+      "summary": "Article URL: https://tokenhubs.dev/\nComments URL: https://news.ycombinator.com/item?id=51007802\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "markee168",
+      "published": "Tue, 22 Dec 2026 15:10:25 +0000"
+    },
+    {
+      "name": "Show HN: ChatSpan AI, a desktop chat app for marathon LLM chats",
+      "url": "https://www.chatspanai.com/",
+      "summary": "Article URL: https://www.chatspanai.com/\nComments URL: https://news.ycombinator.com/item?id=51006596\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "shifulegend",
+      "published": "Tue, 22 Dec 2026 13:47:26 +0000"
+    },
+    {
+      "name": "Open Pretraining Guide: a free beginner course on LLM pretraining",
+      "url": "https://github.com/bitwise-commons/open-pretraining-guide",
+      "summary": "Article URL: https://github.com/bitwise-commons/open-pretraining-guide\nComments URL: https://news.ycombinator.com/item?id=51006584\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "bitwise-commons",
+      "published": "Tue, 22 Dec 2026 13:46:23 +0000"
+    },
+    {
+      "name": "Show HN: NonNULL v2.0 – Zero-tax LLM safety routing via mid-layer hidden gates",
+      "url": "https://github.com/GiangNhanNghia/NonNULL-Framework",
+      "summary": "Article URL: https://github.com/GiangNhanNghia/NonNULL-Framework\nComments URL: https://news.ycombinator.com/item?id=51005973\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "NonNULL",
+      "published": "Tue, 22 Dec 2026 12:57:12 +0000"
+    },
+    {
+      "name": "Show HN: VernLLM – Those annoying LLM issues? Yeah it fixes them",
+      "url": "https://github.com/LakBud/vernLLM",
+      "summary": "Article URL: https://github.com/LakBud/vernLLM\nComments URL: https://news.ycombinator.com/item?id=51005847\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "yobodo",
+      "published": "Tue, 22 Dec 2026 12:45:30 +0000"
+    },
+    {
+      "name": "I re-checked my 2021 quantum circuit synthesis thesis with an LLM",
+      "url": "https://blog.kmidel.com/xag-mbu-reverify/",
+      "summary": "Article URL: https://blog.kmidel.com/xag-mbu-reverify/\nComments URL: https://news.ycombinator.com/item?id=51005562\nPoints: 3\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "nu_nu11",
+      "published": "Tue, 22 Dec 2026 12:14:23 +0000"
+    },
+    {
+      "name": "Sovereign Dutch LLM 350M param model progress update",
+      "url": "https://casimirlab.nl/progress-350m",
+      "summary": "Article URL: https://casimirlab.nl/progress-350m\nComments URL: https://news.ycombinator.com/item?id=51005303\nPoints: 2\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "davedx",
+      "published": "Tue, 22 Dec 2026 11:51:54 +0000"
+    },
+    {
+      "name": "\"LLM-unassisted development for PostgreSQL is no longer viable\"",
+      "url": "https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20",
+      "summary": "Article URL: https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20\nComments URL: https://news.ycombin",
+      "source": "hacker_news",
+      "score": null,
+      "author": "MrBuddyCasino",
+      "published": "Tue, 22 Dec 2026 09:34:02 +0000"
+    },
+    {
+      "name": "Garak: LLM Vulnerability Scanner",
+      "url": "https://garak.ai/",
+      "summary": "Article URL: https://garak.ai/\nComments URL: https://news.ycombinator.com/item?id=51003666\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "jonbaer",
+      "published": "Tue, 22 Dec 2026 08:55:47 +0000"
+    }
+  ]
+}

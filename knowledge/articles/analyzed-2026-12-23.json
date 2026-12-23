@@ -1,0 +1,422 @@
+[
+  {
+    "id": "5a6555e1-ba5b-4b63-819d-50c1cb78937f",
+    "title": "PycKamil/skyfall",
+    "source_url": "https://github.com/PycKamil/skyfall",
+    "source": "unknown",
+    "collected_at": "2026-12-23T15:29:44.746169+00:00",
+    "analyzed_at": "2026-12-23T15:29:44.746169+00:00",
+    "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1187,
+      "score": null,
+      "author": null,
+      "language": "Swift"
+    }
+  },
+  {
+    "id": "826fcb76-1e1e-45c9-ba30-82614f74271a",
+    "title": "soci-art/3uFPSync-iOS",
+    "source_url": "https://github.com/soci-art/3uFPSync-iOS",
+    "source": "unknown",
+    "collected_at": "2026-12-23T15:29:45.948865+00:00",
+    "analyzed_at": "2026-12-23T15:29:45.948865+00:00",
+    "summary": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 971,
+      "score": null,
+      "author": null,
+      "language": "Swift"
+    }
+  },
+  {
+    "id": "c6bdbb6f-23e0-45b3-a691-142193d7b556",
+    "title": "qybaihe/skyphone",
+    "source_url": "https://github.com/qybaihe/skyphone",
+    "source": "unknown",
+    "collected_at": "2026-12-23T15:29:47.144993+00:00",
+    "analyzed_at": "2026-12-23T15:29:47.144993+00:00",
+    "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 940,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "85c2c585-c695-4ce1-a8cd-7f1a20b33739",
+    "title": "Taichu-AI/ZDTaichu5.1-4B",
+    "source_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+    "source": "unknown",
+    "collected_at": "2026-12-23T15:29:48.342349+00:00",
+    "analyzed_at": "2026-12-23T15:29:48.342349+00:00",
+    "summary": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 885,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "cf346fae-5d7a-4558-b041-fec086b602ca",
+    "title": "LEXUGE/robotic",
+    "source_url": "https://github.com/LEXUGE/robotic",
+    "source": "unknown",
+    "collected_at": "2026-12-23T15:29:49.544243+00:00",
+    "analyzed_at": "2026-12-23T15:29:49.544243+00:00",
+    "summary": "Block known Anthropic source networks",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 870,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "ca63c7e2-798e-4e51-b648-e5ac654eb38f",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "source_url": "https://github.com/erfanzar/inferrex",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:29:50.745422+00:00",
+    "analyzed_at": "2026-12-23T15:29:50.745422+00:00",
+    "summary": "Article URL: https://github.com/erfanzar/inferrex\nComments URL: https://news.ycombinator.com/item?id=51022963\nPoints: 81\n# Comments: 13",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "erfanzar",
+      "language": null
+    }
+  },
+  {
+    "id": "e8ce4526-34d2-40c8-8a44-08177d0913a3",
+    "title": "So u wanna build LLM-based feature",
+    "source_url": "https://medium.com/@viktorlove/so-u-wanna-build-llm-based-feature-42b4e70a9321",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:29:51.936640+00:00",
+    "analyzed_at": "2026-12-23T15:29:51.936640+00:00",
+    "summary": "Article URL: https://medium.com/@viktorlove/so-u-wanna-build-llm-based-feature-42b4e70a9321\nComments URL: https://news.ycombinator.com/item?id=51020402\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nsinreal",
+      "language": null
+    }
+  },
+  {
+    "id": "21a2ca2b-47b2-4e32-bbc0-012ce9bc8d76",
+    "title": "LLM & Quantization",
+    "source_url": "https://engineering.drawthings.ai/p/llm-and-quantization",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:29:53.128186+00:00",
+    "analyzed_at": "2026-12-23T15:29:53.128186+00:00",
+    "summary": "Article URL: https://engineering.drawthings.ai/p/llm-and-quantization\nComments URL: https://news.ycombinator.com/item?id=51015182\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "liuliu",
+      "language": null
+    }
+  },
+  {
+    "id": "bfd86ec5-b988-4d0d-a80c-4a525de1b69f",
+    "title": "Which LLM reads 18th–19th century Russian handwriting best: December models",
+    "source_url": "https://verso-genealogy.github.io/articles/en/december/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:29:54.330198+00:00",
+    "analyzed_at": "2026-12-23T15:29:54.330198+00:00",
+    "summary": "Article URL: https://verso-genealogy.github.io/articles/en/december/\nComments URL: https://news.ycombinator.com/item?id=51014871\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "dmalch",
+      "language": null
+    }
+  },
+  {
+    "id": "298d9a0d-0bca-4e0d-aa1d-204d1db16ba7",
+    "title": "Hugging Face's Local LLM Leaderboard",
+    "source_url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:29:55.532058+00:00",
+    "analyzed_at": "2026-12-23T15:29:55.532058+00:00",
+    "summary": "Article URL: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard\nComments URL: https://news.ycombinator.com/item?id=51014003\nPoints: 17\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nielz_r",
+      "language": null
+    }
+  },
+  {
+    "id": "49387d4d-7cc8-47b6-8873-54404eda0265",
+    "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+    "source_url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:29:56.733994+00:00",
+    "analyzed_at": "2026-12-23T15:29:56.733994+00:00",
+    "summary": "A link is all you need to connect your LLM to anything you control.That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval.PCP writes over GET (we know it's evil) b",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "thomheinrich",
+      "language": null
+    }
+  },
+  {
+    "id": "7b53926e-129a-462e-b4ed-9063c1d8078d",
+    "title": "LLM Class 2025–2026",
+    "source_url": "https://yoavg.github.io/llm-class-2025-2026/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:29:57.929199+00:00",
+    "analyzed_at": "2026-12-23T15:29:57.929199+00:00",
+    "summary": "Article URL: https://yoavg.github.io/llm-class-2025-2026/\nComments URL: https://news.ycombinator.com/item?id=51011197\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "azhenley",
+      "language": null
+    }
+  },
+  {
+    "id": "a297d806-d3c0-4c0a-b567-9aa64c56ff94",
+    "title": "Show HN: Aultrai – C++20/Vulkan 1.4 LLM runtime (new releases, Muse support)",
+    "source_url": "https://github.com/bartosl/aultrai/releases",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:29:59.122584+00:00",
+    "analyzed_at": "2026-12-23T15:29:59.122584+00:00",
+    "summary": "Article URL: https://github.com/bartosl/aultrai/releases\nComments URL: https://news.ycombinator.com/item?id=51011040\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "bartosl",
+      "language": null
+    }
+  },
+  {
+    "id": "2b32dc65-9ce2-40eb-8fe1-4b4a3d4a0c34",
+    "title": "Show HN: InfiniteGPU: Run a single big LLM across multiple consumer PC",
+    "source_url": "https://www.infinite-gpu.scalerize.fr/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:30:00.311163+00:00",
+    "analyzed_at": "2026-12-23T15:30:00.311163+00:00",
+    "summary": "Article URL: https://www.infinite-gpu.scalerize.fr/\nComments URL: https://news.ycombinator.com/item?id=51009709\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "scalerize",
+      "language": null
+    }
+  },
+  {
+    "id": "e734f4cc-4189-4826-9a20-c2074b1bb45c",
+    "title": "Show HN: Running a 30B Vision LLM and DFlash-2 on a 16 GB Mac with 0 MB Swap",
+    "source_url": "https://github.com/lucky0612/muse-glimmer-1.5-16gb-mac",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:30:01.500744+00:00",
+    "analyzed_at": "2026-12-23T15:30:01.500744+00:00",
+    "summary": "Article URL: https://github.com/lucky0612/muse-glimmer-1.5-16gb-mac\nComments URL: https://news.ycombinator.com/item?id=51009529\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "lucky_2003",
+      "language": null
+    }
+  },
+  {
+    "id": "449ef170-fed2-457a-990f-16da8974b77d",
+    "title": "Trapping an LLM in a Socratic loop with its own autocomplete",
+    "source_url": "https://news.ycombinator.com/item?id=51009163",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:30:02.691728+00:00",
+    "analyzed_at": "2026-12-23T15:30:02.691728+00:00",
+    "summary": "In some philosophical conversations I’ve been having with the AI, the predictive text/autocomplete feature started popping up with suggested questions—very pertinent ones, by the way. I started feedin",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "chirli",
+      "language": null
+    }
+  },
+  {
+    "id": "2488e914-6fef-4b38-82d2-c6c6f1af1d7b",
+    "title": "Show HN: TokenHubs – Monthly LLM API cost calculator, shareable links",
+    "source_url": "https://tokenhubs.dev/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:30:03.881195+00:00",
+    "analyzed_at": "2026-12-23T15:30:03.881195+00:00",
+    "summary": "Article URL: https://tokenhubs.dev/\nComments URL: https://news.ycombinator.com/item?id=51007802\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "markee168",
+      "language": null
+    }
+  },
+  {
+    "id": "3d3c2a16-b3ac-4511-894e-ed52fc09105f",
+    "title": "Show HN: ChatSpan AI, a desktop chat app for marathon LLM chats",
+    "source_url": "https://www.chatspanai.com/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:30:05.071295+00:00",
+    "analyzed_at": "2026-12-23T15:30:05.071295+00:00",
+    "summary": "Article URL: https://www.chatspanai.com/\nComments URL: https://news.ycombinator.com/item?id=51006596\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "shifulegend",
+      "language": null
+    }
+  },
+  {
+    "id": "20c34c2a-2f9e-4c8e-9386-7acaa0f5e634",
+    "title": "Open Pretraining Guide: a free beginner course on LLM pretraining",
+    "source_url": "https://github.com/bitwise-commons/open-pretraining-guide",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:30:06.261412+00:00",
+    "analyzed_at": "2026-12-23T15:30:06.261412+00:00",
+    "summary": "Article URL: https://github.com/bitwise-commons/open-pretraining-guide\nComments URL: https://news.ycombinator.com/item?id=51006584\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "bitwise-commons",
+      "language": null
+    }
+  },
+  {
+    "id": "05495e43-538d-4330-83bd-744f93586735",
+    "title": "Show HN: NonNULL v2.0 – Zero-tax LLM safety routing via mid-layer hidden gates",
+    "source_url": "https://github.com/GiangNhanNghia/NonNULL-Framework",
+    "source": "hacker_news",
+    "collected_at": "2026-12-23T15:30:07.620362+00:00",
+    "analyzed_at": "2026-12-23T15:30:07.620362+00:00",
+    "summary": "Article URL: https://github.com/GiangNhanNghia/NonNULL-Framework\nComments URL: https://news.ycombinator.com/item?id=51005973\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "NonNULL",
+      "language": null
+    }
+  }
+]
