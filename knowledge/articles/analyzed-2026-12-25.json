@@ -1,0 +1,422 @@
+[
+  {
+    "id": "5049015c-d023-4b4e-b01b-2987813de65b",
+    "title": "yetone/alma",
+    "source_url": "https://github.com/yetone/alma",
+    "source": "unknown",
+    "collected_at": "2026-12-25T15:27:44.475847+00:00",
+    "analyzed_at": "2026-12-25T15:27:44.475847+00:00",
+    "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 4146,
+      "score": null,
+      "author": null,
+      "language": "Go"
+    }
+  },
+  {
+    "id": "69ad63af-9f1e-40f4-a0f2-cf904536968a",
+    "title": "adaptyteam/paywall-expert",
+    "source_url": "https://github.com/adaptyteam/paywall-expert",
+    "source": "unknown",
+    "collected_at": "2026-12-25T15:27:45.677885+00:00",
+    "analyzed_at": "2026-12-25T15:27:45.677885+00:00",
+    "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1180,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "74af30e3-7c62-40e6-8136-94ae99ea4448",
+    "title": "BreadJS/elnino",
+    "source_url": "https://github.com/BreadJS/elnino",
+    "source": "unknown",
+    "collected_at": "2026-12-25T15:27:46.880178+00:00",
+    "analyzed_at": "2026-12-25T15:27:46.880178+00:00",
+    "summary": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 972,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "222e7613-a8b0-48ae-bc91-208005da2dcd",
+    "title": "erfanzar/inferrax",
+    "source_url": "https://github.com/erfanzar/inferrax",
+    "source": "unknown",
+    "collected_at": "2026-12-25T15:27:48.071755+00:00",
+    "analyzed_at": "2026-12-25T15:27:48.071755+00:00",
+    "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 776,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "400f084d-a80c-4f6b-8794-0257e12ecec1",
+    "title": "JoasASantos/artex-arsenal-kit",
+    "source_url": "https://github.com/JoasASantos/artex-arsenal-kit",
+    "source": "unknown",
+    "collected_at": "2026-12-25T15:27:49.263184+00:00",
+    "analyzed_at": "2026-12-25T15:27:49.263184+00:00",
+    "summary": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 742,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "65fef647-6a6c-4276-baac-e5ecb228ba8b",
+    "title": "The LLM Stack: A Practical Guide to Understanding AI",
+    "source_url": "https://llmstack-book.hitzel.net/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:27:50.457526+00:00",
+    "analyzed_at": "2026-12-25T15:27:50.457526+00:00",
+    "summary": "Article URL: https://llmstack-book.hitzel.net/\nComments URL: https://news.ycombinator.com/item?id=51050382\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "rramadass",
+      "language": null
+    }
+  },
+  {
+    "id": "b4809220-ee90-415e-83eb-612bd1b8e32a",
+    "title": "The secret AI language that has safety experts raising the alarm",
+    "source_url": "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:27:51.639746+00:00",
+    "analyzed_at": "2026-12-25T15:27:51.639746+00:00",
+    "summary": "Article URL: https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280\nComments URL: https://news.ycombinator.com/item?id=51050377\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "hackthemack",
+      "language": null
+    }
+  },
+  {
+    "id": "a2d0a60d-e5be-4ca4-834f-95e13263da29",
+    "title": "What's left for us after AI? China's thinkers have different answers",
+    "source_url": "https://arnaudbertrand.substack.com/p/whats-left-for-us-after-ai-chinas",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:27:52.822004+00:00",
+    "analyzed_at": "2026-12-25T15:27:52.822004+00:00",
+    "summary": "Article URL: https://arnaudbertrand.substack.com/p/whats-left-for-us-after-ai-chinas\nComments URL: https://news.ycombinator.com/item?id=51050356\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "CatsEyes",
+      "language": null
+    }
+  },
+  {
+    "id": "20d01171-5a6c-42b8-bd50-2c45be09d3cd",
+    "title": "Interviewing AI",
+    "source_url": "https://www.youtube.com/watch?v=GOuUdc4HP3A",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:27:54.020849+00:00",
+    "analyzed_at": "2026-12-25T15:27:54.020849+00:00",
+    "summary": "Article URL: https://www.youtube.com/watch?v=GOuUdc4HP3A\nComments URL: https://news.ycombinator.com/item?id=51050245\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Betelbuddy",
+      "language": null
+    }
+  },
+  {
+    "id": "12045aa4-2fa8-4506-b502-38c7ca61b232",
+    "title": "The Grug Brained AI-Developer: An LLM Appendix",
+    "source_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:27:55.203930+00:00",
+    "analyzed_at": "2026-12-25T15:27:55.203930+00:00",
+    "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a\nComments URL: https://news.ycombinator.com/item?id=51050198\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "st_goliath",
+      "language": null
+    }
+  },
+  {
+    "id": "b0c8e705-7a46-4813-bb72-1d8fc63adde4",
+    "title": "Drowning in AI complaints, UK judge suggests better prompts: Avoid Americanisms",
+    "source_url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:27:56.402923+00:00",
+    "analyzed_at": "2026-12-25T15:27:56.402923+00:00",
+    "summary": "Article URL: https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/\nComments URL: https://news.ycombinator.com/item?id=51050170\nPoints: 4\n# C",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "smurda",
+      "language": null
+    }
+  },
+  {
+    "id": "86927090-54f3-4900-afec-973c004e43a4",
+    "title": "Askx – All your LLM subscription in a single Customizable AI Harness",
+    "source_url": "https://news.ycombinator.com/item?id=51050148",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:27:57.599986+00:00",
+    "analyzed_at": "2026-12-25T15:27:57.599986+00:00",
+    "summary": "You already have Claude, Codex and Jev subscriptions. You have local LLMs running on your machine. Your organization has its own AI models.What if all of them could work together through a single, cus",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "muthuishere",
+      "language": null
+    }
+  },
+  {
+    "id": "5a3d3cc7-a18d-40a6-894e-3c8eb40e6094",
+    "title": "King Video: Free AI Video Generator Online",
+    "source_url": "https://www.kingvideo.org/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:27:58.800181+00:00",
+    "analyzed_at": "2026-12-25T15:27:58.800181+00:00",
+    "summary": "Article URL: https://www.kingvideo.org/\nComments URL: https://news.ycombinator.com/item?id=51050112\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "wsm123456",
+      "language": null
+    }
+  },
+  {
+    "id": "953899f9-8275-4702-884f-9b0c1170ab8b",
+    "title": "A 2019 I2C Robotics Board, Revisited with AI Coding Agents",
+    "source_url": "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:27:59.985950+00:00",
+    "analyzed_at": "2026-12-25T15:27:59.985950+00:00",
+    "summary": "Article URL: https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/\nComments URL: https://news.ycombinator.com/item?id=51049773\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gherlein",
+      "language": null
+    }
+  },
+  {
+    "id": "a1ea9edd-3a0c-4000-998f-4af8667e7822",
+    "title": "Ask HN: What's up with all the AI hate?",
+    "source_url": "https://news.ycombinator.com/item?id=51049713",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:28:01.186740+00:00",
+    "analyzed_at": "2026-12-25T15:28:01.186740+00:00",
+    "summary": "Every day, someone or few people will appear on random social channels, hating AI and calling others’ work “slop” being derogatory and disrespectful of their effort and usage of the technology. Why is",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "stagas",
+      "language": null
+    }
+  },
+  {
+    "id": "4662a265-7e39-412c-a0da-3079bb6d8ae1",
+    "title": "America at Night Takes Call from AI Voice About Government Shutdown",
+    "source_url": "https://barrettmedia.com/2026/12/09/america-at-night-takes-call-ai-voice/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:28:02.391413+00:00",
+    "analyzed_at": "2026-12-25T15:28:02.391413+00:00",
+    "summary": "Article URL: https://barrettmedia.com/2026/12/09/america-at-night-takes-call-ai-voice/\nComments URL: https://news.ycombinator.com/item?id=51049643\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "reaperducer",
+      "language": null
+    }
+  },
+  {
+    "id": "c9e50c68-7321-4e10-a09a-ffc46e1baa79",
+    "title": "Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
+    "source_url": "https://aprompt.org/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:28:03.576706+00:00",
+    "analyzed_at": "2026-12-25T15:28:03.576706+00:00",
+    "summary": "Article URL: https://aprompt.org/\nComments URL: https://news.ycombinator.com/item?id=51049377\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "aprompt",
+      "language": null
+    }
+  },
+  {
+    "id": "60870528-b518-4ba2-96fa-af5e3884a24b",
+    "title": "Workflows in the AI Era: Custom AI IDE Based on Herdr",
+    "source_url": "https://sidelch.pages.dev/custom-ai-ide-based-on-herdr",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:28:04.774393+00:00",
+    "analyzed_at": "2026-12-25T15:28:04.774393+00:00",
+    "summary": "Article URL: https://sidelch.pages.dev/custom-ai-ide-based-on-herdr\nComments URL: https://news.ycombinator.com/item?id=51049232\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sizuf",
+      "language": null
+    }
+  },
+  {
+    "id": "0e0debc9-e8f6-446b-901d-92c1a14701d7",
+    "title": "From AI to Intelligent Art – Lydia, a Fractal-Recursive ChatGPT Plugin",
+    "source_url": "https://lydia.intelligent-art.workers.dev/en/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:28:05.961230+00:00",
+    "analyzed_at": "2026-12-25T15:28:05.961230+00:00",
+    "summary": "Article URL: https://lydia.intelligent-art.workers.dev/en/\nComments URL: https://news.ycombinator.com/item?id=51049125\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Dreality",
+      "language": null
+    }
+  },
+  {
+    "id": "7c648526-f667-4596-91d0-1c09116a4459",
+    "title": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
+    "source_url": "https://github.com/rgcglobalnetservices/agentvitrina",
+    "source": "hacker_news",
+    "collected_at": "2026-12-25T15:28:07.144519+00:00",
+    "analyzed_at": "2026-12-25T15:28:07.144519+00:00",
+    "summary": "Article URL: https://github.com/rgcglobalnetservices/agentvitrina\nComments URL: https://news.ycombinator.com/item?id=51048790\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "rogergili",
+      "language": null
+    }
+  }
+]
