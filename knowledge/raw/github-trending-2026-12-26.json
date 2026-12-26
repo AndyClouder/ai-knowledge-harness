@@ -1,0 +1,74 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-26T14:39:38.841805+00:00",
+  "items": [
+    {
+      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "summary": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "stars": 1384,
+      "language": null,
+      "topics": [
+        "uncensored-ai-image-video-generator"
+      ]
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "stars": 1373,
+      "language": "JavaScript",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ]
+    },
+    {
+      "name": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "stars": 1152,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "autoinstall",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "homelab",
+        "mini-pc",
+        "self-hosted",
+        "t3-code",
+        "ubuntu"
+      ]
+    },
+    {
+      "name": "ConnorAILaurent/PawMuse",
+      "url": "https://github.com/ConnorAILaurent/PawMuse",
+      "summary": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
+      "stars": 801,
+      "language": null,
+      "topics": [
+        "3d-pet",
+        "ai-agent",
+        "ai-desktop-pet",
+        "desktop-companion",
+        "indie-app",
+        "macos",
+        "productivity",
+        "tauri",
+        "threejs",
+        "windows"
+      ]
+    }
+  ]
+}

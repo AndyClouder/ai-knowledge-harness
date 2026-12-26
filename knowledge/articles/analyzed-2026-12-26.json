@@ -1,0 +1,422 @@
+[
+  {
+    "id": "86e40995-22d9-49b4-b27b-ab7886e7c08c",
+    "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "source_url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "source": "unknown",
+    "collected_at": "2026-12-26T14:40:51.197293+00:00",
+    "analyzed_at": "2026-12-26T14:40:51.197293+00:00",
+    "summary": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1384,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "1cffded9-a2f0-45c5-a313-c54b24a3f8a2",
+    "title": "context-dot-dev/blood-browser",
+    "source_url": "https://github.com/context-dot-dev/blood-browser",
+    "source": "unknown",
+    "collected_at": "2026-12-26T14:40:52.390756+00:00",
+    "analyzed_at": "2026-12-26T14:40:52.390756+00:00",
+    "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1373,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "0d9af499-3e6f-4833-b5d8-031c3d44bde7",
+    "title": "pingdotgg/t3os",
+    "source_url": "https://github.com/pingdotgg/t3os",
+    "source": "unknown",
+    "collected_at": "2026-12-26T14:40:53.574930+00:00",
+    "analyzed_at": "2026-12-26T14:40:53.574930+00:00",
+    "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1152,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "9a35f326-5d9b-4324-a336-a0b44bec8040",
+    "title": "ConnorAILaurent/PawMuse",
+    "source_url": "https://github.com/ConnorAILaurent/PawMuse",
+    "source": "unknown",
+    "collected_at": "2026-12-26T14:40:54.762712+00:00",
+    "analyzed_at": "2026-12-26T14:40:54.762712+00:00",
+    "summary": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 801,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "b1c5569e-959c-48ff-9cc2-e15cff420578",
+    "title": "Ask HN: Why do online retailers block AI access?",
+    "source_url": "https://news.ycombinator.com/item?id=51061446",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:40:55.948546+00:00",
+    "analyzed_at": "2026-12-26T14:40:55.948546+00:00",
+    "summary": "I ask my LLM which product to buy and give a link and almost always it says that site is blocked.I would have thought retailers would welcome instead of block robots of all sorts?\n\nComments URL: https",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "wewewedxfgdf",
+      "language": null
+    }
+  },
+  {
+    "id": "2d0e7347-0deb-4e37-9930-855c26960456",
+    "title": "LARL-1.0: Limited AI Reciprocity License",
+    "source_url": "https://fermi-paradox.space/blog/2026/12/25/larl-1.0/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:40:57.136911+00:00",
+    "analyzed_at": "2026-12-26T14:40:57.136911+00:00",
+    "summary": "Article URL: https://fermi-paradox.space/blog/2026/12/25/larl-1.0/\nComments URL: https://news.ycombinator.com/item?id=51061411\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "photoid",
+      "language": null
+    }
+  },
+  {
+    "id": "0eedf368-18d9-4189-b820-f60d081d76bd",
+    "title": "AI Disclosures Project: 2026 Year in Review",
+    "source_url": "https://asimovaddendum.substack.com/p/ai-disclosures-project-2026-year",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:40:58.326246+00:00",
+    "analyzed_at": "2026-12-26T14:40:58.326246+00:00",
+    "summary": "Article URL: https://asimovaddendum.substack.com/p/ai-disclosures-project-2026-year\nComments URL: https://news.ycombinator.com/item?id=51061229\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "JohnHammersley",
+      "language": null
+    }
+  },
+  {
+    "id": "996a4952-6159-4d36-bfff-0e064b3901e7",
+    "title": "AI writes code, so I started writing books",
+    "source_url": "https://beekmann.substack.com/p/writing-books",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:40:59.514586+00:00",
+    "analyzed_at": "2026-12-26T14:40:59.514586+00:00",
+    "summary": "Article URL: https://beekmann.substack.com/p/writing-books\nComments URL: https://news.ycombinator.com/item?id=51061155\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "beekmann",
+      "language": null
+    }
+  },
+  {
+    "id": "10128bbd-fed8-411d-b0b6-6f344c2de38b",
+    "title": "If AI is so good, why is no one using it?",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:00.696333+00:00",
+    "analyzed_at": "2026-12-26T14:41:00.696333+00:00",
+    "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy\nComments URL: https://news.ycombinator.com/item?id=51061116\nPoints: 9\n# Comments: 9",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Brajeshwar",
+      "language": null
+    }
+  },
+  {
+    "id": "64181dce-d47c-4e55-a8e9-a12a18ae516e",
+    "title": "German voice actors who fear being dubbed out of existence by AI",
+    "source_url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:01.882446+00:00",
+    "analyzed_at": "2026-12-26T14:41:01.882446+00:00",
+    "summary": "Article URL: https://www.bbc.com/news/articles/c3rrr5gdreveo\nComments URL: https://news.ycombinator.com/item?id=51060978\nPoints: 20\n# Comments: 18",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Brotikset",
+      "language": null
+    }
+  },
+  {
+    "id": "1d179acf-93e0-469d-8a23-c820ebfffda2",
+    "title": "Smaller nations can verify U.S. and Chinese AI",
+    "source_url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:03.071260+00:00",
+    "analyzed_at": "2026-12-26T14:41:03.071260+00:00",
+    "summary": "Article URL: https://restofworld.org/2026/ai-safety-verification-smaller-nations/\nComments URL: https://news.ycombinator.com/item?id=51060914\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "donohoe",
+      "language": null
+    }
+  },
+  {
+    "id": "17f45586-5eb0-4368-97ca-b04b0988807e",
+    "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+    "source_url": "https://news.ycombinator.com/item?id=51060903",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:04.262343+00:00",
+    "analyzed_at": "2026-12-26T14:41:04.262343+00:00",
+    "summary": "And how critical is it in reality?Are we already used to the fact that AI can make things up?Or there is still hope that it will be fixed?\n\nComments URL: https://news.ycombinator.com/item?id=51060903\n",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "a_tsyganok",
+      "language": null
+    }
+  },
+  {
+    "id": "e34981d8-0101-4193-8367-34542caebd91",
+    "title": "AI toys win hearts in China despite safety concerns",
+    "source_url": "https://japantoday.com/category/business/ai-toys-win-hearts-in-china-despite-safety-concerns",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:05.446204+00:00",
+    "analyzed_at": "2026-12-26T14:41:05.446204+00:00",
+    "summary": "Article URL: https://japantoday.com/category/business/ai-toys-win-hearts-in-china-despite-safety-concerns\nComments URL: https://news.ycombinator.com/item?id=51060890\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "geox",
+      "language": null
+    }
+  },
+  {
+    "id": "ff7a8191-5181-4357-86dc-33db9720c4d5",
+    "title": "Show HN: Free browser-local AI clipping tool (9:16 Shorts, zero watermark)",
+    "source_url": "https://aiclippingtool.org",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:06.629814+00:00",
+    "analyzed_at": "2026-12-26T14:41:06.629814+00:00",
+    "summary": "Article URL: https://aiclippingtool.org\nComments URL: https://news.ycombinator.com/item?id=51060452\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Mantaa",
+      "language": null
+    }
+  },
+  {
+    "id": "e3c1bb15-c1bf-41d2-bb67-60310c374376",
+    "title": "Rethinking Work from First Principles with AI",
+    "source_url": "https://velocitycurve.substack.com/p/rethinking-work-from-first-principles",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:07.814141+00:00",
+    "analyzed_at": "2026-12-26T14:41:07.814141+00:00",
+    "summary": "Article URL: https://velocitycurve.substack.com/p/rethinking-work-from-first-principles\nComments URL: https://news.ycombinator.com/item?id=51060308\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "GertLH",
+      "language": null
+    }
+  },
+  {
+    "id": "2e1a8deb-2895-478a-ae4f-4ee8f34d94ff",
+    "title": "The Wait Calculation: why \"let's wait for AI to get better\" is the wrong lesson",
+    "source_url": "https://twitter.com/tomkidner1/status/2131073574085513501",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:09.004359+00:00",
+    "analyzed_at": "2026-12-26T14:41:09.004359+00:00",
+    "summary": "Article URL: https://twitter.com/tomkidner1/status/2131073574085513501\nComments URL: https://news.ycombinator.com/item?id=51060229\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "kidnertom",
+      "language": null
+    }
+  },
+  {
+    "id": "612ff502-dabb-41cd-82db-65070e66e7c0",
+    "title": "Ask HN: What kind of audible signal do you use for when your AI needs attention?",
+    "source_url": "https://news.ycombinator.com/item?id=51060085",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:10.181634+00:00",
+    "analyzed_at": "2026-12-26T14:41:10.181634+00:00",
+    "summary": "Comments URL: https://news.ycombinator.com/item?id=51060085\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "amelius",
+      "language": null
+    }
+  },
+  {
+    "id": "479b1aa4-e29a-42ee-b216-baebc73dd3b7",
+    "title": "AI Is Running Out of Internet. You're Next [video]",
+    "source_url": "https://www.youtube.com/watch?v=ie6jB-1WeVE",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:11.371954+00:00",
+    "analyzed_at": "2026-12-26T14:41:11.371954+00:00",
+    "summary": "Article URL: https://www.youtube.com/watch?v=ie6jB-1WeVE\nComments URL: https://news.ycombinator.com/item?id=51060084\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "DonAtimator",
+      "language": null
+    }
+  },
+  {
+    "id": "51a208f3-e4b1-4b0b-8f32-bc0ce0e8097e",
+    "title": "Show HN: 402guard-SDK (MIT) – Guardrails before AI agents pay HTTP 402 APIs",
+    "source_url": "https://github.com/oliveiratc/402guard",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:12.574739+00:00",
+    "analyzed_at": "2026-12-26T14:41:12.574739+00:00",
+    "summary": "Article URL: https://github.com/oliveiratc/402guard\nComments URL: https://news.ycombinator.com/item?id=51059976\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "oliveiratcogrid",
+      "language": null
+    }
+  },
+  {
+    "id": "f4425985-7fdd-4d31-86b6-4e56d43b98cf",
+    "title": "NaatiDB – Forking Postgres 18 for fast analytics and AI queries in one database",
+    "source_url": "https://kosinatti.com/blog/ending-the-two-database-tax/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-26T14:41:13.757015+00:00",
+    "analyzed_at": "2026-12-26T14:41:13.757015+00:00",
+    "summary": "Article URL: https://kosinatti.com/blog/ending-the-two-database-tax/\nComments URL: https://news.ycombinator.com/item?id=51059870\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "naatiproxy",
+      "language": null
+    }
+  }
+]
