@@ -1,0 +1,422 @@
+[
+  {
+    "id": "fcb098cb-6579-498a-b01e-bc3a9680d398",
+    "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
+    "source_url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+    "source": "unknown",
+    "collected_at": "2026-12-27T15:03:13.663032+00:00",
+    "analyzed_at": "2026-12-27T15:03:13.663032+00:00",
+    "summary": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 2283,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "4084ccc1-fd34-487a-a078-cf08d2c1d02a",
+    "title": "superdesk-one/superdesk",
+    "source_url": "https://github.com/superdesk-one/superdesk",
+    "source": "unknown",
+    "collected_at": "2026-12-27T15:03:14.848960+00:00",
+    "analyzed_at": "2026-12-27T15:03:14.848960+00:00",
+    "summary": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1387,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "5ed36f42-9967-4e49-b75b-6f56995533a2",
+    "title": "gwevans/skills",
+    "source_url": "https://github.com/gwevans/skills",
+    "source": "unknown",
+    "collected_at": "2026-12-27T15:03:16.052215+00:00",
+    "analyzed_at": "2026-12-27T15:03:16.052215+00:00",
+    "summary": "Skills for coding agents",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 750,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "2c16b53e-aae0-4c6a-a3c1-b779d2f25ec0",
+    "title": "context-dot-dev/slopsans",
+    "source_url": "https://github.com/context-dot-dev/slopsans",
+    "source": "unknown",
+    "collected_at": "2026-12-27T15:03:17.252068+00:00",
+    "analyzed_at": "2026-12-27T15:03:17.252068+00:00",
+    "summary": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 707,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "e9434ef6-92aa-4a7c-8166-100697a324a5",
+    "title": "LiteLoaderCC/LiteloaderCC",
+    "source_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "source": "unknown",
+    "collected_at": "2026-12-27T15:03:18.442534+00:00",
+    "analyzed_at": "2026-12-27T15:03:18.442534+00:00",
+    "summary": "Fuck Claude! (╬▔皿▔)╯",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 702,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "31906af5-438e-4986-99c9-22d4417962c9",
+    "title": "zeeekh35k/deepseek-pojia",
+    "source_url": "https://github.com/zeeekh35k/deepseek-pojia",
+    "source": "unknown",
+    "collected_at": "2026-12-27T15:03:19.640424+00:00",
+    "analyzed_at": "2026-12-27T15:03:19.640424+00:00",
+    "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 690,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "88b08baa-a1fa-4cab-9a2a-1fb1b1a05689",
+    "title": "IroncladSec/NemesIIS-Mitigation",
+    "source_url": "https://github.com/IroncladSec/NemesIIS-Mitigation",
+    "source": "unknown",
+    "collected_at": "2026-12-27T15:03:20.836053+00:00",
+    "analyzed_at": "2026-12-27T15:03:20.836053+00:00",
+    "summary": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 656,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "6701f56e-a942-4ac6-b461-f353cc2e0502",
+    "title": "Vrakhir – The AI-agent-first Yoast alternative. Fast native CLI",
+    "source_url": "https://github.com/sergiotapia/vrakhir",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:22.026735+00:00",
+    "analyzed_at": "2026-12-27T15:03:22.026735+00:00",
+    "summary": "Article URL: https://github.com/sergiotapia/vrakhir\nComments URL: https://news.ycombinator.com/item?id=51074530\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sergiotapia",
+      "language": null
+    }
+  },
+  {
+    "id": "e48d7c74-677e-4172-950f-e9d98ca7d197",
+    "title": "AI Shopping Agents Are Still a Negotiation, Not a Market",
+    "source_url": "https://epyhia.com/ai-shopping-agents-are-still-a-negotiation-not-a-market",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:23.217156+00:00",
+    "analyzed_at": "2026-12-27T15:03:23.217156+00:00",
+    "summary": "Article URL: https://epyhia.com/ai-shopping-agents-are-still-a-negotiation-not-a-market\nComments URL: https://news.ycombinator.com/item?id=51074429\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "arbuge",
+      "language": null
+    }
+  },
+  {
+    "id": "b4041f93-b346-40ca-a303-a59e7ce166fe",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "source_url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:24.407310+00:00",
+    "analyzed_at": "2026-12-27T15:03:24.407310+00:00",
+    "summary": "Article URL: https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai\nComments URL: https://news.ycombinator.com/item?id=51074369\nPoints: 1\n# Comme",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "liviu31",
+      "language": null
+    }
+  },
+  {
+    "id": "29f8e128-d8fb-4cd5-a269-ad3af38971e7",
+    "title": "Ask HN: How do you use AI?",
+    "source_url": "https://news.ycombinator.com/item?id=51073956",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:25.599949+00:00",
+    "analyzed_at": "2026-12-27T15:03:25.599949+00:00",
+    "summary": "I was catching up with a friend of mine and we both remarked how we use AI quite differently. He almost never uses voice while I use voice the majority of time, typically when I'm at home. At work (I ",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "stavarotti",
+      "language": null
+    }
+  },
+  {
+    "id": "cb140af6-a1bb-411c-be54-d955ea4dc09a",
+    "title": "Show HN: Quevvy – All-in-one AI app builder, BaaS, Auth, and hosting (free beta)",
+    "source_url": "https://quevvy.com/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:26.789381+00:00",
+    "analyzed_at": "2026-12-27T15:03:26.789381+00:00",
+    "summary": "Article URL: https://quevvy.com/\nComments URL: https://news.ycombinator.com/item?id=51073836\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gentil_m",
+      "language": null
+    }
+  },
+  {
+    "id": "7dadb413-784c-4333-b719-f3228434524f",
+    "title": "Arbinel: A soft fork of Forgejo open to contributions from anyone (AI too)",
+    "source_url": "https://codefloe.com/arbinel/arbinel",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:27.978599+00:00",
+    "analyzed_at": "2026-12-27T15:03:27.978599+00:00",
+    "summary": "Article URL: https://codefloe.com/arbinel/arbinel\nComments URL: https://news.ycombinator.com/item?id=51073742\nPoints: 2\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sote8361",
+      "language": null
+    }
+  },
+  {
+    "id": "c56caa84-7f08-4e69-8172-81fa05b02703",
+    "title": "AI coding agent isn't done just because it says so",
+    "source_url": "https://reggieescobar.com/posts/ai-agent-definition-of-done/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:29.169714+00:00",
+    "analyzed_at": "2026-12-27T15:03:29.169714+00:00",
+    "summary": "Article URL: https://reggieescobar.com/posts/ai-agent-definition-of-done/\nComments URL: https://news.ycombinator.com/item?id=51073628\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "eric_khun",
+      "language": null
+    }
+  },
+  {
+    "id": "7752cc16-b98e-4f54-bc57-ab646f4062c9",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:30.358344+00:00",
+    "analyzed_at": "2026-12-27T15:03:30.358344+00:00",
+    "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share\nComments URL: https://news.ycombinator.com/item?id=51073598\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "acossta",
+      "language": null
+    }
+  },
+  {
+    "id": "a8c3782f-6593-4186-b513-d87f6e780aef",
+    "title": "AI Will Make Everything Cheaper. That's the Problem [video]",
+    "source_url": "https://youtu.be/JfvMBF_iyyA?si=7UFDRsMqaXxoR1uA",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:31.548147+00:00",
+    "analyzed_at": "2026-12-27T15:03:31.548147+00:00",
+    "summary": "Article URL: https://youtu.be/JfvMBF_iyyA?si=7UFDRsMqaXxoR1uA\nComments URL: https://news.ycombinator.com/item?id=51073326\nPoints: 4\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "jkms1337",
+      "language": null
+    }
+  },
+  {
+    "id": "9303d478-a81b-46e7-98d6-133977f40a3c",
+    "title": "How Frontier AI training works today – Jeremy Howard [video]",
+    "source_url": "https://www.youtube.com/watch?v=NEU1LLmMOqw",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:32.744613+00:00",
+    "analyzed_at": "2026-12-27T15:03:32.744613+00:00",
+    "summary": "Article URL: https://www.youtube.com/watch?v=NEU1LLmMOqw\nComments URL: https://news.ycombinator.com/item?id=51073249\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "dgellow",
+      "language": null
+    }
+  },
+  {
+    "id": "f1013e9f-78e7-4a93-a924-12c20fe860a3",
+    "title": "Ranking S A B C is the new AI slop?",
+    "source_url": "https://news.ycombinator.com/item?id=51073202",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:33.943788+00:00",
+    "analyzed_at": "2026-12-27T15:03:33.943788+00:00",
+    "summary": "Comments URL: https://news.ycombinator.com/item?id=51073202\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "thillel",
+      "language": null
+    }
+  },
+  {
+    "id": "efb232c1-015d-45c2-9f34-4fa8fc261a5b",
+    "title": "Show HN: Orso – open-source Mac app that turns a GitHub repo to an CMS with AI",
+    "source_url": "https://projectorso.cc/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:35.140473+00:00",
+    "analyzed_at": "2026-12-27T15:03:35.140473+00:00",
+    "summary": "Article URL: https://projectorso.cc/\nComments URL: https://news.ycombinator.com/item?id=51073186\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "blaise1030",
+      "language": null
+    }
+  },
+  {
+    "id": "c042656d-dda3-446a-ac79-da5a24ea41c3",
+    "title": "Show HN: FitCheck – estimate which local AI models your GPU can run",
+    "source_url": "https://redlinecortex.itch.io/fitcheck",
+    "source": "hacker_news",
+    "collected_at": "2026-12-27T15:03:36.337659+00:00",
+    "analyzed_at": "2026-12-27T15:03:36.337659+00:00",
+    "summary": "Article URL: https://redlinecortex.itch.io/fitcheck\nComments URL: https://news.ycombinator.com/item?id=51073077\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "redlinecortex",
+      "language": null
+    }
+  }
+]

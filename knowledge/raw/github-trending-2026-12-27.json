@@ -1,0 +1,105 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-27T15:02:32.757678+00:00",
+  "items": [
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "summary": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right",
+      "stars": 2283,
+      "language": null,
+      "topics": [
+        "uncensored-ai-image-video-generator"
+      ]
+    },
+    {
+      "name": "superdesk-one/superdesk",
+      "url": "https://github.com/superdesk-one/superdesk",
+      "summary": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+      "stars": 1387,
+      "language": null,
+      "topics": [
+        "ai-agents",
+        "aster",
+        "binance",
+        "bybit",
+        "coingecko",
+        "coinmarketcap",
+        "crypto",
+        "crypto-screener",
+        "dex",
+        "hyperliquid",
+        "hyperliquid-bot",
+        "lighter",
+        "lighter-dex",
+        "lighter-xyz",
+        "okx",
+        "rwa",
+        "trading",
+        "trading-agent",
+        "trading-terminal",
+        "tradingview-mcp"
+      ]
+    },
+    {
+      "name": "gwevans/skills",
+      "url": "https://github.com/gwevans/skills",
+      "summary": "Skills for coding agents",
+      "stars": 750,
+      "language": null,
+      "topics": []
+    },
+    {
+      "name": "context-dot-dev/slopsans",
+      "url": "https://github.com/context-dot-dev/slopsans",
+      "summary": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+      "stars": 707,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "summary": "Fuck Claude! (╬▔皿▔)╯",
+      "stars": 702,
+      "language": "JavaScript",
+      "topics": []
+    },
+    {
+      "name": "zeeekh35k/deepseek-pojia",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "stars": 690,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "deepseek",
+        "dsh",
+        "jailbreak",
+        "llm",
+        "plugin",
+        "prompt"
+      ]
+    },
+    {
+      "name": "IroncladSec/NemesIIS-Mitigation",
+      "url": "https://github.com/IroncladSec/NemesIIS-Mitigation",
+      "summary": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+      "stars": 656,
+      "language": null,
+      "topics": [
+        "aspnet",
+        "cve-2026-105519",
+        "cve-2026-142748",
+        "iis",
+        "mitigation",
+        "nemesiis",
+        "powershell",
+        "security-hardening",
+        "vulnerability-remediation",
+        "windows-server"
+      ]
+    }
+  ]
+}
