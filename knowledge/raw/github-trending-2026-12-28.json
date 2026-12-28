@@ -1,0 +1,133 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-28T18:31:05.453808+00:00",
+  "items": [
+    {
+      "name": "AgentlyLabs/OpenFactory",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "stars": 888,
+      "language": "JavaScript",
+      "topics": [
+        "agents-md",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "software-factory"
+      ]
+    },
+    {
+      "name": "OnlyTerp/TerpPilot",
+      "url": "https://github.com/OnlyTerp/TerpPilot",
+      "summary": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+      "stars": 676,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "claude",
+        "computer-use",
+        "desktop-automation",
+        "llama-cpp",
+        "lm-studio",
+        "local-llm",
+        "mcp",
+        "ollama",
+        "voice-assistant",
+        "windows"
+      ]
+    },
+    {
+      "name": "oy-ai/konyok",
+      "url": "https://github.com/oy-ai/konyok",
+      "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+      "stars": 666,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "apple-silicon",
+        "continuous-batching",
+        "cubecl",
+        "gguf",
+        "gpu",
+        "inference-engine",
+        "llama-cpp",
+        "llm",
+        "llm-inference",
+        "local-llm",
+        "machine-learning",
+        "macos",
+        "metal",
+        "mixture-of-experts",
+        "openai-api",
+        "qwen",
+        "rust",
+        "self-hosted",
+        "speculative-decoding"
+      ]
+    },
+    {
+      "name": "sherwinvishesh/bungee",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "stars": 650,
+      "language": "TypeScript",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "automation",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "gui-agent",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "openai",
+        "voice-control"
+      ]
+    },
+    {
+      "name": "samyin999/busy-clawd",
+      "url": "https://github.com/samyin999/busy-clawd",
+      "summary": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+      "stars": 635,
+      "language": "TypeScript",
+      "topics": []
+    },
+    {
+      "name": "farrashaykar/not-just-x",
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "summary": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "stars": 632,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "anti-slop",
+        "chinese",
+        "claude-code-plugin",
+        "claude-skills",
+        "developer-tools",
+        "humanizer",
+        "indonesian",
+        "mandarin",
+        "mcp",
+        "multilingual",
+        "nlp",
+        "prompt-engineering",
+        "skill",
+        "ux-writing"
+      ]
+    }
+  ]
+}

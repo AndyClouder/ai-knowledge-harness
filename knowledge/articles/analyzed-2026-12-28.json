@@ -1,0 +1,422 @@
+[
+  {
+    "id": "cbbfdf2c-71e6-42d0-883c-b23894b70b49",
+    "title": "AgentlyLabs/OpenFactory",
+    "source_url": "https://github.com/AgentlyLabs/OpenFactory",
+    "source": "unknown",
+    "collected_at": "2026-12-28T18:31:37.159581+00:00",
+    "analyzed_at": "2026-12-28T18:31:37.159581+00:00",
+    "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 888,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "d45a8a38-594a-4d7d-964c-7c3c9bc2860d",
+    "title": "OnlyTerp/TerpPilot",
+    "source_url": "https://github.com/OnlyTerp/TerpPilot",
+    "source": "unknown",
+    "collected_at": "2026-12-28T18:31:38.389356+00:00",
+    "analyzed_at": "2026-12-28T18:31:38.389356+00:00",
+    "summary": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 676,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "14b8ac67-b47a-4ae1-9119-fc022c9e12ac",
+    "title": "oy-ai/konyok",
+    "source_url": "https://github.com/oy-ai/konyok",
+    "source": "unknown",
+    "collected_at": "2026-12-28T18:31:39.619254+00:00",
+    "analyzed_at": "2026-12-28T18:31:39.619254+00:00",
+    "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 666,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "9a7d71fb-0b9a-417e-a646-5453e23a86fe",
+    "title": "sherwinvishesh/bungee",
+    "source_url": "https://github.com/sherwinvishesh/bungee",
+    "source": "unknown",
+    "collected_at": "2026-12-28T18:31:40.847486+00:00",
+    "analyzed_at": "2026-12-28T18:31:40.847486+00:00",
+    "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 650,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "6f3b03f4-c508-4421-b57d-1e798a9963e1",
+    "title": "samyin999/busy-clawd",
+    "source_url": "https://github.com/samyin999/busy-clawd",
+    "source": "unknown",
+    "collected_at": "2026-12-28T18:31:42.299807+00:00",
+    "analyzed_at": "2026-12-28T18:31:42.299807+00:00",
+    "summary": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 635,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "13e076dd-4bc8-4e8b-8561-f58bca27811b",
+    "title": "farrashaykar/not-just-x",
+    "source_url": "https://github.com/farrashaykar/not-just-x",
+    "source": "unknown",
+    "collected_at": "2026-12-28T18:31:43.528876+00:00",
+    "analyzed_at": "2026-12-28T18:31:43.528876+00:00",
+    "summary": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 632,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "d9ecd4cb-be3b-40e0-85c5-91ae4c152310",
+    "title": "South Korea is building AI to hunt down blocked sites",
+    "source_url": "https://proton.me/blog/south-korea-ai-site-blocker",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:44.755594+00:00",
+    "analyzed_at": "2026-12-28T18:31:44.755594+00:00",
+    "summary": "Article URL: https://proton.me/blog/south-korea-ai-site-blocker\nComments URL: https://news.ycombinator.com/item?id=51091702\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "jethronethro",
+      "language": null
+    }
+  },
+  {
+    "id": "613bd882-645d-45c4-a4cf-5b4020327068",
+    "title": "Evidence of distillation in AI models' outputs",
+    "source_url": "https://epoch.ai/publications/evidence-of-distillation",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:45.985564+00:00",
+    "analyzed_at": "2026-12-28T18:31:45.985564+00:00",
+    "summary": "Article URL: https://epoch.ai/publications/evidence-of-distillation\nComments URL: https://news.ycombinator.com/item?id=51091548\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "daretograsp",
+      "language": null
+    }
+  },
+  {
+    "id": "770aff1d-0f67-48df-80f6-812d11c89611",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:47.215877+00:00",
+    "analyzed_at": "2026-12-28T18:31:47.215877+00:00",
+    "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/\nComments URL: https://news.ycombinator.com/item?id=51091536\nPoints: 9\n# Co",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "pluc",
+      "language": null
+    }
+  },
+  {
+    "id": "8625e3ab-14fb-4bd5-a28c-4e2b00e0ec48",
+    "title": "Show HN: Kivwick – Floating AI desktop assistant for Windows",
+    "source_url": "https://kivwick.in/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:48.442742+00:00",
+    "analyzed_at": "2026-12-28T18:31:48.442742+00:00",
+    "summary": "Hi, I am an independent software developer. For many months, I have been building an app that competes with apps like LockedIn AI, Cluely, MeetAssist, Final Round AI, etc.Kivwick opens on top of the s",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "ankitksinghhh",
+      "language": null
+    }
+  },
+  {
+    "id": "b047547b-9ab8-4a32-a7f6-65f276ecbdb3",
+    "title": "Sony PlayStation privacy policy says personal data may train AI",
+    "source_url": "https://www.playstation.com/en-us/legal/privacy-policy/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:49.670908+00:00",
+    "analyzed_at": "2026-12-28T18:31:49.670908+00:00",
+    "summary": "Article URL: https://www.playstation.com/en-us/legal/privacy-policy/\nComments URL: https://news.ycombinator.com/item?id=51091300\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "HelloUsername",
+      "language": null
+    }
+  },
+  {
+    "id": "f2275fd1-7b2b-47c4-a5b8-6ae8a01dbac6",
+    "title": "Show HN: 7MEX – trading system for AI agents (Zig, Agentic trading)",
+    "source_url": "https://7mex.ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:50.901351+00:00",
+    "analyzed_at": "2026-12-28T18:31:50.901351+00:00",
+    "summary": "Article URL: https://7mex.ai/\nComments URL: https://news.ycombinator.com/item?id=51091177\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nemesis1984",
+      "language": null
+    }
+  },
+  {
+    "id": "94b1a0e1-42f2-4fa1-8752-3e3938efb52f",
+    "title": "AI agents struggle when you change your mind",
+    "source_url": "https://arxiv.org/abs/2612.41016",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:52.138608+00:00",
+    "analyzed_at": "2026-12-28T18:31:52.138608+00:00",
+    "summary": "Article URL: https://arxiv.org/abs/2612.41016\nComments URL: https://news.ycombinator.com/item?id=51091134\nPoints: 4\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nate",
+      "language": null
+    }
+  },
+  {
+    "id": "cdeae33c-8076-4954-a28c-827d33df7928",
+    "title": "We Are Using AI Wrong [video]",
+    "source_url": "https://www.youtube.com/watch?v=Bl9pC_nof8g",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:53.373567+00:00",
+    "analyzed_at": "2026-12-28T18:31:53.373567+00:00",
+    "summary": "Article URL: https://www.youtube.com/watch?v=Bl9pC_nof8g\nComments URL: https://news.ycombinator.com/item?id=51091070\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "adefwebserver",
+      "language": null
+    }
+  },
+  {
+    "id": "fb0edc67-2041-46dd-b917-a0c23e0030a4",
+    "title": "What Good Is Money If AI Doesn't Need It?",
+    "source_url": "https://nubis.ma/philosophy/money-as-a-database-part-2-ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:54.607924+00:00",
+    "analyzed_at": "2026-12-28T18:31:54.607924+00:00",
+    "summary": "Article URL: https://nubis.ma/philosophy/money-as-a-database-part-2-ai/\nComments URL: https://news.ycombinator.com/item?id=51090868\nPoints: 2\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "z4ck404",
+      "language": null
+    }
+  },
+  {
+    "id": "cbabf9ee-c8d2-43fc-a517-4e6a04ac62f5",
+    "title": "Ask HN: Are your customers using AI in ways you didn't expect?",
+    "source_url": "https://news.ycombinator.com/item?id=51090867",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:55.843994+00:00",
+    "analyzed_at": "2026-12-28T18:31:55.843994+00:00",
+    "summary": "Almost two years ago, I shared my little flipbook business here [0]. Some of you might remember it.My wife and I turn videos into printed flipbooks. One of the reasons we got into this was to get away",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "momciloo",
+      "language": null
+    }
+  },
+  {
+    "id": "8a94f1e0-3d9d-4bf6-b29a-dbedfcf318a9",
+    "title": "Gartner put out this weird Hype Cycle for AI",
+    "source_url": "https://twitter.com/emollick/status/2137568257704165653",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:57.080122+00:00",
+    "analyzed_at": "2026-12-28T18:31:57.080122+00:00",
+    "summary": "Article URL: https://twitter.com/emollick/status/2137568257704165653\nComments URL: https://news.ycombinator.com/item?id=51090838\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Ariarule",
+      "language": null
+    }
+  },
+  {
+    "id": "c98f23c7-5425-49e5-99a0-8a136bf8048a",
+    "title": "My AI-guardrails for JVM projects",
+    "source_url": "https://blog.frankel.ch/ai-guardrails-jvm-projects/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:58.305946+00:00",
+    "analyzed_at": "2026-12-28T18:31:58.305946+00:00",
+    "summary": "Article URL: https://blog.frankel.ch/ai-guardrails-jvm-projects/\nComments URL: https://news.ycombinator.com/item?id=51090795\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "saikatsg",
+      "language": null
+    }
+  },
+  {
+    "id": "980e2130-7f9f-49b5-a896-fc1fa7cca7cf",
+    "title": "Show HN: Pyrus – Review AI plan.md files with inline notes and live diff",
+    "source_url": "https://github.com/Insight4Core/markdown_reader",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:31:59.534812+00:00",
+    "analyzed_at": "2026-12-28T18:31:59.534812+00:00",
+    "summary": "Article URL: https://github.com/Insight4Core/markdown_reader\nComments URL: https://news.ycombinator.com/item?id=51090504\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "insightcore",
+      "language": null
+    }
+  },
+  {
+    "id": "8ad6c9bf-0975-42f3-82fa-f6f1c9516d35",
+    "title": "Meta Is Paying $100M a Year to License News for AI, Court Filing Says",
+    "source_url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+    "source": "hacker_news",
+    "collected_at": "2026-12-28T18:32:00.769255+00:00",
+    "analyzed_at": "2026-12-28T18:32:00.769255+00:00",
+    "summary": "Article URL: https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12\nComments URL: https://news.ycombinator.com/item?id=51090385\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "thm",
+      "language": null
+    }
+  }
+]
