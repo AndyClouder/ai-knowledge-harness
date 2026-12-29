@@ -1,0 +1,422 @@
+[
+  {
+    "id": "0dee0f82-04be-454d-b51e-22a4ac7853d6",
+    "title": "andrew-babo/gflow4ai",
+    "source_url": "https://github.com/andrew-babo/gflow4ai",
+    "source": "unknown",
+    "collected_at": "2026-12-29T16:12:53.440101+00:00",
+    "analyzed_at": "2026-12-29T16:12:53.440101+00:00",
+    "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1973,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "787a6496-dc5f-426e-a8d9-539cf1295228",
+    "title": "AliSharjeell/BUADive",
+    "source_url": "https://github.com/AliSharjeell/BUADive",
+    "source": "unknown",
+    "collected_at": "2026-12-29T16:12:54.682331+00:00",
+    "analyzed_at": "2026-12-29T16:12:54.682331+00:00",
+    "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 891,
+      "score": null,
+      "author": null,
+      "language": "Rust"
+    }
+  },
+  {
+    "id": "6299515b-7ada-47a8-9f9d-d5eabc352273",
+    "title": "EddizEge/nobody",
+    "source_url": "https://github.com/EddizEge/nobody",
+    "source": "unknown",
+    "collected_at": "2026-12-29T16:12:55.934093+00:00",
+    "analyzed_at": "2026-12-29T16:12:55.934093+00:00",
+    "summary": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 828,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "b470e61c-bce1-44d2-85a5-4ae95fddc605",
+    "title": "realMatthewhsu/folkbench-mcp",
+    "source_url": "https://github.com/realMatthewhsu/folkbench-mcp",
+    "source": "unknown",
+    "collected_at": "2026-12-29T16:12:57.176106+00:00",
+    "analyzed_at": "2026-12-29T16:12:57.176106+00:00",
+    "summary": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 747,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "7a02c378-5ef8-4219-9409-1b5a065ca095",
+    "title": "Stop Taking AI CEOs at Face Value",
+    "source_url": "https://darklight1.substack.com/p/stop-taking-ai-ceos-at-face-value",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:12:58.427263+00:00",
+    "analyzed_at": "2026-12-29T16:12:58.427263+00:00",
+    "summary": "Article URL: https://darklight1.substack.com/p/stop-taking-ai-ceos-at-face-value\nComments URL: https://news.ycombinator.com/item?id=51105541\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "darklight1",
+      "language": null
+    }
+  },
+  {
+    "id": "54150943-d7d3-487c-89fb-fecadb749d2b",
+    "title": "Abliteration AI",
+    "source_url": "https://abliteration.ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:12:59.659850+00:00",
+    "analyzed_at": "2026-12-29T16:12:59.659850+00:00",
+    "summary": "Article URL: https://abliteration.ai/\nComments URL: https://news.ycombinator.com/item?id=51105464\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "moloch",
+      "language": null
+    }
+  },
+  {
+    "id": "7ae43158-fa20-4b96-b38a-d45dee3f1f07",
+    "title": "Autobahn – local AI workstation and personal assistant",
+    "source_url": "https://github.com/tebjan/autobahn",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:00.902768+00:00",
+    "analyzed_at": "2026-12-29T16:13:00.902768+00:00",
+    "summary": "Article URL: https://github.com/tebjan/autobahn\nComments URL: https://news.ycombinator.com/item?id=51105428\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "bj-rn",
+      "language": null
+    }
+  },
+  {
+    "id": "2601e95f-4138-49b4-beff-dca0acfc45ad",
+    "title": "Obscurify AI: Anonymous, Private AI Chat with No Chat Logs",
+    "source_url": "https://obscurify.ai",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:02.333383+00:00",
+    "analyzed_at": "2026-12-29T16:13:02.333383+00:00",
+    "summary": "Article URL: https://obscurify.ai\nComments URL: https://news.ycombinator.com/item?id=51105419\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "eustoria",
+      "language": null
+    }
+  },
+  {
+    "id": "31c4a792-8150-4727-b09e-114107ac0c3a",
+    "title": "TopologicPy: AI-Powered Spatial Modelling and Analysis Software and Library",
+    "source_url": "https://github.com/wassimj/TopologicPy",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:03.831154+00:00",
+    "analyzed_at": "2026-12-29T16:13:03.831154+00:00",
+    "summary": "Article URL: https://github.com/wassimj/TopologicPy\nComments URL: https://news.ycombinator.com/item?id=51105369\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "theanonymousone",
+      "language": null
+    }
+  },
+  {
+    "id": "986cf064-8977-435c-8277-64e904dcb0be",
+    "title": "Software, Mathematics, and AI",
+    "source_url": "https://qed55.pages.dev/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:05.081476+00:00",
+    "analyzed_at": "2026-12-29T16:13:05.081476+00:00",
+    "summary": "Article URL: https://qed55.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=51105359\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "proofcarpenter",
+      "language": null
+    }
+  },
+  {
+    "id": "a11e4b9b-6a37-46ce-9cce-5120158d91cb",
+    "title": "Ask HN: Do you feel confident shipping AI coded features without reviewing it?",
+    "source_url": "https://news.ycombinator.com/item?id=51105312",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:06.331496+00:00",
+    "analyzed_at": "2026-12-29T16:13:06.331496+00:00",
+    "summary": "Seems to me the companies are pursuing a way to blindly ship features from software factories without looking at the code.They are arguing we should stop looking at the code the same way we stopped wr",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "adnanh",
+      "language": null
+    }
+  },
+  {
+    "id": "ed0d060c-6300-4177-af67-ac156bc0d6ea",
+    "title": "Why is buying data still so hard? (Your AI needs data you don't have)",
+    "source_url": "https://gradientflow.substack.com/p/what-data-is-your-ai-missing",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:07.582876+00:00",
+    "analyzed_at": "2026-12-29T16:13:07.582876+00:00",
+    "summary": "Article URL: https://gradientflow.substack.com/p/what-data-is-your-ai-missing\nComments URL: https://news.ycombinator.com/item?id=51105266\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "datascientist",
+      "language": null
+    }
+  },
+  {
+    "id": "bd98990f-6fad-4d86-9257-9e1d69656c27",
+    "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+    "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:08.851388+00:00",
+    "analyzed_at": "2026-12-29T16:13:08.851388+00:00",
+    "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns\nComments URL: https://news.ycombinator.com/item?id=51105162\nPoints: 2\n#",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "toomuchtodo",
+      "language": null
+    }
+  },
+  {
+    "id": "9a93332f-4d2c-4814-aaa3-674510e4ddc1",
+    "title": "Zero-Trust Memory for AI Agents",
+    "source_url": "https://waryengine.com/notes/zero-trust-memory/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:10.102198+00:00",
+    "analyzed_at": "2026-12-29T16:13:10.102198+00:00",
+    "summary": "Article URL: https://waryengine.com/notes/zero-trust-memory/\nComments URL: https://news.ycombinator.com/item?id=51105081\nPoints: 4\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "emergencemonkey",
+      "language": null
+    }
+  },
+  {
+    "id": "e494c31e-d909-42f2-971d-fb1ed1d1701e",
+    "title": "The Psychology of Waiting for AI Results",
+    "source_url": "https://kosuke.ai/blog/psychology-of-waiting-for-ai-results",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:11.352937+00:00",
+    "analyzed_at": "2026-12-29T16:13:11.352937+00:00",
+    "summary": "Article URL: https://kosuke.ai/blog/psychology-of-waiting-for-ai-results\nComments URL: https://news.ycombinator.com/item?id=51105070\nPoints: 3\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "lucascannapieco",
+      "language": null
+    }
+  },
+  {
+    "id": "22a18ffa-2503-4a98-bd74-5c147fb1c74e",
+    "title": "Show HN: Policy Feed – Zero-JS, zero-AI CPSC/FDA recall screener (7,477 recalls)",
+    "source_url": "https://policyfeed.dev/check",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:12.603435+00:00",
+    "analyzed_at": "2026-12-29T16:13:12.603435+00:00",
+    "summary": "Article URL: https://policyfeed.dev/check\nComments URL: https://news.ycombinator.com/item?id=51105051\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "tinylaunchpadla",
+      "language": null
+    }
+  },
+  {
+    "id": "223bf526-12d8-479d-8e3e-3df42fac64e6",
+    "title": "Show HN: Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
+    "source_url": "https://agentnativeregistry.com/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:13.831475+00:00",
+    "analyzed_at": "2026-12-29T16:13:13.831475+00:00",
+    "summary": "Article URL: https://agentnativeregistry.com/\nComments URL: https://news.ycombinator.com/item?id=51105024\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "ghkensington",
+      "language": null
+    }
+  },
+  {
+    "id": "8b6dffbe-09b2-46b3-b0e0-57c5823df4e5",
+    "title": "Three Levels of AI Independene",
+    "source_url": "https://optimizedbyotto.com/post/three-levels-of-ai-independence/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:15.080327+00:00",
+    "analyzed_at": "2026-12-29T16:13:15.080327+00:00",
+    "summary": "Article URL: https://optimizedbyotto.com/post/three-levels-of-ai-independence/\nComments URL: https://news.ycombinator.com/item?id=51104897\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "jruohonen",
+      "language": null
+    }
+  },
+  {
+    "id": "c5f20004-fb2d-4e3c-a15d-d887fb646850",
+    "title": "Show HN: GridCheck – Test AI models on power grid and circuit design tasks",
+    "source_url": "https://gridcheck.ai/#try",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:16.322866+00:00",
+    "analyzed_at": "2026-12-29T16:13:16.322866+00:00",
+    "summary": "Article URL: https://gridcheck.ai/#try\nComments URL: https://news.ycombinator.com/item?id=51104812\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "eangele92",
+      "language": null
+    }
+  },
+  {
+    "id": "24f6dccb-1445-4fdc-ad24-4651e0dc4e0c",
+    "title": "Ohio State's Risky Bet on an 'AI-First' Education",
+    "source_url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+    "source": "hacker_news",
+    "collected_at": "2026-12-29T16:13:17.566656+00:00",
+    "analyzed_at": "2026-12-29T16:13:17.566656+00:00",
+    "summary": "Article URL: https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22\nComments URL: https://news.ycombinator.com/item?id=51104807\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Michelangelo11",
+      "language": null
+    }
+  }
+]

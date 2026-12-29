@@ -1,0 +1,102 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-29T16:12:09.728765+00:00",
+  "items": [
+    {
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "stars": 1973,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron",
+        "google-flow",
+        "image-generation",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "rest-api",
+        "veo",
+        "video-generation",
+        "windows"
+      ]
+    },
+    {
+      "name": "AliSharjeell/BUADive",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "stars": 891,
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "computer-vision",
+        "desktop-automation",
+        "local-first",
+        "rust",
+        "speech-recognition",
+        "ui-automation",
+        "voice-control",
+        "windows"
+      ]
+    },
+    {
+      "name": "EddizEge/nobody",
+      "url": "https://github.com/EddizEge/nobody",
+      "summary": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "stars": 828,
+      "language": "TypeScript",
+      "topics": [
+        "claude",
+        "creative-coding",
+        "digital-human",
+        "hair-rendering",
+        "physics-simulation",
+        "procedural-generation",
+        "simulation",
+        "single-file",
+        "skin-rendering",
+        "soft-body",
+        "typescript",
+        "web-audio",
+        "webgpu",
+        "wgsl"
+      ]
+    },
+    {
+      "name": "realMatthewhsu/folkbench-mcp",
+      "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+      "summary": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜",
+      "stars": 747,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-api",
+        "api-pricing",
+        "api-relay",
+        "claude-api",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "leaderboard",
+        "llm-api",
+        "llm-pricing",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "model-context-protocol",
+        "openai-api",
+        "price-comparison",
+        "vscode",
+        "zhongzhuan"
+      ]
+    }
+  ]
+}

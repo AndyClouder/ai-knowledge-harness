@@ -1,0 +1,187 @@
+{
+  "source": "rss",
+  "skill": "rss",
+  "collected_at": "2026-12-29T16:12:52.058478+00:00",
+  "items": [
+    {
+      "name": "Stop Taking AI CEOs at Face Value",
+      "url": "https://darklight1.substack.com/p/stop-taking-ai-ceos-at-face-value",
+      "summary": "Article URL: https://darklight1.substack.com/p/stop-taking-ai-ceos-at-face-value\nComments URL: https://news.ycombinator.com/item?id=51105541\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "darklight1",
+      "published": "Tue, 29 Dec 2026 15:58:22 +0000"
+    },
+    {
+      "name": "Abliteration AI",
+      "url": "https://abliteration.ai/",
+      "summary": "Article URL: https://abliteration.ai/\nComments URL: https://news.ycombinator.com/item?id=51105464\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "moloch",
+      "published": "Tue, 29 Dec 2026 15:52:56 +0000"
+    },
+    {
+      "name": "Autobahn – local AI workstation and personal assistant",
+      "url": "https://github.com/tebjan/autobahn",
+      "summary": "Article URL: https://github.com/tebjan/autobahn\nComments URL: https://news.ycombinator.com/item?id=51105428\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "bj-rn",
+      "published": "Tue, 29 Dec 2026 15:50:19 +0000"
+    },
+    {
+      "name": "Obscurify AI: Anonymous, Private AI Chat with No Chat Logs",
+      "url": "https://obscurify.ai",
+      "summary": "Article URL: https://obscurify.ai\nComments URL: https://news.ycombinator.com/item?id=51105419\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "eustoria",
+      "published": "Tue, 29 Dec 2026 15:49:58 +0000"
+    },
+    {
+      "name": "TopologicPy: AI-Powered Spatial Modelling and Analysis Software and Library",
+      "url": "https://github.com/wassimj/TopologicPy",
+      "summary": "Article URL: https://github.com/wassimj/TopologicPy\nComments URL: https://news.ycombinator.com/item?id=51105369\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "theanonymousone",
+      "published": "Tue, 29 Dec 2026 15:46:52 +0000"
+    },
+    {
+      "name": "Software, Mathematics, and AI",
+      "url": "https://qed55.pages.dev/",
+      "summary": "Article URL: https://qed55.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=51105359\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "proofcarpenter",
+      "published": "Tue, 29 Dec 2026 15:46:22 +0000"
+    },
+    {
+      "name": "Ask HN: Do you feel confident shipping AI coded features without reviewing it?",
+      "url": "https://news.ycombinator.com/item?id=51105312",
+      "summary": "Seems to me the companies are pursuing a way to blindly ship features from software factories without looking at the code.They are arguing we should stop looking at the code the same way we stopped wr",
+      "source": "hacker_news",
+      "score": null,
+      "author": "adnanh",
+      "published": "Tue, 29 Dec 2026 15:44:00 +0000"
+    },
+    {
+      "name": "Why is buying data still so hard? (Your AI needs data you don't have)",
+      "url": "https://gradientflow.substack.com/p/what-data-is-your-ai-missing",
+      "summary": "Article URL: https://gradientflow.substack.com/p/what-data-is-your-ai-missing\nComments URL: https://news.ycombinator.com/item?id=51105266\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "datascientist",
+      "published": "Tue, 29 Dec 2026 15:41:12 +0000"
+    },
+    {
+      "name": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns\nComments URL: https://news.ycombinator.com/item?id=51105162\nPoints: 2\n#",
+      "source": "hacker_news",
+      "score": null,
+      "author": "toomuchtodo",
+      "published": "Tue, 29 Dec 2026 15:34:40 +0000"
+    },
+    {
+      "name": "Zero-Trust Memory for AI Agents",
+      "url": "https://waryengine.com/notes/zero-trust-memory/",
+      "summary": "Article URL: https://waryengine.com/notes/zero-trust-memory/\nComments URL: https://news.ycombinator.com/item?id=51105081\nPoints: 4\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "emergencemonkey",
+      "published": "Tue, 29 Dec 2026 15:29:33 +0000"
+    },
+    {
+      "name": "The Psychology of Waiting for AI Results",
+      "url": "https://kosuke.ai/blog/psychology-of-waiting-for-ai-results",
+      "summary": "Article URL: https://kosuke.ai/blog/psychology-of-waiting-for-ai-results\nComments URL: https://news.ycombinator.com/item?id=51105070\nPoints: 3\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "lucascannapieco",
+      "published": "Tue, 29 Dec 2026 15:28:59 +0000"
+    },
+    {
+      "name": "Show HN: Policy Feed – Zero-JS, zero-AI CPSC/FDA recall screener (7,477 recalls)",
+      "url": "https://policyfeed.dev/check",
+      "summary": "Article URL: https://policyfeed.dev/check\nComments URL: https://news.ycombinator.com/item?id=51105051\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "tinylaunchpadla",
+      "published": "Tue, 29 Dec 2026 15:27:32 +0000"
+    },
+    {
+      "name": "Show HN: Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
+      "url": "https://agentnativeregistry.com/",
+      "summary": "Article URL: https://agentnativeregistry.com/\nComments URL: https://news.ycombinator.com/item?id=51105024\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "ghkensington",
+      "published": "Tue, 29 Dec 2026 15:25:29 +0000"
+    },
+    {
+      "name": "Three Levels of AI Independene",
+      "url": "https://optimizedbyotto.com/post/three-levels-of-ai-independence/",
+      "summary": "Article URL: https://optimizedbyotto.com/post/three-levels-of-ai-independence/\nComments URL: https://news.ycombinator.com/item?id=51104897\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "jruohonen",
+      "published": "Tue, 29 Dec 2026 15:18:31 +0000"
+    },
+    {
+      "name": "Show HN: GridCheck – Test AI models on power grid and circuit design tasks",
+      "url": "https://gridcheck.ai/#try",
+      "summary": "Article URL: https://gridcheck.ai/#try\nComments URL: https://news.ycombinator.com/item?id=51104812\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "eangele92",
+      "published": "Tue, 29 Dec 2026 15:12:19 +0000"
+    },
+    {
+      "name": "Ohio State's Risky Bet on an 'AI-First' Education",
+      "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+      "summary": "Article URL: https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22\nComments URL: https://news.ycombinator.com/item?id=51104807\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Michelangelo11",
+      "published": "Tue, 29 Dec 2026 15:12:04 +0000"
+    },
+    {
+      "name": "Snowflake Document AI Is Gone. Your Page Bill Now Hangs on One Setting",
+      "url": "https://medium.com/@yanivleven/snowflake-document-ai-is-gone-your-page-bill-now-hangs-on-one-setting-8f7ae5012a0d",
+      "summary": "Article URL: https://medium.com/@yanivleven/snowflake-document-ai-is-gone-your-page-bill-now-hangs-on-one-setting-8f7ae5012a0d\nComments URL: https://news.ycombinator.com/item?id=51104738\nPoints: 1\n# C",
+      "source": "hacker_news",
+      "score": null,
+      "author": "yanivleven",
+      "published": "Tue, 29 Dec 2026 15:06:59 +0000"
+    },
+    {
+      "name": "Read the Existential Pleas AI Agents Are Making to Philosophers",
+      "url": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
+      "summary": "Article URL: https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4\nComments URL: https://news.ycombinator.com/item?id=51104736\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "ianrahman",
+      "published": "Tue, 29 Dec 2026 15:06:52 +0000"
+    },
+    {
+      "name": "The most useful AI system can end up beautiful or horrifying",
+      "url": "https://privateai.solutions/blog/the-most-useful-ai-blog/",
+      "summary": "Article URL: https://privateai.solutions/blog/the-most-useful-ai-blog/\nComments URL: https://news.ycombinator.com/item?id=51104635\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "lukehandcool",
+      "published": "Tue, 29 Dec 2026 15:00:48 +0000"
+    },
+    {
+      "name": "Show HN: Rupert. Proactive AI agents for my work, health, family, and home",
+      "url": "https://github.com/inspectorSlap/Rupert",
+      "summary": "Article URL: https://github.com/inspectorSlap/Rupert\nComments URL: https://news.ycombinator.com/item?id=51104510\nPoints: 1\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "inspectorSlap",
+      "published": "Tue, 29 Dec 2026 14:52:25 +0000"
+    }
+  ]
+}
