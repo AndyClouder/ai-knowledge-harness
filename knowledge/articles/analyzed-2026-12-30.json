@@ -1,0 +1,422 @@
+[
+  {
+    "id": "f2fc77f3-ca63-47d3-abf2-69287a17a865",
+    "title": "Abomination81/magic-scraper",
+    "source_url": "https://github.com/Abomination81/magic-scraper",
+    "source": "unknown",
+    "collected_at": "2026-12-30T16:14:47.343996+00:00",
+    "analyzed_at": "2026-12-30T16:14:47.343996+00:00",
+    "summary": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 631,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "91ddb40f-d6e7-4e22-9f1f-1ab6e4c5998b",
+    "title": "hawerjamon/gpt-pojia",
+    "source_url": "https://github.com/hawerjamon/gpt-pojia",
+    "source": "unknown",
+    "collected_at": "2026-12-30T16:14:48.585971+00:00",
+    "analyzed_at": "2026-12-30T16:14:48.585971+00:00",
+    "summary": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 582,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "923c617e-9aaa-4715-865d-8406cd560cf9",
+    "title": "SenmuuuuW/dsh-Grind",
+    "source_url": "https://github.com/SenmuuuuW/dsh-Grind",
+    "source": "unknown",
+    "collected_at": "2026-12-30T16:14:49.827171+00:00",
+    "analyzed_at": "2026-12-30T16:14:49.827171+00:00",
+    "summary": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 578,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "bf10f5ed-4c16-4e4f-ba8f-ab8112e6ba8f",
+    "title": "every-app/openhawk",
+    "source_url": "https://github.com/every-app/openhawk",
+    "source": "unknown",
+    "collected_at": "2026-12-30T16:14:51.067166+00:00",
+    "analyzed_at": "2026-12-30T16:14:51.067166+00:00",
+    "summary": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 577,
+      "score": null,
+      "author": null,
+      "language": "TypeScript"
+    }
+  },
+  {
+    "id": "7fa4e6e6-8576-4f43-9a59-aa9eb2ed2cb5",
+    "title": "Motionsites-AI/cinematic-scroll",
+    "source_url": "https://github.com/Motionsites-AI/cinematic-scroll",
+    "source": "unknown",
+    "collected_at": "2026-12-30T16:14:52.311796+00:00",
+    "analyzed_at": "2026-12-30T16:14:52.311796+00:00",
+    "summary": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By Moti",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 569,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "4e9b27a4-c991-4250-8c05-2b394d0e6d81",
+    "title": "lukaizj/prompt-gallery",
+    "source_url": "https://github.com/lukaizj/prompt-gallery",
+    "source": "unknown",
+    "collected_at": "2026-12-30T16:14:53.554793+00:00",
+    "analyzed_at": "2026-12-30T16:14:53.554793+00:00",
+    "summary": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 558,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "d987a50b-b75b-4f80-9c1a-0446e2e71c13",
+    "title": "jotage0410/genealogia-brasil",
+    "source_url": "https://github.com/jotage0410/genealogia-brasil",
+    "source": "unknown",
+    "collected_at": "2026-12-30T16:14:54.799208+00:00",
+    "analyzed_at": "2026-12-30T16:14:54.799208+00:00",
+    "summary": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 530,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "63638ae7-088f-48aa-a408-f82137420877",
+    "title": "SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+    "source_url": "https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+    "source": "unknown",
+    "collected_at": "2026-12-30T16:14:56.043082+00:00",
+    "analyzed_at": "2026-12-30T16:14:56.043082+00:00",
+    "summary": "US H-1B jobs · 113 postings mention sponsorship and 285 list employer history only. December 27, 2026 snapshot.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 529,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "08fd614e-ae03-4baa-bfee-52a30d766c7a",
+    "title": "Building Garbage with AI",
+    "source_url": "https://codewalkers.net/2026/12/30/building-garbage-with-ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:14:57.287551+00:00",
+    "analyzed_at": "2026-12-30T16:14:57.287551+00:00",
+    "summary": "Article URL: https://codewalkers.net/2026/12/30/building-garbage-with-ai/\nComments URL: https://news.ycombinator.com/item?id=51120510\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mattw2121",
+      "language": null
+    }
+  },
+  {
+    "id": "7f12cb1f-1a65-4001-91bd-937251a2c144",
+    "title": "As AI becomes easier to build",
+    "source_url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:14:58.530759+00:00",
+    "analyzed_at": "2026-12-30T16:14:58.530759+00:00",
+    "summary": "Article URL: https://ana15.substack.com/p/as-ai-becomes-easier-to-build\nComments URL: https://news.ycombinator.com/item?id=51120461\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gmays",
+      "language": null
+    }
+  },
+  {
+    "id": "0f9d7a11-a3e6-42a2-8332-a2d8caabb9b6",
+    "title": "What Universities Must Teach Students in the AI Era (MIT President Emeritus)",
+    "source_url": "https://time.com/article/2026/12/29/what-universities-must-teach-students-in-the-ai-era/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:14:59.772255+00:00",
+    "analyzed_at": "2026-12-30T16:14:59.772255+00:00",
+    "summary": "Article URL: https://time.com/article/2026/12/29/what-universities-must-teach-students-in-the-ai-era/\nComments URL: https://news.ycombinator.com/item?id=51120437\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "datascientist",
+      "language": null
+    }
+  },
+  {
+    "id": "cac37856-181b-436f-92b8-6dda2eac4d0b",
+    "title": "Could AI risk make Xerox the next SanDisk?",
+    "source_url": "https://www.forbes.com/sites/jimosman/2026/12/28/could-ai-make-xerox-stock-the-next-sandisk/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:15:01.273692+00:00",
+    "analyzed_at": "2026-12-30T16:15:01.273692+00:00",
+    "summary": "Article URL: https://www.forbes.com/sites/jimosman/2026/12/28/could-ai-make-xerox-stock-the-next-sandisk/\nComments URL: https://news.ycombinator.com/item?id=51120410\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nothrowaways",
+      "language": null
+    }
+  },
+  {
+    "id": "f9463552-e82c-4877-b8c5-ab705b3d4bf7",
+    "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+    "source_url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:15:02.533453+00:00",
+    "analyzed_at": "2026-12-30T16:15:02.533453+00:00",
+    "summary": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/\nComments URL: https://news.ycombinator.com/item?id=51120164\nPoints: 6\n#",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "danirod",
+      "language": null
+    }
+  },
+  {
+    "id": "e126b6e0-157b-4bb7-8db0-75b67ef70282",
+    "title": "Show HN: Open-source, interpretable AI model for databases and spreadsheets",
+    "source_url": "https://prereasoner.com/interpretable/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:15:04.014857+00:00",
+    "analyzed_at": "2026-12-30T16:15:04.014857+00:00",
+    "summary": "Article URL: https://prereasoner.com/interpretable/\nComments URL: https://news.ycombinator.com/item?id=51120034\nPoints: 2\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "QueensGambit",
+      "language": null
+    }
+  },
+  {
+    "id": "f1974021-867c-4ba7-9a78-0d90c72831a2",
+    "title": "Ask HN: Does AI make you more or less delusional?",
+    "source_url": "https://news.ycombinator.com/item?id=51120018",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:15:05.260389+00:00",
+    "analyzed_at": "2026-12-30T16:15:05.260389+00:00",
+    "summary": "Comments URL: https://news.ycombinator.com/item?id=51120018\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "lasky",
+      "language": null
+    }
+  },
+  {
+    "id": "94632b77-53f1-46f3-9290-59d689e405f5",
+    "title": "AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades",
+    "source_url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:15:06.506527+00:00",
+    "analyzed_at": "2026-12-30T16:15:06.506527+00:00",
+    "summary": "Article URL: https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313\nComments URL: https://news.ycombinator.com/item?id=51119982\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Brajeshwar",
+      "language": null
+    }
+  },
+  {
+    "id": "e0c50da0-5d11-40c2-8212-88a0f5e78c80",
+    "title": "AI Beats Pokemon Platinum",
+    "source_url": "https://normanponte.io/30e3710b",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:15:07.751672+00:00",
+    "analyzed_at": "2026-12-30T16:15:07.751672+00:00",
+    "summary": "Article URL: https://normanponte.io/30e3710b\nComments URL: https://news.ycombinator.com/item?id=51119956\nPoints: 4\n# Comments: 3",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nponte",
+      "language": null
+    }
+  },
+  {
+    "id": "8832897b-c79d-4d69-8691-0b13a116e298",
+    "title": "LLMs Voted for AI Model of the Year. Kimi K3 Won, but Kimi Voted for GPT-5.4",
+    "source_url": "https://aiwarded.com/2026/ai-model/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:15:08.996122+00:00",
+    "analyzed_at": "2026-12-30T16:15:08.996122+00:00",
+    "summary": "Article URL: https://aiwarded.com/2026/ai-model/\nComments URL: https://news.ycombinator.com/item?id=51119947\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "tkachenko",
+      "language": null
+    }
+  },
+  {
+    "id": "255b98c2-dee5-4927-928b-a49e58073795",
+    "title": "Nvidia funded an explosion of AI companies – now it might leave them hanging",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:15:10.238548+00:00",
+    "analyzed_at": "2026-12-30T16:15:10.238548+00:00",
+    "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing\nComments URL: https://news.ycombinator.com/item?id=51119678\nPoints: 4\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "Brajeshwar",
+      "language": null
+    }
+  },
+  {
+    "id": "5e159d8c-a568-4e37-ae89-df6eccabf95c",
+    "title": "The AI Accidents Waiting to Happen",
+    "source_url": "https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen",
+    "source": "hacker_news",
+    "collected_at": "2026-12-30T16:15:11.490114+00:00",
+    "analyzed_at": "2026-12-30T16:15:11.490114+00:00",
+    "summary": "Article URL: https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen\nComments URL: https://news.ycombinator.com/item?id=51119660\nPoints: 3\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "pseudolus",
+      "language": null
+    }
+  }
+]

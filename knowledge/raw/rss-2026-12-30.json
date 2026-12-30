@@ -1,0 +1,187 @@
+{
+  "source": "rss",
+  "skill": "rss",
+  "collected_at": "2026-12-30T16:14:45.730074+00:00",
+  "items": [
+    {
+      "name": "Building Garbage with AI",
+      "url": "https://codewalkers.net/2026/12/30/building-garbage-with-ai/",
+      "summary": "Article URL: https://codewalkers.net/2026/12/30/building-garbage-with-ai/\nComments URL: https://news.ycombinator.com/item?id=51120510\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "mattw2121",
+      "published": "Wed, 30 Dec 2026 16:09:52 +0000"
+    },
+    {
+      "name": "As AI becomes easier to build",
+      "url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build",
+      "summary": "Article URL: https://ana15.substack.com/p/as-ai-becomes-easier-to-build\nComments URL: https://news.ycombinator.com/item?id=51120461\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "gmays",
+      "published": "Wed, 30 Dec 2026 16:05:11 +0000"
+    },
+    {
+      "name": "What Universities Must Teach Students in the AI Era (MIT President Emeritus)",
+      "url": "https://time.com/article/2026/12/29/what-universities-must-teach-students-in-the-ai-era/",
+      "summary": "Article URL: https://time.com/article/2026/12/29/what-universities-must-teach-students-in-the-ai-era/\nComments URL: https://news.ycombinator.com/item?id=51120437\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "datascientist",
+      "published": "Wed, 30 Dec 2026 16:03:23 +0000"
+    },
+    {
+      "name": "Could AI risk make Xerox the next SanDisk?",
+      "url": "https://www.forbes.com/sites/jimosman/2026/12/28/could-ai-make-xerox-stock-the-next-sandisk/",
+      "summary": "Article URL: https://www.forbes.com/sites/jimosman/2026/12/28/could-ai-make-xerox-stock-the-next-sandisk/\nComments URL: https://news.ycombinator.com/item?id=51120410\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "nothrowaways",
+      "published": "Wed, 30 Dec 2026 16:01:27 +0000"
+    },
+    {
+      "name": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "summary": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/\nComments URL: https://news.ycombinator.com/item?id=51120164\nPoints: 6\n#",
+      "source": "hacker_news",
+      "score": null,
+      "author": "danirod",
+      "published": "Wed, 30 Dec 2026 15:42:51 +0000"
+    },
+    {
+      "name": "Show HN: Open-source, interpretable AI model for databases and spreadsheets",
+      "url": "https://prereasoner.com/interpretable/",
+      "summary": "Article URL: https://prereasoner.com/interpretable/\nComments URL: https://news.ycombinator.com/item?id=51120034\nPoints: 2\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "QueensGambit",
+      "published": "Wed, 30 Dec 2026 15:32:22 +0000"
+    },
+    {
+      "name": "Ask HN: Does AI make you more or less delusional?",
+      "url": "https://news.ycombinator.com/item?id=51120018",
+      "summary": "Comments URL: https://news.ycombinator.com/item?id=51120018\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "lasky",
+      "published": "Wed, 30 Dec 2026 15:31:03 +0000"
+    },
+    {
+      "name": "AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades",
+      "url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313",
+      "summary": "Article URL: https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313\nComments URL: https://news.ycombinator.com/item?id=51119982\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Brajeshwar",
+      "published": "Wed, 30 Dec 2026 15:28:20 +0000"
+    },
+    {
+      "name": "AI Beats Pokemon Platinum",
+      "url": "https://normanponte.io/30e3710b",
+      "summary": "Article URL: https://normanponte.io/30e3710b\nComments URL: https://news.ycombinator.com/item?id=51119956\nPoints: 4\n# Comments: 3",
+      "source": "hacker_news",
+      "score": null,
+      "author": "nponte",
+      "published": "Wed, 30 Dec 2026 15:26:31 +0000"
+    },
+    {
+      "name": "LLMs Voted for AI Model of the Year. Kimi K3 Won, but Kimi Voted for GPT-5.4",
+      "url": "https://aiwarded.com/2026/ai-model/",
+      "summary": "Article URL: https://aiwarded.com/2026/ai-model/\nComments URL: https://news.ycombinator.com/item?id=51119947\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "tkachenko",
+      "published": "Wed, 30 Dec 2026 15:25:49 +0000"
+    },
+    {
+      "name": "Nvidia funded an explosion of AI companies – now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing\nComments URL: https://news.ycombinator.com/item?id=51119678\nPoints: 4\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "Brajeshwar",
+      "published": "Wed, 30 Dec 2026 15:04:52 +0000"
+    },
+    {
+      "name": "The AI Accidents Waiting to Happen",
+      "url": "https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen",
+      "summary": "Article URL: https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen\nComments URL: https://news.ycombinator.com/item?id=51119660\nPoints: 3\n# Comments: 1",
+      "source": "hacker_news",
+      "score": null,
+      "author": "pseudolus",
+      "published": "Wed, 30 Dec 2026 15:03:47 +0000"
+    },
+    {
+      "name": "AI – Analog Intelligence",
+      "url": "https://twitter.com/Molson_Hart/status/2138270725756596444",
+      "summary": "Article URL: https://twitter.com/Molson_Hart/status/2138270725756596444\nComments URL: https://news.ycombinator.com/item?id=51119627\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "larrysalibra",
+      "published": "Wed, 30 Dec 2026 15:01:02 +0000"
+    },
+    {
+      "name": "Indian courts have more than 50M pending cases – can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
+      "summary": "Article URL: https://www.bbc.co.uk/news/articles/cj93rx4wy4dro\nComments URL: https://news.ycombinator.com/item?id=51119445\nPoints: 3\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "vinni2",
+      "published": "Wed, 30 Dec 2026 14:45:15 +0000"
+    },
+    {
+      "name": "Meta AI chief apologizes after using a slur to describe 'stupid' humans",
+      "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+      "summary": "Article URL: https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk\nComments URL: https://news.ycombinator.com/item?id=51119267\nPoints: 5\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "everybodyknows",
+      "published": "Wed, 30 Dec 2026 14:27:24 +0000"
+    },
+    {
+      "name": "FlowReplay – Record and replay AI agent tool calls",
+      "url": "https://github.com/Gonzaa21/flowreplay",
+      "summary": "Article URL: https://github.com/Gonzaa21/flowreplay\nComments URL: https://news.ycombinator.com/item?id=51119039\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "bibinetanahu",
+      "published": "Wed, 30 Dec 2026 14:06:50 +0000"
+    },
+    {
+      "name": "Show HN: AI wrote it, the checksum checked it",
+      "url": "https://github.com/richtoy/EtherLark",
+      "summary": "Article URL: https://github.com/richtoy/EtherLark\nComments URL: https://news.ycombinator.com/item?id=51119008\nPoints: 1\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "richtoy",
+      "published": "Wed, 30 Dec 2026 14:03:32 +0000"
+    },
+    {
+      "name": "Show HN: Agent Deck: control deck for AI coding agents (queue, tokens, verified)",
+      "url": "https://github.com/may215/agent-deck",
+      "summary": "Article URL: https://github.com/may215/agent-deck\nComments URL: https://news.ycombinator.com/item?id=51118998\nPoints: 2\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "meir_shamay",
+      "published": "Wed, 30 Dec 2026 14:02:37 +0000"
+    },
+    {
+      "name": "AI in Software Development: My Take on 2026",
+      "url": "https://bcat.eu/blog/ai-in-software-development-2026/",
+      "summary": "Article URL: https://bcat.eu/blog/ai-in-software-development-2026/\nComments URL: https://news.ycombinator.com/item?id=51118858\nPoints: 3\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "yutuco",
+      "published": "Wed, 30 Dec 2026 13:49:12 +0000"
+    },
+    {
+      "name": "China Is Reinventing Local AI with a 13W Chip That Packs 24GB of Memory",
+      "url": "https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator",
+      "summary": "Article URL: https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator\nComments URL: https://news.ycombinator.com/item?id=51118804\nPoints: 9\n# Comments: 0",
+      "source": "hacker_news",
+      "score": null,
+      "author": "thunderbong",
+      "published": "Wed, 30 Dec 2026 13:44:25 +0000"
+    }
+  ]
+}
