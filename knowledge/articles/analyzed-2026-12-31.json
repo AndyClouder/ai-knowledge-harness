@@ -1,0 +1,422 @@
+[
+  {
+    "id": "22c60adb-7dce-444f-907f-cd86fdf1b116",
+    "title": "DeadInternetStudios/wet-pixels",
+    "source_url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "source": "unknown",
+    "collected_at": "2026-12-31T15:58:21.974316+00:00",
+    "analyzed_at": "2026-12-31T15:58:21.974316+00:00",
+    "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 3541,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "054f223b-31c4-4ac8-86f2-c1e17d54ded3",
+    "title": "colombo-77/Trapman",
+    "source_url": "https://github.com/colombo-77/Trapman",
+    "source": "unknown",
+    "collected_at": "2026-12-31T15:58:23.219213+00:00",
+    "analyzed_at": "2026-12-31T15:58:23.219213+00:00",
+    "summary": "Endless honeypot maze for AI attack agents",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1180,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "520cae19-d6a0-477d-9ef8-8dfe60b66f97",
+    "title": "AffPapa/Kaban",
+    "source_url": "https://github.com/AffPapa/Kaban",
+    "source": "unknown",
+    "collected_at": "2026-12-31T15:58:24.476135+00:00",
+    "analyzed_at": "2026-12-31T15:58:24.476135+00:00",
+    "summary": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1018,
+      "score": null,
+      "author": null,
+      "language": "Swift"
+    }
+  },
+  {
+    "id": "ec29fbd0-b965-41b2-afa4-7b303763ad9b",
+    "title": "xraymemory/shrooms.md",
+    "source_url": "https://github.com/xraymemory/shrooms.md",
+    "source": "unknown",
+    "collected_at": "2026-12-31T15:58:25.724575+00:00",
+    "analyzed_at": "2026-12-31T15:58:25.724575+00:00",
+    "summary": "LOG IN, TURN ON, FREAK OUT",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 961,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "b0cf5527-87d7-461b-9724-b089653383b2",
+    "title": "kevinzhow/mili-tts",
+    "source_url": "https://github.com/kevinzhow/mili-tts",
+    "source": "unknown",
+    "collected_at": "2026-12-31T15:58:26.980112+00:00",
+    "analyzed_at": "2026-12-31T15:58:26.980112+00:00",
+    "summary": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 681,
+      "score": null,
+      "author": null,
+      "language": "Python"
+    }
+  },
+  {
+    "id": "a2927670-2841-41db-ad50-3b741bfceec5",
+    "title": "kolbicz/Cyanide-terminus",
+    "source_url": "https://github.com/kolbicz/Cyanide-terminus",
+    "source": "unknown",
+    "collected_at": "2026-12-31T15:58:28.208341+00:00",
+    "analyzed_at": "2026-12-31T15:58:28.208341+00:00",
+    "summary": "Cyanide 2.0, powered by Terminus. An open-source tweak runner and system customization toolkit for iOS 27.0-27.2.1, featuring SpringBoard tweaks, theming and advanced system utilities without requirin",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 649,
+      "score": null,
+      "author": null,
+      "language": "Objective-C"
+    }
+  },
+  {
+    "id": "1863fbc6-dc4d-4ca6-9940-6a5b2bd4dd6e",
+    "title": "Highlights from our AI advent calendar for 2026",
+    "source_url": "https://quesma.com/blog/ai-advent-2026/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:29.434980+00:00",
+    "analyzed_at": "2026-12-31T15:58:29.434980+00:00",
+    "summary": "Article URL: https://quesma.com/blog/ai-advent-2026/\nComments URL: https://news.ycombinator.com/item?id=51134346\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "stared",
+      "language": null
+    }
+  },
+  {
+    "id": "291c59fd-0e63-48aa-876f-46a990505614",
+    "title": "The Joy of Programming after a year of AI-first development",
+    "source_url": "https://www.thedatadiary.net/posts/2026-12-31-a-reflection-on-ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:30.662184+00:00",
+    "analyzed_at": "2026-12-31T15:58:30.662184+00:00",
+    "summary": "Article URL: https://www.thedatadiary.net/posts/2026-12-31-a-reflection-on-ai/\nComments URL: https://news.ycombinator.com/item?id=51134218\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "markjrieke",
+      "language": null
+    }
+  },
+  {
+    "id": "01e53ce4-0ca4-4426-b1d1-b63b31a9d7e3",
+    "title": "AI doesn't seem to have lifted productivity",
+    "source_url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:31.887071+00:00",
+    "analyzed_at": "2026-12-31T15:58:31.887071+00:00",
+    "summary": "Article URL: https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity\nComments URL: https://news.ycombinator.com/item?id=51134209\nPoints: 2\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "olalonde",
+      "language": null
+    }
+  },
+  {
+    "id": "dbdaa301-8f0a-40d7-a630-4cb35580a311",
+    "title": "Are you an AI Engineer or do you just use AI?",
+    "source_url": "https://parakly.com",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:33.144662+00:00",
+    "analyzed_at": "2026-12-31T15:58:33.144662+00:00",
+    "summary": "Article URL: https://parakly.com\nComments URL: https://news.ycombinator.com/item?id=51133995\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "tushpingle",
+      "language": null
+    }
+  },
+  {
+    "id": "7b4b7e52-409f-4144-9477-5aef1fbdd480",
+    "title": "How should a 10-year-old who loves programming use AI?",
+    "source_url": "https://github.com/frogleon48-max/frog",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:34.400219+00:00",
+    "analyzed_at": "2026-12-31T15:58:34.400219+00:00",
+    "summary": "Article URL: https://github.com/frogleon48-max/frog\nComments URL: https://news.ycombinator.com/item?id=51133900\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "maol0305",
+      "language": null
+    }
+  },
+  {
+    "id": "c08cdd48-278d-4cf7-a399-251f9e1a8bd2",
+    "title": "120 Days of Slop: AI Usage in the Irish Times",
+    "source_url": "https://heavey.dev/2026/12/31/irish-times-2026/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:35.658922+00:00",
+    "analyzed_at": "2026-12-31T15:58:35.658922+00:00",
+    "summary": "Article URL: https://heavey.dev/2026/12/31/irish-times-2026/\nComments URL: https://news.ycombinator.com/item?id=51133820\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "mutant_self",
+      "language": null
+    }
+  },
+  {
+    "id": "af3d32b5-3c16-4022-a6ed-a7a01f02bf94",
+    "title": "Could Chinese IP theft destroy the US AI lead?",
+    "source_url": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:36.936711+00:00",
+    "analyzed_at": "2026-12-31T15:58:36.936711+00:00",
+    "summary": "Article URL: https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the\nComments URL: https://news.ycombinator.com/item?id=51133802\nPoints: 2\n# Comments: 2",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "saltysalt",
+      "language": null
+    }
+  },
+  {
+    "id": "a7fe97e6-7ad8-4312-964e-38c64551db6b",
+    "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+    "source_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:38.166853+00:00",
+    "analyzed_at": "2026-12-31T15:58:38.166853+00:00",
+    "summary": "Article URL: https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/\nComments URL: https://news.ycombinator.com/item?id=51133798\nPoints: 6\n# Co",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "lokicik",
+      "language": null
+    }
+  },
+  {
+    "id": "4c22f42d-d0f8-44d7-b58c-85c85abfe4a6",
+    "title": "The year that AI broke mathematics",
+    "source_url": "https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:39.397858+00:00",
+    "analyzed_at": "2026-12-31T15:58:39.397858+00:00",
+    "summary": "Article URL: https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics/\nComments URL: https://news.ycombinator.com/item?id=51133745\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "sonabinu",
+      "language": null
+    }
+  },
+  {
+    "id": "13eca214-dcbc-472b-9796-13eacdf750eb",
+    "title": "URLdn – A URL shortener with a built-in AI analyst",
+    "source_url": "https://urldn.com",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:40.628093+00:00",
+    "analyzed_at": "2026-12-31T15:58:40.628093+00:00",
+    "summary": "Article URL: https://urldn.com\nComments URL: https://news.ycombinator.com/item?id=51133659\nPoints: 5\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "assmira",
+      "language": null
+    }
+  },
+  {
+    "id": "459569bb-1612-4677-b230-4e41a6221373",
+    "title": "Them AI: The first network of autonomous agents for people and business",
+    "source_url": "https://usethem.ai/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:41.873498+00:00",
+    "analyzed_at": "2026-12-31T15:58:41.873498+00:00",
+    "summary": "Article URL: https://usethem.ai/\nComments URL: https://news.ycombinator.com/item?id=51133447\nPoints: 4\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "babbzzz",
+      "language": null
+    }
+  },
+  {
+    "id": "370f420f-aa4a-45cb-8c45-52b259d4ec2c",
+    "title": "AI is good at math. Can it teach it, too?",
+    "source_url": "https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:43.101294+00:00",
+    "analyzed_at": "2026-12-31T15:58:43.101294+00:00",
+    "summary": "Article URL: https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass/\nComments URL: https://news.ycombinator.com/item?id=51133223\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "apress",
+      "language": null
+    }
+  },
+  {
+    "id": "fe3359d7-e05c-4fb7-8d46-1d8c68c79f70",
+    "title": "Will AI Murder Us All?",
+    "source_url": "https://newpolity.com/blog/will-ai-murder-us-all",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:44.330398+00:00",
+    "analyzed_at": "2026-12-31T15:58:44.330398+00:00",
+    "summary": "Article URL: https://newpolity.com/blog/will-ai-murder-us-all\nComments URL: https://news.ycombinator.com/item?id=51133047\nPoints: 5\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "danielam",
+      "language": null
+    }
+  },
+  {
+    "id": "acf27bda-6354-43a3-aa66-c7250b2316b7",
+    "title": "Binary Mind: What happens when superhuman AI becomes free or is fenced off first",
+    "source_url": "https://readbinarymind.com/",
+    "source": "hacker_news",
+    "collected_at": "2026-12-31T15:58:45.561339+00:00",
+    "analyzed_at": "2026-12-31T15:58:45.561339+00:00",
+    "summary": "Article URL: https://readbinarymind.com/\nComments URL: https://news.ycombinator.com/item?id=51132893\nPoints: 2\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nakamolto",
+      "language": null
+    }
+  }
+]

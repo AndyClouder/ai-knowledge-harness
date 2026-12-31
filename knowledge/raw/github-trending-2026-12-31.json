@@ -1,0 +1,108 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-31T15:57:41.517607+00:00",
+  "items": [
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "stars": 3541,
+      "language": "Python",
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art",
+        "game-development",
+        "gamedev",
+        "godot",
+        "godot4",
+        "normal-mapping",
+        "pillow",
+        "pixel-art",
+        "python",
+        "sprite-animation",
+        "sprite-sheet",
+        "sprites",
+        "weather-effects"
+      ]
+    },
+    {
+      "name": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "summary": "Endless honeypot maze for AI attack agents",
+      "stars": 1180,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs",
+        "tarpit",
+        "threat-intelligence"
+      ]
+    },
+    {
+      "name": "AffPapa/Kaban",
+      "url": "https://github.com/AffPapa/Kaban",
+      "summary": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+      "stars": 1018,
+      "language": "Swift",
+      "topics": [
+        "appkit",
+        "apple-silicon",
+        "browser",
+        "browser-profiles",
+        "imap",
+        "macos",
+        "notes",
+        "privacy",
+        "productivity",
+        "proxy",
+        "spreadsheets",
+        "swift",
+        "swiftui",
+        "webkit"
+      ]
+    },
+    {
+      "name": "xraymemory/shrooms.md",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "summary": "LOG IN, TURN ON, FREAK OUT",
+      "stars": 961,
+      "language": null,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "prompts",
+        "soul-md"
+      ]
+    },
+    {
+      "name": "kevinzhow/mili-tts",
+      "url": "https://github.com/kevinzhow/mili-tts",
+      "summary": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
+      "stars": 681,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "kolbicz/Cyanide-terminus",
+      "url": "https://github.com/kolbicz/Cyanide-terminus",
+      "summary": "Cyanide 2.0, powered by Terminus. An open-source tweak runner and system customization toolkit for iOS 27.0-27.2.1, featuring SpringBoard tweaks, theming and advanced system utilities without requirin",
+      "stars": 649,
+      "language": "Objective-C",
+      "topics": []
+    }
+  ]
+}
