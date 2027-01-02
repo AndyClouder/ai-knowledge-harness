@@ -1,0 +1,422 @@
+[
+  {
+    "id": "8c4fed51-e3c6-413f-82a7-63e0ff2395ba",
+    "title": "chayanforyou/OpenScanner",
+    "source_url": "https://github.com/chayanforyou/OpenScanner",
+    "source": "unknown",
+    "collected_at": "2027-01-02T15:03:21.679850+00:00",
+    "analyzed_at": "2027-01-02T15:03:21.679850+00:00",
+    "summary": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1650,
+      "score": null,
+      "author": null,
+      "language": "Kotlin"
+    }
+  },
+  {
+    "id": "bbce7514-79a2-46c7-aa6b-188b40033ba6",
+    "title": "koalabrezo/ValEngine",
+    "source_url": "https://github.com/koalabrezo/ValEngine",
+    "source": "unknown",
+    "collected_at": "2027-01-02T15:03:22.928967+00:00",
+    "analyzed_at": "2027-01-02T15:03:22.928967+00:00",
+    "summary": "Free, open-source, fan-made VALORANT trainer with its own engine.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1253,
+      "score": null,
+      "author": null,
+      "language": "C++"
+    }
+  },
+  {
+    "id": "70f58822-bcf2-43ea-a197-6af7658ace72",
+    "title": "adramelech-labs/not-just-x",
+    "source_url": "https://github.com/adramelech-labs/not-just-x",
+    "source": "unknown",
+    "collected_at": "2027-01-02T15:03:24.412028+00:00",
+    "analyzed_at": "2027-01-02T15:03:24.412028+00:00",
+    "summary": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 1213,
+      "score": null,
+      "author": null,
+      "language": "JavaScript"
+    }
+  },
+  {
+    "id": "f3c1d209-4dfc-4916-8096-85a61365e4dc",
+    "title": "luisMDev/game-mechanics-skill",
+    "source_url": "https://github.com/luisMDev/game-mechanics-skill",
+    "source": "unknown",
+    "collected_at": "2027-01-02T15:03:25.666631+00:00",
+    "analyzed_at": "2027-01-02T15:03:25.666631+00:00",
+    "summary": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 700,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "10f90897-f216-4c75-a15d-e9a9ba135cf0",
+    "title": "traefik49/rustcht",
+    "source_url": "https://github.com/traefik49/rustcht",
+    "source": "unknown",
+    "collected_at": "2027-01-02T15:03:26.917505+00:00",
+    "analyzed_at": "2027-01-02T15:03:26.917505+00:00",
+    "summary": "Free RUST PC ESP, Aimbot, Radar, NO Recoil & More!",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 662,
+      "score": null,
+      "author": null,
+      "language": "CSS"
+    }
+  },
+  {
+    "id": "3a58fd31-34c6-4ac5-90ef-5a40754d3dfc",
+    "title": "DavidBellamy/claude-sift-beacon-evidence",
+    "source_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "source": "unknown",
+    "collected_at": "2027-01-02T15:03:28.169652+00:00",
+    "analyzed_at": "2027-01-02T15:03:28.169652+00:00",
+    "summary": "",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": 651,
+      "score": null,
+      "author": null,
+      "language": null
+    }
+  },
+  {
+    "id": "e20ce648-9edc-4e4f-83dc-3a4bf674ef10",
+    "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+    "source_url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:29.420177+00:00",
+    "analyzed_at": "2027-01-02T15:03:29.420177+00:00",
+    "summary": "Article URL: https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231\nComments URL: https://news.ycombinator.com/item?id=51160638\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "samber",
+      "language": null
+    }
+  },
+  {
+    "id": "143b3a08-f9ac-4867-a064-388f3e4d394c",
+    "title": "Post-mortem: our AI red-team test and the 1 January 2027 supply-chain incident",
+    "source_url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:30.667354+00:00",
+    "analyzed_at": "2027-01-02T15:03:30.667354+00:00",
+    "summary": "Article URL: https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident\nComments URL: https://news.ycombinator.com/item?id=51160399\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "allanbreyes",
+      "language": null
+    }
+  },
+  {
+    "id": "3da77120-2a98-40fd-b5da-e29db0c4d183",
+    "title": "Your AI agent doesn't have to come from your LLM provider",
+    "source_url": "https://github.com/gihnius/sidekick",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:31.914815+00:00",
+    "analyzed_at": "2027-01-02T15:03:31.914815+00:00",
+    "summary": "Article URL: https://github.com/gihnius/sidekick\nComments URL: https://news.ycombinator.com/item?id=51160370\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "jerry_ming",
+      "language": null
+    }
+  },
+  {
+    "id": "4df96dfb-c367-4393-b0ee-739ee8f296a9",
+    "title": "Will AI Destroy Humanity? A Plain-English Answer",
+    "source_url": "https://blog.herlein.com/post/will-ai-destroy-humanity/",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:33.165773+00:00",
+    "analyzed_at": "2027-01-02T15:03:33.165773+00:00",
+    "summary": "Article URL: https://blog.herlein.com/post/will-ai-destroy-humanity/\nComments URL: https://news.ycombinator.com/item?id=51160363\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "gherlein",
+      "language": null
+    }
+  },
+  {
+    "id": "89efc434-f767-4b45-9368-9f96474a88bd",
+    "title": "Tell HN: AI companies can't stop RSI",
+    "source_url": "https://news.ycombinator.com/item?id=51160359",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:34.417119+00:00",
+    "analyzed_at": "2027-01-02T15:03:34.417119+00:00",
+    "summary": "No one AI company can stop our headlong plunge into RSI. Anyone who stops will just be left behind quickly by those proceeding. Just like no single developer can refuse to AI without being replaced by",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "silexia",
+      "language": null
+    }
+  },
+  {
+    "id": "459268a0-8cdb-4d01-9303-ae30b81ba6e4",
+    "title": "Cuperal Code: A lightweight AI coding agent",
+    "source_url": "https://github.com/Xelron161/cuperal-code",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:35.669576+00:00",
+    "analyzed_at": "2027-01-02T15:03:35.669576+00:00",
+    "summary": "Article URL: https://github.com/Xelron161/cuperal-code\nComments URL: https://news.ycombinator.com/item?id=51160357\nPoints: 1\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "cuperalAI",
+      "language": null
+    }
+  },
+  {
+    "id": "b8496efe-20e1-4eae-b541-48053449b849",
+    "title": "China's AI safety law proposal",
+    "source_url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:36.969623+00:00",
+    "analyzed_at": "2027-01-02T15:03:36.969623+00:00",
+    "summary": "Article URL: https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact\nComments URL: https://news.ycombinator.com/item?id=51160036\nPoints: 1\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "lukaspetersson",
+      "language": null
+    }
+  },
+  {
+    "id": "9f1c61ef-5321-497c-8782-d5b0e251cd7b",
+    "title": "Show HN: Free 18 AI-bot, llms.txt, and 5-tester SEO auditor without signup",
+    "source_url": "https://semcore.net/en/audit/",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:38.221156+00:00",
+    "analyzed_at": "2027-01-02T15:03:38.221156+00:00",
+    "summary": "Article URL: https://semcore.net/en/audit/\nComments URL: https://news.ycombinator.com/item?id=51159902\nPoints: 3\n# Comments: 1",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "CyberBOB1",
+      "language": null
+    }
+  },
+  {
+    "id": "1036cee4-7fb1-4069-a644-ecc605ce669e",
+    "title": "AI Crossroads: Software",
+    "source_url": "https://www.lei.chat/posts/ai-crossroads-software/",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:39.477016+00:00",
+    "analyzed_at": "2027-01-02T15:03:39.477016+00:00",
+    "summary": "Article URL: https://www.lei.chat/posts/ai-crossroads-software/\nComments URL: https://news.ycombinator.com/item?id=51159615\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "matt_d",
+      "language": null
+    }
+  },
+  {
+    "id": "74cebb10-a770-4509-ab7b-c9b8a3ff2247",
+    "title": "Show HN: Loopdrills – AI voice interview sandbox (for the candidates)",
+    "source_url": "https://loopdrills.com",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:40.728242+00:00",
+    "analyzed_at": "2027-01-02T15:03:40.728242+00:00",
+    "summary": "Hi HN,I built an AI voice interview sandbox for you that gives actual feedback - loopdrills.comLoopdrills replicates the modern (post-AI) interview stack: live AI-assisted coding in a real repo, Excal",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "avbiswas",
+      "language": null
+    }
+  },
+  {
+    "id": "bdcd2e5e-2b8e-4cfe-8d32-c6eb3731e2c9",
+    "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+    "source_url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:41.978965+00:00",
+    "analyzed_at": "2027-01-02T15:03:41.978965+00:00",
+    "summary": "Article URL: https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/\nComments URL: https://news.ycombinator.com/item?id=51159069\nPoints: 47\n# Comments: 41",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "nemoniac",
+      "language": null
+    }
+  },
+  {
+    "id": "34d16c0f-2cde-491f-8550-de6f9027ad50",
+    "title": "Looking Back at AI in 2026",
+    "source_url": "https://blog.senko.net/looking-back-at-ai-in-2026",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:43.246349+00:00",
+    "analyzed_at": "2027-01-02T15:03:43.246349+00:00",
+    "summary": "Article URL: https://blog.senko.net/looking-back-at-ai-in-2026\nComments URL: https://news.ycombinator.com/item?id=51158912\nPoints: 3\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "notfried",
+      "language": null
+    }
+  },
+  {
+    "id": "b16930d6-4a50-4d41-8dc9-882c6f75979d",
+    "title": "Law Firms Feared an AI Bust. Instead They Got a Boom",
+    "source_url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:44.488716+00:00",
+    "analyzed_at": "2027-01-02T15:03:44.488716+00:00",
+    "summary": "Article URL: https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb\nComments URL: https://news.ycombinator.com/item?id=51158838\nPoints: 2\n# Comments: 0",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "lxm",
+      "language": null
+    }
+  },
+  {
+    "id": "b408858c-10a5-4a21-af95-0a5939758990",
+    "title": "Evidence from a three-month field experiment in patent drafting with AI",
+    "source_url": "https://shapingwork.mit.edu/research/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/",
+    "source": "hacker_news",
+    "collected_at": "2027-01-02T15:03:45.733287+00:00",
+    "analyzed_at": "2027-01-02T15:03:45.733287+00:00",
+    "summary": "Article URL: https://shapingwork.mit.edu/research/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/\nComments URL: https://news.ycombinator.",
+    "highlights": [],
+    "score": 5,
+    "score_reason": "",
+    "tags": [],
+    "status": "raw",
+    "published_at": null,
+    "metadata": {
+      "stars": null,
+      "score": null,
+      "author": "teleforce",
+      "language": null
+    }
+  }
+]

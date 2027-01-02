@@ -1,0 +1,93 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2027-01-02T15:02:40.996531+00:00",
+  "items": [
+    {
+      "name": "chayanforyou/OpenScanner",
+      "url": "https://github.com/chayanforyou/OpenScanner",
+      "summary": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+      "stars": 1650,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "compose-multiplatform",
+        "document-scanner",
+        "ios",
+        "kotlin",
+        "kotlin-multiplatform",
+        "ocr",
+        "offline",
+        "opencv",
+        "pdf",
+        "pdf-scanner",
+        "privacy",
+        "tesseract"
+      ]
+    },
+    {
+      "name": "koalabrezo/ValEngine",
+      "url": "https://github.com/koalabrezo/ValEngine",
+      "summary": "Free, open-source, fan-made VALORANT trainer with its own engine.",
+      "stars": 1253,
+      "language": "C++",
+      "topics": []
+    },
+    {
+      "name": "adramelech-labs/not-just-x",
+      "url": "https://github.com/adramelech-labs/not-just-x",
+      "summary": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "stars": 1213,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "anti-slop",
+        "chinese",
+        "claude-code-plugin",
+        "claude-skills",
+        "code-quality",
+        "developer-tools",
+        "french",
+        "humanizer",
+        "indonesian",
+        "japanese",
+        "korean",
+        "mandarin",
+        "mcp",
+        "multilingual",
+        "nlp",
+        "prompt-engineering",
+        "skill",
+        "ux-writing"
+      ]
+    },
+    {
+      "name": "luisMDev/game-mechanics-skill",
+      "url": "https://github.com/luisMDev/game-mechanics-skill",
+      "summary": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+      "stars": 700,
+      "language": null,
+      "topics": []
+    },
+    {
+      "name": "traefik49/rustcht",
+      "url": "https://github.com/traefik49/rustcht",
+      "summary": "Free RUST PC ESP, Aimbot, Radar, NO Recoil & More!",
+      "stars": 662,
+      "language": "CSS",
+      "topics": [
+        "rust-treasures",
+        "rusthack"
+      ]
+    },
+    {
+      "name": "DavidBellamy/claude-sift-beacon-evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "",
+      "stars": 651,
+      "language": null,
+      "topics": []
+    }
+  ]
+}
